@@ -2,7 +2,7 @@
 <Defs>
   <MVCF.ModDef>
     <defName>NullIE_RangedAnimals</defName>
-    <label>鸣雷虫族远程攻击</label>
+    <label>萨伊卡虫族远程攻击</label>
     <ActivateFeatures>
       <li>RangedAnimals</li>
     </ActivateFeatures>
@@ -57,7 +57,7 @@
   </ThingDef>
   <ThingDef ParentName="VFEI2_TurretBase">
     <defName>NullIE_Sentry</defName>
-    <label>鸣雷棘巢</label>
+    <label>萨伊卡棘巢</label>
     <description>工虫以虫胶维护的固定放电器官。能射出带电甲刺，打击逼近巢穴的机械体。</description>
     <graphicData>
       <texPath>NullIE/Building/SentryBase</texPath>
@@ -81,8 +81,8 @@
   </ThingDef>
   <ThingDef ParentName="BaseWeaponTurret">
     <defName>NullIE_SentryGun</defName>
-    <label>鸣雷棘冠</label>
-    <description>鸣雷棘巢顶部的放电器官。</description>
+    <label>萨伊卡棘冠</label>
+    <description>萨伊卡棘巢顶部的放电器官。</description>
     <graphicData>
       <texPath>NullIE/Building/SentryTop</texPath>
       <graphicClass>Graphic_Single</graphicClass>

@@ -2,14 +2,14 @@
 <Defs>
   <RecipeDef ParentName="SurgeryFlesh">
     <defName>NullIE_ImplantCore</defName>
-    <label>植入鸣雷信息核</label>
-    <description>将鸣雷信息核植入宿主以孕育女王。成熟时宿主将死亡。</description>
+    <label>植入萨伊卡信息核</label>
+    <description>将萨伊卡信息核植入宿主以孕育女王。成熟时宿主将死亡。</description>
     <workerClass>Recipe_AddHediff</workerClass>
     <addsHediff>NullIE_Brood</addsHediff>
     <recipeUsers>
       <li>Human</li>
     </recipeUsers>
-    <jobString>正在植入鸣雷信息核。</jobString>
+    <jobString>正在植入萨伊卡信息核。</jobString>
     <workAmount>500</workAmount>
     <hideBodyPartNames>true</hideBodyPartNames>
     <isViolation>true</isViolation>
@@ -33,8 +33,8 @@
   </RecipeDef>
   <HediffDef ParentName="InfectionBase">
     <defName>NullIE_Brood</defName>
-    <label>鸣雷女王胚胎</label>
-    <description>信息核正在宿主体内发育。最终孵化将杀死宿主，诞生一只归属于玩家的鸣雷女王。</description>
+    <label>萨伊卡女王胚胎</label>
+    <description>信息核正在宿主体内发育。最终孵化将杀死宿主，诞生一只归属于玩家的萨伊卡女王。</description>
     <initialSeverity>0.01</initialSeverity>
     <makesSickThought>true</makesSickThought>
     <lethalSeverity>1</lethalSeverity>

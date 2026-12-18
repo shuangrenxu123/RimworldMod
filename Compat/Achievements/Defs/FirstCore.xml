@@ -3,7 +3,7 @@
   <AchievementsExpanded.AchievementDef>
     <defName>NullIE_FirstCore</defName>
     <label>雷鸣初歇</label>
-    <description>在殖民地拥有一枚鸣雷信息核。</description>
+    <description>在殖民地拥有一枚萨伊卡信息核。</description>
     <tab>VFEI2_AchievementsTab</tab>
     <tracker Class="AchievementsExpanded.ItemTracker">
       <thingList>

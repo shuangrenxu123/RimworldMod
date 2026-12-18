@@ -327,8 +327,8 @@
   </PawnKindDef>
   <ThingDef ParentName="VFEI2_BaseInsect">
     <defName>NullIE_Queen</defName>
-    <label>鸣雷女王</label>
-    <description>女王以一对放电冠协调护卫。她能连续射出两根电棘，腹部和近身防御却相对薄弱。死亡时会留下鸣雷信息核。</description>
+    <label>萨伊卡女王</label>
+    <description>女王以一对放电冠协调护卫。她能连续射出两根电棘，腹部和近身防御却相对薄弱。死亡时会留下萨伊卡信息核。</description>
     <statBases>
       <MoveSpeed>2.1</MoveSpeed>
       <Flammability>0.7</Flammability>
@@ -412,7 +412,7 @@
   </ThingDef>
   <PawnKindDef ParentName="InsectKindBase">
     <defName>NullIE_Queen</defName>
-    <label>鸣雷女王</label>
+    <label>萨伊卡女王</label>
     <race>NullIE_Queen</race>
     <combatPower>800</combatPower>
     <ecoSystemWeight>0.5</ecoSystemWeight>

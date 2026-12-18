@@ -2,7 +2,7 @@
 <Defs>
   <ThingDef ParentName="VFEI2_BuildingInsectoidBase">
     <defName>NullIE_WildHive</defName>
-    <label>鸣雷虫巢</label>
+    <label>萨伊卡虫巢</label>
     <description>甲片间能听到低沉的振鸣。巢体受惊后，群虫会从菌毯下涌出。</description>
     <thingClass>Hive</thingClass>
     <graphicData>
@@ -79,7 +79,7 @@
   </ThingDef>
   <ThingDef ParentName="VFEI2_BuildingInsectoidBase">
     <defName>NullIE_ColonyHive</defName>
-    <label>人造鸣雷虫巢</label>
+    <label>人造萨伊卡虫巢</label>
     <description>工虫维护巢室，猎虫负责捕食，卫虫守卫菌毯。需要定期维护；多个虫巢靠得太近会增加维护负担。</description>
     <thingClass>VFEInsectoids.ArtificialHive</thingClass>
     <graphicData>
@@ -181,8 +181,8 @@
   </ThingDef>
   <ThingDef ParentName="VFEI2_PherocoreBase">
     <defName>NullIE_Core</defName>
-    <label>鸣雷信息核</label>
-    <description>女王体内的气味腺。可用于建立或扩建鸣雷虫巢、培育守巢器官，或通过手术孕育一只女王。</description>
+    <label>萨伊卡信息核</label>
+    <description>女王体内的气味腺。可用于建立或扩建萨伊卡虫巢、培育守巢器官，或通过手术孕育一只女王。</description>
     <graphicData>
       <texPath>NullIE/Item/Core</texPath>
     </graphicData>
@@ -200,8 +200,8 @@
   </ThingDef>
   <ThingDef ParentName="VFEI2_ThumperBase">
     <defName>NullIE_Caller</defName>
-    <label>鸣雷女王召唤器</label>
-    <description>一次性震动装置。启动后会引来鸣雷女王及其护卫。重复挑战会招来更大的虫群。</description>
+    <label>萨伊卡女王召唤器</label>
+    <description>一次性震动装置。启动后会引来萨伊卡女王及其护卫。重复挑战会招来更大的虫群。</description>
     <graphicData>
       <texPath>NullIE/Building/CallerBase</texPath>
     </graphicData>
@@ -289,7 +289,7 @@
   </VFEInsectoids.InsectWaveDef>
   <VFEInsectoids.InsectGenelineDef>
     <defName>NullIE_Storm</defName>
-    <label>鸣雷种系</label>
+    <label>萨伊卡种系</label>
     <hive>NullIE_WildHive</hive>
     <spawnWeight>0.05</spawnWeight>
     <boss>NullIE_Queen</boss>
