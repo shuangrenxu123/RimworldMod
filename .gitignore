@@ -1,0 +1,6 @@
+.vs/
+bin/
+obj/
+__pycache__/
+*.user
+*.suo
