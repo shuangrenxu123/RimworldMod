@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <RecipeDef ParentName="SurgeryFlesh">
+    <defName>NullIE_ImplantCore</defName>
+    <label>植入鸣雷信息核</label>
+    <description>将鸣雷信息核植入宿主以孕育女王。成熟时宿主将死亡。</description>
+    <workerClass>Recipe_AddHediff</workerClass>
+    <addsHediff>NullIE_Brood</addsHediff>
+    <recipeUsers>
+      <li>Human</li>
+    </recipeUsers>
+    <jobString>正在植入鸣雷信息核。</jobString>
+    <workAmount>500</workAmount>
+    <hideBodyPartNames>true</hideBodyPartNames>
+    <isViolation>true</isViolation>
+    <targetsBodyPart>false</targetsBodyPart>
+    <surgerySuccessChanceFactor>5</surgerySuccessChanceFactor>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>NullIE_Core</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>NullIE_Core</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+  <HediffDef ParentName="InfectionBase">
+    <defName>NullIE_Brood</defName>
+    <label>鸣雷女王胚胎</label>
+    <description>信息核正在宿主体内发育。最终孵化将杀死宿主，诞生一只归属于玩家的鸣雷女王。</description>
+    <initialSeverity>0.01</initialSeverity>
+    <makesSickThought>true</makesSickThought>
+    <lethalSeverity>1</lethalSeverity>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <comps>
+      <li Class="VFEInsectoids.HediffCompProperties_Spawn">
+        <spawn>NullIE_Queen</spawn>
+      </li>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDayRange>0.0332~0.0668</severityPerDayRange>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <minSeverity>0</minSeverity>
+        <label>卵</label>
+        <painOffset>0.05</painOffset>
+        <hungerRateFactor>1.15</hungerRateFactor>
+      </li>
+      <li>
+        <minSeverity>0.4</minSeverity>
+        <label>幼体</label>
+        <painOffset>0.1</painOffset>
+        <hungerRateFactor>1.5</hungerRateFactor>
+      </li>
+      <li>
+        <minSeverity>0.75</minSeverity>
+        <label>化蛹</label>
+        <painOffset>0.3</painOffset>
+        <hungerRateFactor>2</hungerRateFactor>
+      </li>
+      <li>
+        <minSeverity>0.9</minSeverity>
+        <label>即将孵化</label>
+        <painOffset>0.8</painOffset>
+        <hungerRateFactor>2</hungerRateFactor>
+      </li>
+    </stages>
+  </HediffDef>
+</Defs>

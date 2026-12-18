@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <AchievementsExpanded.AchievementDef>
+    <defName>NullIE_FirstCore</defName>
+    <label>雷鸣初歇</label>
+    <description>在殖民地拥有一枚鸣雷信息核。</description>
+    <tab>VFEI2_AchievementsTab</tab>
+    <tracker Class="AchievementsExpanded.ItemTracker">
+      <thingList>
+        <li>
+          <key>NullIE_Core</key>
+          <value>1</value>
+        </li>
+      </thingList>
+      <mustHaveAll>true</mustHaveAll>
+    </tracker>
+    <texPath>NullIE/UI/FirstCore</texPath>
+    <points>10</points>
+  </AchievementsExpanded.AchievementDef>
+</Defs>

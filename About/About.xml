@@ -1,10 +1,12 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <ModMetaData>
   <name>null的虫族扩展包</name>
   <author>null</author>
   <packageId>null.insectoidsexpansion</packageId>
-  <supportedVersions><li>1.7</li></supportedVersions>
-  <description>《虫族派系扩展 2》的附属模组。开发中，目标是添加拥有独立虫种、女王和玩家虫巢的完整种系。</description>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>鸣雷种系是《虫族派系扩展 2》中的一支反机械虫群。挑战女王、取得信息核，建立自己的虫巢，培育工虫、猎虫和卫虫。开发版，原创贴图待补。</description>
   <modDependencies>
     <li>
       <packageId>OskarPotocki.VFE.Insectoid2</packageId>
@@ -12,5 +14,7 @@
       <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3309003431</steamWorkshopUrl>
     </li>
   </modDependencies>
-  <loadAfter><li>OskarPotocki.VFE.Insectoid2</li></loadAfter>
+  <loadAfter>
+    <li>OskarPotocki.VFE.Insectoid2</li>
+  </loadAfter>
 </ModMetaData>

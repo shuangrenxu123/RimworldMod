@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <MVCF.ModDef>
+    <defName>NullIE_RangedAnimals</defName>
+    <label>鸣雷虫族远程攻击</label>
+    <ActivateFeatures>
+      <li>RangedAnimals</li>
+    </ActivateFeatures>
+  </MVCF.ModDef>
+  <DamageDef ParentName="Bullet">
+    <defName>NullIE_Discharge</defName>
+    <label>电棘穿刺</label>
+    <workerClass>NullIE.ArcInjury</workerClass>
+    <deathMessage>{0}被电棘击毙。</deathMessage>
+  </DamageDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>NullIE_Spine</defName>
+    <label>带电甲刺</label>
+    <graphicData>
+      <texPath>NullIE/Projectile/Spine</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <speed>50</speed>
+      <damageDef>NullIE_Discharge</damageDef>
+      <damageAmountBase>8</damageAmountBase>
+      <armorPenetrationBase>0.18</armorPenetrationBase>
+      <extraDamages>
+        <li>
+          <def>EMP</def>
+          <amount>5</amount>
+          <chance>0.3</chance>
+        </li>
+      </extraDamages>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>NullIE_RoyalSpine</defName>
+    <label>带电甲刺</label>
+    <graphicData>
+      <texPath>NullIE/Projectile/Spine</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <speed>50</speed>
+      <damageDef>NullIE_Discharge</damageDef>
+      <damageAmountBase>12</damageAmountBase>
+      <armorPenetrationBase>0.26</armorPenetrationBase>
+      <extraDamages>
+        <li>
+          <def>EMP</def>
+          <amount>8</amount>
+          <chance>0.4</chance>
+        </li>
+      </extraDamages>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="VFEI2_TurretBase">
+    <defName>NullIE_Sentry</defName>
+    <label>鸣雷棘巢</label>
+    <description>工虫以虫胶维护的固定放电器官。能射出带电甲刺，打击逼近巢穴的机械体。</description>
+    <graphicData>
+      <texPath>NullIE/Building/SentryBase</texPath>
+    </graphicData>
+    <uiIconPath>NullIE/UI/Sentry</uiIconPath>
+    <costList>
+      <InsectJelly>160</InsectJelly>
+      <NullIE_Core>1</NullIE_Core>
+    </costList>
+    <building>
+      <turretGunDef>NullIE_SentryGun</turretGunDef>
+      <turretBurstCooldownTime>5.5</turretBurstCooldownTime>
+      <destroySound>Hive_Spawn</destroySound>
+    </building>
+    <researchPrerequisites>
+      <li>VFEI2_ExoticHivetech</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Forbiddable" />
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>NullIE_SentryGun</defName>
+    <label>鸣雷棘冠</label>
+    <description>鸣雷棘巢顶部的放电器官。</description>
+    <graphicData>
+      <texPath>NullIE/Building/SentryTop</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <RangedWeapon_Cooldown>5.5</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <range>23.9</range>
+        <warmupTime>2.5</warmupTime>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Hive_Spawn</soundCast>
+        <defaultProjectile>NullIE_RoyalSpine</defaultProjectile>
+        <consumeFuelPerShot>0</consumeFuelPerShot>
+      </li>
+    </verbs>
+  </ThingDef>
+</Defs>
