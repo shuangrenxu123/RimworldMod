@@ -1,0 +1,7 @@
+Asset type: ONE original Vexara RimWorld in-game 2D sprite, Pike-Stage4. Three-region reference board, NOT the output layout.
+1 LEFT: earlier stage of this individual. 2 UPPER RIGHT: family motif only. 3 LOWER RIGHT: metal rendering only. Evolve the outline substantially, not a reskin or a joint swap. Keep identity and east orientation; change proportions and appendage count. Make stage difference obvious as a black silhouette at 48px.
+Primary request: Keep one dominant long needle; grow two shorter guide spikes in a stepped trident silhouette. Rear quill sac opens into a swept fan of three large bony fins; arch spine higher to tension the weapon. No coils.
+Composition: One isolated animal in strict orthographic right-facing side profile. Head right tail left, no foreshortening. Far limbs occluded. Hide walking feet under mass, no standing gap. Centered with 8 percent margin, all parts intact. True transparent PNG. No other subjects, diagram, frames, text, ground, cast shadow or effects.
+Style: sparse uniform black outside contour, flat bone grey shell, graphite joints, only 4-6 values, single hard shadow plane. Keep the biological vs metal shapes readable at 48 pixels. No red, glitter, gradients, glossy rendering, cartoon faces, tiny greebles or realistic textures.
+
+References: Pike_east.png, Riveter_east.png, Stage4_east.png

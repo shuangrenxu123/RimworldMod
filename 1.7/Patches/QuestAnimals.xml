@@ -4,6 +4,25 @@
     <xpath>Defs/VEF.AnimalBehaviours.AnimalsDisabledFromQuestsDef[defName="AA_DisabledAnimalToggles_VFEInsectoids"]/disabledFromQuestsPawns</xpath>
     <value>
       <li>NullIE_Queen</li>
+      <li>NullIE_Vex_Scrapper</li>
+      <li>NullIE_Vex_Stitcher</li>
+      <li>NullIE_Vex_Ripsaw</li>
+      <li>NullIE_Vex_Riveter</li>
+      <li>NullIE_Vex_Ironclad</li>
+      <li>NullIE_Vex_Breacher</li>
+      <li>NullIE_Vex_Larva</li>
+      <li>NullIE_Vex_Capacitor</li>
+      <li>NullIE_Vex_Queen</li>
+      <li>NullIE_Vex_Challenger</li>
+      <li>NullIE_Vex_Drone</li>
+      <li>NullIE_Vex_Blade</li>
+      <li>NullIE_Vex_Lance</li>
+      <li>NullIE_Vex_Pike</li>
+      <li>NullIE_Vex_Blaster</li>
+      <li>NullIE_Vex_Burner</li>
+      <li>NullIE_Vex_Gunner</li>
+      <li>NullIE_Vex_Fabricator</li>
+      <li>NullIE_Vex_Dreadnought</li>
     </value>
   </Operation>
 </Patch>

@@ -1,0 +1,7 @@
+Asset type: ONE original Vexara RimWorld in-game 2D sprite, ColonyHive. Three-region reference board, NOT the output layout.
+1 LEFT: wild hive edit target. 2 UPPER RIGHT: engineered hive perspective only. 3 LOWER RIGHT: crown motif only.
+Primary request: Domesticate the same nest, retain oval brood opening and layered shell, remove scrap. Add two orderly steel braces, tidy metal assembly ring on right framing a recessed biomass feed port with one tiny amber indicator. Manufactured reinforcement intertwined with living growth. No floor.
+Composition: Single non-directional building, slightly elevated front view matching the reference buildings, south opening, compact square footprint. No terrain. Centered with 8 percent margin, all parts intact. True transparent PNG. No other subjects, diagram, frames, text, ground, cast shadow or effects.
+Style: sparse uniform black outside contour, flat bone grey shell, graphite joints, only 4-6 values, single hard shadow plane. Keep the biological vs metal shapes readable at 48 pixels. No red, glitter, gradients, glossy rendering, cartoon faces, tiny greebles or realistic textures.
+
+References: WildHive.png, BasicHive.png, Queen_east.png

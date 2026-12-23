@@ -1,0 +1,7 @@
+Asset type: ONE original Vexara RimWorld in-game 2D sprite, WildHive. Three-region reference board, NOT the output layout.
+1 LEFT: building viewpoint only. 2 UPPER RIGHT: mound massing. 3 LOWER RIGHT: queen shell motif only. Design a new hive, not a copy.
+Primary request: Wild Vexara nest: asymmetrical mound of overlapping chitin and fungal soil lobes. Large dark oval brood opening low on front with broken shell lips. Two embedded broken machine scraps and one nerve cable disappear into grown tissue. Borrow the queen crown ridge motif on top. No animal, head, legs, foundation, platform or floor.
+Composition: Single non-directional building, slightly elevated front view matching the reference buildings, south opening, compact square footprint. No terrain. Centered with 8 percent margin, all parts intact. True transparent PNG. No other subjects, diagram, frames, text, ground, cast shadow or effects.
+Style: sparse uniform black outside contour, flat bone grey shell, graphite joints, only 4-6 values, single hard shadow plane. Keep the biological vs metal shapes readable at 48 pixels. No red, glitter, gradients, glossy rendering, cartoon faces, tiny greebles or realistic textures.
+
+References: ChelisHive.png, SorneHive.png, Queen_east.png

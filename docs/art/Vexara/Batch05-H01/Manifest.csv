@@ -1,0 +1,18 @@
+﻿编号,名称,分类,贴图
+VX156,液压肌束,本体,ModuleHydraulic.png
+VX157,切割肢,本体,ModuleBlade.png
+VX158,复合装甲,本体,ModulePlate.png
+VX159,精密瞄准器,本体,ModuleOptic.png
+VX160,高速执行器,本体,ModuleDrive.png
+VX161,自修复微粒囊,本体,ModuleRepairSac.png
+VX162,冗余神经节,本体,ModuleNerve.png
+VX163,重型护盾器官,本体,ModuleShield.png
+VX164,工业处理器,本体,ModuleProcessor.png
+VX165,超频处理器,本体,ModuleOverclock.png
+VX320,浮棘瞄准簇,AlphaMechs,SpindleEye.png
+VX321,层叠甲壳,AlphaMechs,ShellWeave.png
+VX322,自补网膜,MechanoidUpgrades,RepairMesh.png
+VX323,扭矩肌腱,MechanoidUpgrades,Torque.png
+VX324,复合几丁甲,Genetics,Chitin.png
+VX325,折光潜行,ReinforcedMechs · 状态,Veil.png
+VX155,原初共生核心,第四批,FirstHeart.png

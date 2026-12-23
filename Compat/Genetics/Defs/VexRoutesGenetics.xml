@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>NullIE_Vex_GeneLink</defName>
+    <label>虫源基因共生</label>
+    <description>解析虫族基因组，解锁与机械部件并存的生物器官。</description>
+    <tab>NullIE_Vex_Research</tab>
+    <techLevel>Industrial</techLevel>
+    <baseCost>1550</baseCost>
+    <researchViewX>9</researchViewX>
+    <researchViewY>8</researchViewY>
+    <prerequisites>
+      <li>NullIE_Vex_AdvancedSymbiosis</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <NullIE.VexExchange>
+    <defName>NullIE_Vex_DecodeGenome</defName>
+    <label>解析虫族基因组</label>
+    <research>NullIE_Vex_GeneLink</research>
+    <input>GR_InsectoidGenetic</input>
+    <description>选择八格内可达、已解禁且未预留的对应物品。消耗一份，永久归档结构样本。</description>
+  </NullIE.VexExchange>
+  <HediffDef ParentName="NullIE_Vex_Timed">
+    <defName>NullIE_Vex_Chitin</defName>
+    <label>复合几丁甲</label>
+    <description>活性甲壳，钝器护甲提高 25%。</description>
+    <stages>
+      <li>
+        <statFactors>
+          <ArmorRating_Blunt>1.25</ArmorRating_Blunt>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+  <NullIE.VexModule>
+    <defName>NullIE_Vex_Chitin</defName>
+    <label>复合几丁甲</label>
+    <part>Elytra</part>
+    <sample>GR_InsectoidGenetic</sample>
+    <effect>NullIE_Vex_Chitin</effect>
+    <research>NullIE_Vex_GeneLink</research>
+    <slots>1</slots>
+    <load>1</load>
+    <cost>55</cost>
+    <components>3</components>
+    <days>2</days>
+    <ratio>0.12</ratio>
+  </NullIE.VexModule>
+</Defs>

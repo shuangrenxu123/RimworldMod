@@ -1,0 +1,7 @@
+Asset type: ONE original Vexara RimWorld in-game 2D sprite, Capacitor. Three-region reference board, NOT the output layout.
+1 LEFT: biological volume inspiration. 2 TOP RIGHT: natural segmentation. 3 LOWER RIGHT: approved contour and shadow style only, NOT mantis anatomy. Invent a new species. Hide walking legs completely.
+Primary request: Small living charge mite, NOT a beetle. Huge asymmetric swollen pear-shaped membranous abdomen on left rising above a tiny low head at right. Soft overlapping lobes pinched at the thorax, like an irregular living nectar sac. Two uneven tapered dark conductive veins grow partway up its sides, a small pair of bent sensory feelers, subtle steel contact tips. Hand inked organic contours and varied line weights like the insects, not a geometric icon. No perfect circle, stripes, parallel hoops, battery, balloon, lightning, effects or cute eyes.
+Composition: One isolated animal in strict orthographic right-facing side profile. Head right tail left, no foreshortening. Far limbs occluded. Hide walking feet under mass, no standing gap. Centered with 8 percent margin, all parts intact. True transparent PNG. No other subjects, diagram, frames, text, ground, cast shadow or effects.
+Style: sparse uniform black outside contour, flat bone grey shell, graphite joints, only 4-6 values, single hard shadow plane. Keep the biological vs metal shapes readable at 48 pixels. No red, glitter, gradients, glossy rendering, cartoon faces, tiny greebles or realistic textures.
+
+References: Boomtick_east.png, Fuelmite_east.png, Ripsaw_east.png

@@ -1,0 +1,13 @@
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/VEF.AnimalBehaviours.AnimalsDisabledFromQuestsDef[defName="AA_DisabledAnimalToggles_VFEInsectoids"]/disabledFromQuestsPawns</xpath>
+    <value>
+      <li>NullIE_Vex_Skirmisher</li>
+      <li>NullIE_Vex_Tender</li>
+      <li>NullIE_Vex_Ward</li>
+      <li>NullIE_Vex_Ram</li>
+      <li>NullIE_Vex_Mortar</li>
+      <li>NullIE_Vex_Veilwing</li>
+    </value>
+  </Operation>
+</Patch>

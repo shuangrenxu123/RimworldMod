@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <NullIE.VexIntegration>
+    <defName>NullIE_Vex_Compat_OverlordWarcasket</defName>
+    <resurrection>OLWC_CastResurrectMech</resurrection>
+    <abilityType>OverlordWarcasket.Ability_ResurrectMech</abilityType>
+  </NullIE.VexIntegration>
+</Defs>

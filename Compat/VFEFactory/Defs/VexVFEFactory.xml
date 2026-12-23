@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <NullIE.VexIntegration>
+    <defName>NullIE_Vex_Compat_VFEFactory</defName>
+    <processors><li>VFEFactory_FactoryHopper</li><li>VFEFactory_Conveyor</li><li>VFEFactory_UndergroundConveyorEntrance</li><li>VFEFactory_UndergroundConveyorExit</li></processors>
+  </NullIE.VexIntegration>
+</Defs>

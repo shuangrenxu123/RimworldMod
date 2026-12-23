@@ -6,7 +6,7 @@
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
-  <description>萨伊卡种系是《虫族派系扩展 2》中的一支反机械虫群。挑战女王、取得信息核，建立自己的虫巢，培育工虫、猎虫和卫虫。开发版，待实机验收。</description>
+  <description>萨伊卡种系是《虫族派系扩展 2》中的一支反机械虫群。挑战女王、取得信息核，建立自己的虫巢，培育工虫、猎虫和卫虫。维克萨种系可回收机械遗骸、培育共生体、移植机械器官并追踪原初机巢。基础路线无需官方 DLC，Biotech 另开放蚀盾和蚀巢。开发版，贴图暂用占位，待实机验收。</description>
   <modDependencies>
     <li>
       <packageId>OskarPotocki.VFE.Insectoid2</packageId>

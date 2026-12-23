@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>NullIE_Vex_Reverse</defName>
+    <label>拆离模块解析</label>
+    <description>在结构档案囊解析独立的 A 级维修或近战模块，不处理带件整机。</description>
+    <tab>NullIE_Vex_Research</tab>
+    <techLevel>Industrial</techLevel>
+    <baseCost>1300</baseCost>
+    <researchViewX>8</researchViewX>
+    <researchViewY>8</researchViewY>
+    <prerequisites>
+      <li>NullIE_Vex_Graft</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <NullIE.VexExchange>
+    <defName>NullIE_Vex_DecodeRepair</defName>
+    <label>解析 A 级维修模块</label>
+    <research>NullIE_Vex_Reverse</research>
+    <input>MU_Module_Repair_A</input>
+    <description>选择八格内可达、已解禁且未预留的对应物品。消耗一份，永久归档结构样本。</description>
+  </NullIE.VexExchange>
+  <NullIE.VexExchange>
+    <defName>NullIE_Vex_DecodeMelee</defName>
+    <label>解析 A 级近战模块</label>
+    <research>NullIE_Vex_Reverse</research>
+    <input>MU_Module_Melee_A</input>
+    <description>选择八格内可达、已解禁且未预留的对应物品。消耗一份，永久归档结构样本。</description>
+  </NullIE.VexExchange>
+  <HediffDef ParentName="NullIE_Vex_Timed">
+    <defName>NullIE_Vex_RepairMesh</defName>
+    <label>自补网膜</label>
+    <description>脱战后使用共生巢生质修补伤口，热甲提高 10%。</description>
+    <stages>
+      <li>
+        <statFactors>
+          <ArmorRating_Heat>1.1</ArmorRating_Heat>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+  <NullIE.VexModule>
+    <defName>NullIE_Vex_RepairMesh</defName>
+    <label>自补网膜</label>
+    <part>Stomach</part>
+    <sample>MU_Module_Repair_A</sample>
+    <effect>NullIE_Vex_RepairMesh</effect>
+    <research>NullIE_Vex_Reverse</research>
+    <slots>1</slots>
+    <load>1</load>
+    <cost>55</cost>
+    <components>3</components>
+    <days>2</days>
+    <ratio>0.12</ratio>
+    <mend>true</mend>
+  </NullIE.VexModule>
+  <HediffDef ParentName="NullIE_Vex_Timed">
+    <defName>NullIE_Vex_Torque</defName>
+    <label>扭矩肌腱</label>
+    <description>近战伤害提高 18%。</description>
+    <stages>
+      <li>
+        <statFactors>
+          <MeleeDamageFactor>1.18</MeleeDamageFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+  <NullIE.VexModule>
+    <defName>NullIE_Vex_Torque</defName>
+    <label>扭矩肌腱</label>
+    <part>HeadClaw</part>
+    <sample>MU_Module_Melee_A</sample>
+    <effect>NullIE_Vex_Torque</effect>
+    <research>NullIE_Vex_Reverse</research>
+    <slots>1</slots>
+    <load>1</load>
+    <cost>55</cost>
+    <components>3</components>
+    <days>2</days>
+    <ratio>0.12</ratio>
+  </NullIE.VexModule>
+</Defs>

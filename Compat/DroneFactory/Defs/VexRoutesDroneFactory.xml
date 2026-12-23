@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>NullIE_Vex_DroneSignal</defName>
+    <label>无人机信标解码</label>
+    <description>通过结构档案囊消耗一枚无人机核心，定位普通组装工厂。</description>
+    <tab>NullIE_Vex_Research</tab>
+    <techLevel>Industrial</techLevel>
+    <baseCost>1100</baseCost>
+    <researchViewX>9</researchViewX>
+    <researchViewY>7</researchViewY>
+    <prerequisites>
+      <li>NullIE_Vex_AdvancedSymbiosis</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <NullIE.VexExchange>
+    <defName>NullIE_Vex_DroneTrace</defName>
+    <label>追踪无人机核心</label>
+    <research>NullIE_Vex_DroneSignal</research>
+    <input>VQE_DroneCore</input>
+    <description>选择八格内可达、已解禁且未预留的对应物品。消耗一份，定位普通组装工厂。</description>
+    <site>NullIE_Vex_FactorySite</site>
+  </NullIE.VexExchange>
+</Defs>

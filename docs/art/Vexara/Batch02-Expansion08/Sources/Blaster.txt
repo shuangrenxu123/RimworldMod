@@ -1,0 +1,7 @@
+Asset type: ONE original Vexara RimWorld in-game 2D sprite, Blaster. Three-region reference board, NOT the output layout.
+1 LEFT: mechanical host proportions and orientation only. 2 UPPER RIGHT: biological segments. 3 LOWER RIGHT: nerve crest style. Draw an original transformed design.
+Primary request: Parasitized charge-blaster centipede. Retain unmistakable mechanical host silhouette, squat elongated segmented barrel chassis and ONE heavy wide-mouthed ringed charge cannon at front right. Living shell lobes invade the gaps between mechanical rings, raised neural tendrils fuse two seams, small energy cyst at tail. Remain mostly machine with local insect growths, not a beetle carrying a gun.
+Composition: One isolated animal in strict orthographic right-facing side profile. Head right tail left, no foreshortening. Far limbs occluded. Hide walking feet under mass, no standing gap. Centered with 8 percent margin, all parts intact. True transparent PNG. No other subjects, diagram, frames, text, ground, cast shadow or effects.
+Style: sparse uniform black outside contour, flat bone grey shell, graphite joints, only 4-6 values, single hard shadow plane. Keep the biological vs metal shapes readable at 48 pixels. No red, glitter, gradients, glossy rendering, cartoon faces, tiny greebles or realistic textures.
+
+References: b02-host.png, Megapede_east.png, Queen_east.png

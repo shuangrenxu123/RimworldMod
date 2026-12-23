@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>NullIE_Vex_FirstSymbiosis</defName><label>原初共生技术</label>
+    <description>分析原初机巢毁灭时留下的唯一核心，解读组装臂、神经束与宿主的共同信号。</description>
+    <tab>NullIE_Vex_Research</tab><techLevel>Industrial</techLevel><baseCost>2200</baseCost>
+    <researchViewX>12</researchViewX><researchViewY>5</researchViewY><prerequisites><li>NullIE_Vex_AdvancedSymbiosis</li></prerequisites>
+    <requiredAnalyzed><li>NullIE_Vex_FirstCore</li></requiredAnalyzed>
+  </ResearchProjectDef>
+
+
+  <SitePartDef>
+    <defName>NullIE_Vex_FactorySite</defName><label>失控的组装工厂</label>
+    <description>在十二天内派远行队前往旧厂房。清除守卫后，可派人操作生产线，在拆解、解析、限量重启和摧毁中选择一次。</description>
+    <workerClass>SitePartWorker</workerClass><siteTexture>World/WorldObjects/Sites/GenericSite</siteTexture>
+    <expandingIconTexture>World/WorldObjects/Expanding/Sites/Outpost</expandingIconTexture>
+    <approachOrderString>探索{0}</approachOrderString><approachingReportString>正前往{0}。</approachingReportString>
+    <arrivedLetter>在十二天内派远行队前往旧厂房。清除守卫后，可派人操作生产线，在拆解、解析、限量重启和摧毁中选择一次。</arrivedLetter><arrivedLetterDef>NeutralEvent</arrivedLetterDef><considerEnteringAsAttack>true</considerEnteringAsAttack>
+  </SitePartDef>
+
+
+  <GenStepDef><defName>NullIE_Vex_FactorySiteLayout</defName><linkWithSite>NullIE_Vex_FactorySite</linkWithSite><order>410</order><genStep Class="NullIE.VexFactoryLayout" /></GenStepDef>
+
+
+  <SitePartDef>
+    <defName>NullIE_Vex_FirstSite</defName><label>原初机巢</label>
+    <description>坐标指向地下厂区。两翼分别供能和传导维修指令；摧毁两处器官后，中央主核心才会失去保护。</description>
+    <workerClass>SitePartWorker</workerClass><siteTexture>World/WorldObjects/Sites/GenericSite</siteTexture>
+    <expandingIconTexture>World/WorldObjects/Expanding/Sites/Outpost</expandingIconTexture>
+    <approachOrderString>探索{0}</approachOrderString><approachingReportString>正前往{0}。</approachingReportString>
+    <arrivedLetter>坐标指向地下厂区。两翼分别供能和传导维修指令；摧毁两处器官后，中央主核心才会失去保护。</arrivedLetter><arrivedLetterDef>NeutralEvent</arrivedLetterDef><considerEnteringAsAttack>true</considerEnteringAsAttack>
+  </SitePartDef>
+
+
+  <GenStepDef><defName>NullIE_Vex_FirstSiteLayout</defName><linkWithSite>NullIE_Vex_FirstSite</linkWithSite><order>410</order><genStep Class="NullIE.VexFactoryLayout" /></GenStepDef>
+
+
+  <SitePartDef>
+    <defName>NullIE_Vex_GraveSite</defName><label>机械墓场</label>
+    <description>残骸正被虫群拆解。地点保留十二天；首次抵达每推迟两天，现场少一批废料，多一只重装守卫，最多三档。</description>
+    <workerClass>SitePartWorker</workerClass><siteTexture>World/WorldObjects/Sites/GenericSite</siteTexture>
+    <expandingIconTexture>World/WorldObjects/Expanding/Sites/Outpost</expandingIconTexture>
+    <approachOrderString>探索{0}</approachOrderString><approachingReportString>正前往{0}。</approachingReportString>
+    <arrivedLetter>残骸正被虫群拆解。地点保留十二天；首次抵达每推迟两天，现场少一批废料，多一只重装守卫，最多三档。</arrivedLetter><arrivedLetterDef>NeutralEvent</arrivedLetterDef><considerEnteringAsAttack>true</considerEnteringAsAttack>
+  </SitePartDef>
+
+
+  <GenStepDef><defName>NullIE_Vex_GraveSiteLayout</defName><linkWithSite>NullIE_Vex_GraveSite</linkWithSite><order>410</order><genStep Class="NullIE.VexFactoryLayout" /></GenStepDef>
+
+
+  <ThingDef Name="NullIE_Vex_FactoryPartBase" ParentName="BuildingBase" Abstract="True">
+    <altitudeLayer>Building</altitudeLayer><rotatable>false</rotatable><useHitPoints>true</useHitPoints><passability>Impassable</passability>
+    <building><deconstructible>false</deconstructible><claimable>false</claimable><draftAttackNonDeconstructable>true</draftAttackNonDeconstructable></building>
+  </ThingDef>
+
+  <ThingDef ParentName="NullIE_Vex_FactoryPartBase">
+    <defName>NullIE_Vex_Line</defName><label>寄生组装线</label>
+    <description>清场后派一名殖民者操作，选择如何处置这条生产线。</description>
+    <graphicData><texPath>NullIE/Building/SentryBase</texPath><graphicClass>Graphic_Single</graphicClass><color>(164,142,114)</color><drawSize>(2.8,2.8)</drawSize></graphicData><size>(3,3)</size><statBases><MaxHitPoints>500</MaxHitPoints><Flammability>0</Flammability></statBases><thingClass>NullIE.VexFactoryMachine</thingClass><tickerType>Rare</tickerType><comps><li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>处置组装线</useLabel><useDuration>180</useDuration></li><li Class="CompProperties"><compClass>NullIE.VexOperateFactory</compClass></li></comps>
+  </ThingDef>
+
+
+  <ThingDef ParentName="NullIE_Vex_FactoryPartBase">
+    <defName>NullIE_Vex_FirstBody</defName><label>原初机巢主核心</label>
+    <description>固定在厂房地基中的搏动核心。供能器官或神经节点仍在线时，主核心无法被击破。</description>
+    <graphicData><texPath>NullIE/Building/Hive</texPath><graphicClass>Graphic_Single</graphicClass><color>(168,92,87)</color><drawSize>(3.4,3.4)</drawSize></graphicData><size>(3,3)</size><statBases><MaxHitPoints>1600</MaxHitPoints><Flammability>0</Flammability></statBases><thingClass>NullIE.VexFactoryMachine</thingClass><tickerType>Rare</tickerType>
+  </ThingDef>
+
+
+  <ThingDef ParentName="NullIE_Vex_FactoryPartBase">
+    <defName>NullIE_Vex_Generator</defName><label>增援供能器官</label>
+    <description>它驱动侧翼孵化架。摧毁可永久切断本次交战的增援。</description>
+    <graphicData><texPath>NullIE/Building/CallerBase</texPath><graphicClass>Graphic_Single</graphicClass><color>(179,143,86)</color><drawSize>(2,2)</drawSize></graphicData><size>(2,2)</size><statBases><MaxHitPoints>540</MaxHitPoints><Flammability>0</Flammability></statBases>
+  </ThingDef>
+
+
+  <ThingDef ParentName="NullIE_Vex_FactoryPartBase">
+    <defName>NullIE_Vex_Link</defName><label>维修神经节点</label>
+    <description>每隔一段时间修补受损的供能器官，无法复活被毁器官。</description>
+    <graphicData><texPath>NullIE/Building/SentryBase</texPath><graphicClass>Graphic_Single</graphicClass><color>(181,80,89)</color><drawSize>(2,2)</drawSize></graphicData><size>(2,2)</size><statBases><MaxHitPoints>360</MaxHitPoints><Flammability>0</Flammability></statBases>
+  </ThingDef>
+
+
+  <ThingDef Name="NullIE_Vex_FactoryItemBase" ParentName="ResourceBase" Abstract="True">
+    <thingClass>ThingWithComps</thingClass><stackLimit>1</stackLimit><tradeability>None</tradeability><thingSetMakerTags Inherit="False"/>
+    <thingCategories><li>Manufactured</li></thingCategories><statBases><Mass>1</Mass><MarketValue>0</MarketValue><DeteriorationRate>0</DeteriorationRate></statBases>
+  </ThingDef>
+
+  <ThingDef ParentName="NullIE_Vex_FactoryItemBase">
+    <defName>NullIE_Vex_FirstCore</defName><label>原初共生核心</label>
+    <description>整座厂房熄灭后留下的唯一活体核心。可由殖民者分析以开放原初共生技术；分析保留核心，不可用作普通女王信息核。</description>
+    <graphicData><texPath>NullIE/Item/Core</texPath><graphicClass>Graphic_Single</graphicClass><color>(218,165,80)</color></graphicData><comps>
+      <li Class="CompProperties_CompAnalyzableUnlockResearch">
+        <analysisID>1847210573</analysisID><requiresMechanitor>false</requiresMechanitor><analysisDurationHours>1</analysisDurationHours><destroyedOnAnalyzed>false</destroyedOnAnalyzed>
+        <completedLetterLabel>完成原初核心分析</completedLetterLabel><completedLetter>{PAWN_labelShort}已解读原初共生核心。研究台现在可以开展{RESEARCH}。</completedLetter><completedLetterDef>PositiveEvent</completedLetterDef>
+        <activateTexPath>NullIE/Item/Core</activateTexPath><activateLabelString>分析原初核心</activateLabelString><activateDescString>在研究台分析这个核心。</activateDescString>
+        <jobString>分析原初核心</jobString><guiLabelString>选择分析人员</guiLabelString><inspectString>可由殖民者在研究台分析。</inspectString>
+        <targetingParameters><canTargetBuildings>false</canTargetBuildings><canTargetAnimals>false</canTargetAnimals><canTargetMechs>false</canTargetMechs><onlyTargetControlledPawns>true</onlyTargetControlledPawns></targetingParameters>
+      </li></comps>
+  </ThingDef>
+
+
+  <ThingDef ParentName="NullIE_Vex_FactoryItemBase">
+    <defName>NullIE_Vex_FactoryLocator</defName><label>原初坐标译码器</label>
+    <description>从普通维克萨女王信息核中提取的坐标。由殖民者启用，成功建立原初机巢地点后消耗。</description>
+    <graphicData><texPath>NullIE/Item/Core</texPath><graphicClass>Graphic_Single</graphicClass><color>(124,172,194)</color></graphicData><comps><li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>追踪原初坐标</useLabel><useDuration>180</useDuration></li><li Class="CompProperties"><compClass>NullIE.VexFactoryLocator</compClass></li></comps>
+  </ThingDef>
+
+
+  <RecipeDef>
+    <defName>NullIE_Vex_DecodeFactory</defName><label>译出零号工厂坐标</label>
+    <description>在机械加工台解读一枚普通维克萨信息核，制成坐标译码器。</description>
+    <jobString>正在解读零号工厂坐标。</jobString><workAmount>1200</workAmount><researchPrerequisite>NullIE_Vex_AdvancedSymbiosis</researchPrerequisite>
+    <ingredients><li><filter><thingDefs><li>NullIE_Vex_Core</li></thingDefs></filter><count>1</count></li></ingredients><fixedIngredientFilter><thingDefs><li>NullIE_Vex_Core</li></thingDefs></fixedIngredientFilter>
+    <products><NullIE_Vex_FactoryLocator>1</NullIE_Vex_FactoryLocator></products><recipeUsers><li>TableMachining</li></recipeUsers>
+  </RecipeDef>
+
+
+  <IncidentDef><defName>NullIE_Vex_FactoryRumour</defName><label>失控工厂信号</label><category>Misc</category><targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>NullIE.VexFactorySiteEvent</workerClass><baseChance>.6</baseChance><minRefireDays>14</minRefireDays><requireColonistsPresent>true</requireColonistsPresent>
+    <modExtensions><li Class="NullIE.VexSiteEventData"><part>NullIE_Vex_FactorySite</part></li></modExtensions></IncidentDef>
+
+  <IncidentDef><defName>NullIE_Vex_GraveSignal</defName><label>移动的机械残骸</label><category>Misc</category><targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>NullIE.VexFactorySiteEvent</workerClass><baseChance>1</baseChance><minRefireDays>10</minRefireDays><requireColonistsPresent>true</requireColonistsPresent>
+    <modExtensions><li Class="NullIE.VexSiteEventData"><part>NullIE_Vex_GraveSite</part></li></modExtensions></IncidentDef>
+
+  <IncidentDef><defName>NullIE_Vex_Scavengers</defName><label>战场清道夫</label><category>Misc</category><targetTags><li>Map_PlayerHome</li></targetTags>
+    <workerClass>NullIE.VexScavengers</workerClass><baseChance>1.8</baseChance><minRefireDays>5</minRefireDays><requireColonistsPresent>true</requireColonistsPresent>
+    <modExtensions><li Class="NullIE.VexSiteEventData"><eligibleMechs><li>Mech_Scyther</li><li>Mech_Lancer</li><li>Mech_Pikeman</li><li>Mech_CentipedeBlaster</li><li>Mech_CentipedeBurner</li><li>Mech_CentipedeGunner</li></eligibleMechs></li></modExtensions></IncidentDef>
+
+  <LetterDef><defName>NullIE_Vex_SalvageOffer</defName><label>清道夫的动向</label><letterClass>NullIE.VexScavengerLetter</letterClass><color>(200,161,104)</color><arriveSound>LetterArrive</arriveSound></LetterDef>
+</Defs>

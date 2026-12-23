@@ -1,0 +1,7 @@
+Asset type: ONE original Vexara RimWorld in-game 2D sprite, Blade-Stage4. Three-region reference board, NOT the output layout.
+1 LEFT: earlier stage of this individual. 2 UPPER RIGHT: family motif only. 3 LOWER RIGHT: metal rendering only. Evolve the outline substantially, not a reskin or a joint swap. Keep identity and east orientation; change proportions and appendage count. Make stage difference obvious as a black silhouette at 48px.
+Primary request: Split the near blade into a broad forked cleaver and a smaller hooked counterblade, retaining notch and slit optic. Raise a new swept shoulder fin and deepen forward lean. Keep the far scythe behind.
+Composition: One isolated animal in strict orthographic right-facing side profile. Head right tail left, no foreshortening. Far limbs occluded. Hide walking feet under mass, no standing gap. Centered with 8 percent margin, all parts intact. True transparent PNG. No other subjects, diagram, frames, text, ground, cast shadow or effects.
+Style: sparse uniform black outside contour, flat bone grey shell, graphite joints, only 4-6 values, single hard shadow plane. Keep the biological vs metal shapes readable at 48 pixels. No red, glitter, gradients, glossy rendering, cartoon faces, tiny greebles or realistic textures.
+
+References: Blade_east.png, Stage4_east.png, Stage4_east.png

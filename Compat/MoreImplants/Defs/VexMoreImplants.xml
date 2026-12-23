@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <NullIE.VexIntegration>
+    <defName>NullIE_Vex_Compat_MoreImplants</defName>
+    <protectSurgery>true</protectSurgery>
+  </NullIE.VexIntegration>
+</Defs>

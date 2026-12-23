@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>NullIE_Vex_LivingStorage</defName>
+    <label>活体储能</label>
+    <description>在共生巢独立培育蓄能虫。让成年蓄能虫主动向同族过载供能，或通过紧急重启清除维克萨的电磁迟滞。储能来自自身代谢，无须接入电网。</description>
+    <tab>NullIE_Vex_Research</tab>
+    <techLevel>Industrial</techLevel>
+    <baseCost>800</baseCost>
+    <researchViewX>5</researchViewX><researchViewY>4</researchViewY>
+    <prerequisites><li>NullIE_Vex_Network</li></prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NullIE_Vex_EnergyControl</defName>
+    <label>生物能量调控</label>
+    <description>蓄能虫可主动释放一次圆形能源脉冲，同时强化附近至多六名维克萨同伴，并解锁接触式孵化催化。</description>
+    <tab>NullIE_Vex_Research</tab>
+    <techLevel>Industrial</techLevel>
+    <baseCost>1000</baseCost>
+    <researchViewX>6</researchViewX><researchViewY>5</researchViewY>
+    <prerequisites><li>NullIE_Vex_LivingStorage</li></prerequisites>
+  </ResearchProjectDef>
+  <NullIE.VexRules>
+    <defName>NullIE_Vex_Physiology</defName>
+    <appearanceThresholds><li>0</li><li>0.3</li><li>0.55</li><li>0.8</li></appearanceThresholds>
+    <empCooldown>600</empCooldown>
+    <bands>
+      <li><threshold>0</threshold><effect>NullIE_Vex_EmpLight</effect></li>
+      <li><threshold>0.4</threshold><effect>NullIE_Vex_EmpMedium</effect></li>
+      <li><threshold>0.65</threshold><effect>NullIE_Vex_EmpHeavy</effect><stun>60</stun></li>
+      <li><threshold>0.75</threshold><effect>NullIE_Vex_EmpHeavy</effect><stun>120</stun></li>
+    </bands>
+  </NullIE.VexRules>
+  <NullIE.VexPower>
+    <defName>NullIE_Vex_Power</defName>
+    <capacity>100</capacity><awakeRate>3</awakeRate><sleepRate>6</sleepRate>
+    <interval>60</interval><combatGrace>180</combatGrace>
+    <overdrive>
+      <label>过载供能</label><icon>NullIE/UI/Caller</icon>
+      <description>强化一名可见同伴 15 秒：移速提高 25%，近战间隔缩短 20%，远程冷却缩短 15%。替代较弱的能源脉冲。</description>
+      <research>NullIE_Vex_LivingStorage</research><effect>NullIE_Vex_Overdrive</effect>
+      <radius>8</radius><cost>30</cost><cooldown>1800</cooldown>
+    </overdrive>
+    <restart>
+      <label>紧急重启</label><icon>NullIE/UI/FirstCore</icon>
+      <description>清除一名可见同伴的维克萨电磁迟滞。可临时唤醒断供同伴六游戏小时，不清除其他眩晕或伤势。</description>
+      <research>NullIE_Vex_LivingStorage</research>
+      <radius>5</radius><cost>40</cost><cooldown>3600</cooldown>
+    </restart>
+    <pulse>
+      <label>能源脉冲</label><icon>NullIE/UI/Storm</icon>
+      <description>强化周围至多六名可见同伴 12 秒：移速提高 15%，攻击冷却缩短 10%。不与过载叠加。</description>
+      <research>NullIE_Vex_EnergyControl</research><effect>NullIE_Vex_Pulse</effect>
+      <radius>6</radius><cost>60</cost><cooldown>3600</cooldown><limit>6</limit>
+    </pulse>
+  </NullIE.VexPower>
+  <HediffDef Name="NullIE_Vex_Timed" Abstract="True">
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad><tendable>false</tendable>
+  </HediffDef>
+  <HediffDef Name="NullIE_Vex_Interference" ParentName="NullIE_Vex_Timed" Abstract="True">
+    <isBad>true</isBad>
+    <description>机械传动器受到电磁干扰，移动短暂减慢。</description>
+    <comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>180</disappearsAfterTicks></li></comps>
+  </HediffDef>
+  <HediffDef ParentName="NullIE_Vex_Interference">
+    <defName>NullIE_Vex_EmpLight</defName><label>轻度电磁迟滞</label>
+    <stages><li><statFactors><MoveSpeed>0.85</MoveSpeed></statFactors></li></stages>
+  </HediffDef>
+  <HediffDef ParentName="NullIE_Vex_Interference">
+    <defName>NullIE_Vex_EmpMedium</defName><label>电磁迟滞</label>
+    <stages><li><statFactors><MoveSpeed>0.65</MoveSpeed></statFactors></li></stages>
+  </HediffDef>
+  <HediffDef ParentName="NullIE_Vex_Interference">
+    <defName>NullIE_Vex_EmpHeavy</defName><label>重度电磁迟滞</label>
+    <stages><li><statFactors><MoveSpeed>0.5</MoveSpeed></statFactors></li></stages>
+  </HediffDef>
+  <HediffDef ParentName="NullIE_Vex_Timed">
+    <defName>NullIE_Vex_Rush</defName><label>锯刃冲刺</label>
+    <description>锯镰关节全速运转，短暂加速追击。</description>
+    <comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>120</disappearsAfterTicks></li></comps>
+    <stages><li><statFactors><MoveSpeed>1.6</MoveSpeed></statFactors></li></stages>
+  </HediffDef>
+  <HediffDef ParentName="NullIE_Vex_Timed">
+    <defName>NullIE_Vex_Heat</defName><label>关节过热</label>
+    <description>冲刺后传动关节需要散热。</description><isBad>true</isBad>
+    <comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>180</disappearsAfterTicks></li></comps>
+    <stages><li><statFactors><MoveSpeed>0.75</MoveSpeed></statFactors></li></stages>
+  </HediffDef>
+  <HediffDef ParentName="NullIE_Vex_Timed">
+    <defName>NullIE_Vex_Overdrive</defName><label>过载供能</label>
+    <description>来自蓄能虫的强力电流使传动器短时超负荷运转。</description>
+    <comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>900</disappearsAfterTicks></li></comps>
+    <stages><li><statFactors><MoveSpeed>1.25</MoveSpeed><MeleeCooldownFactor>0.8</MeleeCooldownFactor><RangedCooldownFactor>0.85</RangedCooldownFactor></statFactors></li></stages>
+  </HediffDef>
+  <HediffDef ParentName="NullIE_Vex_Timed">
+    <defName>NullIE_Vex_Pulse</defName><label>能源脉冲</label>
+    <description>来自蓄能虫的脉冲提高了行动和攻击速度。</description>
+    <comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>720</disappearsAfterTicks></li></comps>
+    <stages><li><statFactors><MoveSpeed>1.15</MoveSpeed><MeleeCooldownFactor>0.9</MeleeCooldownFactor><RangedCooldownFactor>0.9</RangedCooldownFactor></statFactors></li></stages>
+  </HediffDef>
+</Defs>

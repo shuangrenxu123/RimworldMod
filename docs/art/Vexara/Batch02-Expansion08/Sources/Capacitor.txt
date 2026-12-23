@@ -1,0 +1,7 @@
+Asset type: ONE original Vexara RimWorld in-game 2D sprite, Capacitor. Three-region reference board, NOT the output layout.
+1 LEFT: family style only, invent a new species. 2 UPPER RIGHT: basic anatomy. 3 LOWER RIGHT: drawing economy. Do not duplicate any reference.
+Primary request: Small living accumulator insect, distinct huge drooping oval membranous energy abdomen on left with three curved graphite electrode ribs partially encircling it. Tiny organic head on right with short feelers, two overlapping shell lobes. No external battery, gun, lightning, wires or glow.
+Composition: One isolated animal in strict orthographic right-facing side profile. Head right tail left, no foreshortening. Far limbs occluded. Hide walking feet under mass, no standing gap. Centered with 8 percent margin, all parts intact. True transparent PNG. No other subjects, diagram, frames, text, ground, cast shadow or effects.
+Style: sparse uniform black outside contour, flat bone grey shell, graphite joints, only 4-6 values, single hard shadow plane. Keep the biological vs metal shapes readable at 48 pixels. No red, glitter, gradients, glossy rendering, cartoon faces, tiny greebles or realistic textures.
+
+References: Scrapper_east.png, Boomtick_east.png, Macrofly_east.png

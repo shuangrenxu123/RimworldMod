@@ -3,6 +3,24 @@
   <v1.7>
     <li>/</li>
     <li>1.7</li>
+    <li IfModActive="ludeon.rimworld.biotech">Compat/Biotech</li>
+    <li IfModActive="gogatio.mechanoidupgrades">Compat/MechanoidUpgrades</li>
+    <li IfModActive="lingluo.itemcuter">Compat/AutoCutter</li>
+    <li IfModActive="vanillaexpanded.vfefactory">Compat/VFEFactory</li>
+    <li IfModActive="shunter.overlordwarcasket">Compat/OverlordWarcasket</li>
+    <li IfModActive="kyzy.bioranch">Compat/BioRanch</li>
+    <li IfModActive="ingendum.animalapparelframework">Compat/AnimalApparel</li>
+    <li IfModActive="sambucher.adogsaidanimalprosthetics2">Compat/ADogSaid</li>
+    <li IfModActive="vat.epoeforked">Compat/EPOE</li>
+    <li IfModActive="lts.i">Compat/IntegratedImplants</li>
+    <li IfModActive="sarg.alphaimplants">Compat/AlphaImplants</li>
+    <li IfModActive="ax.zero.moreimplants">Compat/MoreImplants</li>
+    <li IfModActive="vanillaexpanded.vgeneticse">Compat/Genetics</li>
+    <li IfModActive="rimbot.hivewarcasket">Compat/HiveWarcasket</li>
+    <li IfModActive="sarg.alphamechs">Compat/AlphaMechs</li>
+    <li IfModActive="mlie.reinforcedmechanoid2">Compat/ReinforcedMechs</li>
+    <li IfModActive="vanillaquestsexpanded.dronefactory">Compat/DroneFactory</li>
+    <li IfModActive="samael.npcmechsandanimals">Compat/NPCMechs</li>
     <li IfModActive="vanillaexpanded.achievements">Compat/Achievements</li>
   </v1.7>
 </loadFolders>

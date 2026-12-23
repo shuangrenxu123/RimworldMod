@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="AutocannonTurret">
+    <defName>NullIE_Vex_Rail</defName>
+    <label>磁轨棘塔</label>
+    <description>通电后沿磁轨发射高穿甲骨刺。初始弹仓为空，每单位机械生质可压制五发，满仓五十发。射击不产生爆炸或电磁干扰。</description>
+    <graphicData><texPath>NullIE/Building/SentryBase</texPath><drawSize>(2,2)</drawSize></graphicData>
+    <uiIconPath>NullIE/UI/Sentry</uiIconPath>
+    <designationCategory>VFEI2_Insectoids</designationCategory>
+    <statBases><ShootingAccuracyTurret>0.97</ShootingAccuracyTurret></statBases>
+    <costList>
+      <Steel>200</Steel><Plasteel>25</Plasteel><ComponentIndustrial>5</ComponentIndustrial><NullIE_Vex_Core>1</NullIE_Vex_Core>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Forbiddable"/>
+      <li Class="CompProperties_Power"><compClass>CompPowerTrader</compClass><basePowerConsumption>250</basePowerConsumption></li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="CompProperties_Refuelable">
+        <fuelFilter><thingDefs><li>NullIE_Vex_Biomass</li></thingDefs></fuelFilter>
+        <fuelLabel>弹仓生质（每单位五发）</fuelLabel><fuelGizmoLabel>磁轨弹仓</fuelGizmoLabel><outOfFuelMessage>缺少机械生质</outOfFuelMessage>
+        <fuelCapacity>10</fuelCapacity><fuelMultiplier>1</fuelMultiplier><initialFuelPercent>0</initialFuelPercent>
+        <autoRefuelPercent>0.001</autoRefuelPercent><minimumFueledThreshold>0.1999</minimumFueledThreshold>
+        <allowRefuelIfNotEmpty>true</allowRefuelIfNotEmpty><factorByDifficulty>false</factorByDifficulty>
+        <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed><showFuelGizmo>true</showFuelGizmo>
+        <fuelIconPath>NullIE/Item/Core</fuelIconPath>
+      </li>
+    </comps>
+    <building>
+      <leavingsBlacklist><li>NullIE_Vex_Core</li></leavingsBlacklist>
+      <turretGunDef>NullIE_Vex_RailGun</turretGunDef>
+      <turretBurstWarmupTime>2.5</turretBurstWarmupTime><turretBurstCooldownTime>4.5</turretBurstCooldownTime>
+    </building>
+    <researchPrerequisites><li>NullIE_Vex_RailTech</li></researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>NullIE_Vex_RailGun</defName><label>磁轨发射器</label><description>以电磁轨道加速致密骨刺。</description>
+    <graphicData><texPath>NullIE/Building/SentryTop</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases>
+      <AccuracyTouch>0.35</AccuracyTouch><AccuracyShort>0.65</AccuracyShort><AccuracyMedium>0.85</AccuracyMedium><AccuracyLong>0.8</AccuracyLong>
+      <RangedWeapon_Cooldown>4.5</RangedWeapon_Cooldown><DeteriorationRate>0</DeteriorationRate><Mass>40</Mass><Flammability>0</Flammability>
+    </statBases>
+    <verbs><li>
+      <verbClass>Verb_Shoot</verbClass><defaultProjectile>NullIE_Vex_RailSpine</defaultProjectile>
+      <warmupTime>0</warmupTime><range>32</range><burstShotCount>1</burstShotCount><consumeFuelPerShot>0.2</consumeFuelPerShot>
+      <soundCast>Shot_TurretSniper</soundCast><soundCastTail>GunTail_Heavy</soundCastTail><muzzleFlashScale>12</muzzleFlashScale>
+    </li></verbs>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>NullIE_Vex_RailSpine</defName><label>磁轨骨刺</label>
+    <graphicData><texPath>NullIE/Projectile/Spine</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <projectile><damageDef>Bullet</damageDef><damageAmountBase>32</damageAmountBase><armorPenetrationBase>0.65</armorPenetrationBase><speed>120</speed></projectile>
+  </ThingDef>
+</Defs>

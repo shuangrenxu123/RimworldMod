@@ -1,0 +1,7 @@
+Asset type: ONE original Vexara RimWorld in-game 2D sprite, Riveter-Stage3. Three-region reference board, NOT the output layout.
+1 LEFT: edit previous stage, change ONLY the specified organs. Keep species, orientation, pose, proportions, eye and silhouette. 2 UPPER RIGHT: baseline anatomy. 3 LOWER RIGHT: material style ONLY, no mantis scythes.
+Primary request: One recessed steel guide replaces the upper lip of the organic groove; three exposed steel rivet tips and a small dark feed joint. Keep original natural abdomen.
+Composition: One isolated animal in strict orthographic right-facing side profile. Head right tail left, no foreshortening. Far limbs occluded. Hide walking feet under mass, no standing gap. Centered with 8 percent margin, all parts intact. True transparent PNG. No other subjects, diagram, frames, text, ground, cast shadow or effects.
+Style: sparse uniform black outside contour, flat bone grey shell, graphite joints, only 4-6 values, single hard shadow plane. Keep the biological vs metal shapes readable at 48 pixels. No red, glitter, gradients, glossy rendering, cartoon faces, tiny greebles or realistic textures.
+
+References: Riveter_east.png, Riveter_east.png, Stage3_east.png

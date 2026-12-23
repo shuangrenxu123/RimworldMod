@@ -1,0 +1,38 @@
+﻿名称,母版,相对路径,生物甲壳,软组织,机械,骨质,琥珀
+拾械工虫 20%,Batch01-Evolution08\Scrapper\Scrapper_east.png,Scrapper/Scrapper_east.png,33157,9843,5718,8506,0
+拾械工虫 30%,Batch01-Evolution08\Scrapper\Stage2_east.png,Scrapper/Stage2_east.png,30589,9247,6411,8335,0
+拾械工虫 55%,Batch01-Evolution08\Scrapper\Stage3_east.png,Scrapper/Stage3_east.png,16697,7240,19610,8050,0
+拾械工虫 80%,Batch03-Revision09\Scrapper\Stage4_east.png,Scrapper/Stage4_east.png,11388,5069,28757,0,0
+锯刃猎虫 40%,Batch01-Evolution08\Ripsaw\Ripsaw_east.png,Ripsaw/Ripsaw_east.png,39861,5392,16699,0,0
+锯刃猎虫 55%,Batch01-Evolution08\Ripsaw\Stage3_east.png,Ripsaw/Stage3_east.png,17168,9589,31320,0,0
+锯刃猎虫 80%,Batch01-Evolution08\Ripsaw\Stage4_east.png,Ripsaw/Stage4_east.png,8244,8488,38393,0,163
+熔甲卫虫 65%,Batch01-Evolution08\Ironclad\Ironclad_east.png,Ironclad/Ironclad_east.png,26581,6971,17615,0,0
+熔甲卫虫 80%,Batch03-Ironclad18\Ironclad\Stage4_east.png,Ironclad/Stage4_east.png,10424,6926,28621,0,0
+铸巢女王 80%,Batch01-Evolution08\Queen\Queen_east.png,Queen/Queen_east.png,11947,12561,32699,0,50
+缝械工虫 35%,Batch02-Expansion08\Stitcher\Stitcher_east.png,Stitcher/Stitcher_east.png,28418,6317,7580,0,0
+缝械工虫 55%,Batch03-Revision09\Stitcher\Stage3_east.png,Stitcher/Stage3_east.png,10599,5906,24572,0,0
+缝械工虫 80%,Batch03-Revision09\Stitcher\Stage4_east.png,Stitcher/Stage4_east.png,6276,7625,31799,0,0
+铆刺猎虫 50%,Batch02-Expansion08\Riveter\Riveter_east.png,Riveter/Riveter_east.png,23131,4987,10778,0,0
+铆刺猎虫 55%,Batch02-Expansion08\Riveter\Stage3_east.png,Riveter/Stage3_east.png,18766,2316,16110,0,0
+铆刺猎虫 80%,Batch03-Revision09\Riveter\Stage4_east.png,Riveter/Stage4_east.png,4559,3735,30509,0,0
+破城卫虫 70%,Batch03-Breacher14\Breacher\Breacher_east.png,Breacher/Breacher_east.png,28800,9118,21368,0,0
+破城卫虫 80%,Batch03-Breacher15\Breacher\Stage4_east.png,Breacher/Stage4_east.png,12633,9764,33866,0,0
+蚀机幼虫 10%,Batch02-Expansion08\Larva\Larva_east.png,Larva/Larva_east.png,8685,30331,782,0,0
+蓄能虫 40%,Batch03-Guard10\Capacitor\Capacitor_east.png,Capacitor/Capacitor_east.png,6052,42728,8776,0,6040
+蚀甲·重炮 80%,Batch02-Expansion08\Blaster\Blaster_east.png,Blaster/Blaster_east.png,8014,3574,24094,0,302
+野生维克萨巢,Batch02-Expansion08\Building\WildHive.png,Building/WildHive.png,84517,17996,7003,0,0
+人造共生巢,Batch02-Expansion08\Building\ColonyHive.png,Building/ColonyHive.png,25711,18338,69928,0,55
+蚀刃共生体 70%,Batch03-Symbiosis08\Blade\Blade_east.png,Blade/Blade_east.png,5979,5404,50141,0,0
+蚀刃共生体 80%,Batch03-Symbiosis08\Blade\Stage4_east.png,Blade/Stage4_east.png,2726,4285,44882,0,0
+蚀矛共生体 75%,Batch03-Symbiosis08\Lance\Lance_east.png,Lance/Lance_east.png,10158,3940,34875,0,0
+蚀矛共生体 80%,Batch03-Symbiosis08\Lance\Stage4_east.png,Lance/Stage4_east.png,4396,4259,40537,0,0
+蚀针共生体 75%,Batch03-Symbiosis08\Pike\Pike_east.png,Pike/Pike_east.png,2688,1598,8218,0,25
+蚀针共生体 80%,Batch03-Symbiosis08\Pike\Stage4_east.png,Pike/Stage4_east.png,3004,0,12993,0,0
+万械母虫 65%,Batch03-Symbiosis08\Fabricator\Fabricator_east.png,Fabricator/Fabricator_east.png,12955,11671,27301,0,479
+万械母虫 80%,Batch03-Symbiosis08\Fabricator\Stage4_east.png,Fabricator/Stage4_east.png,7408,2705,37615,0,311
+蚀甲·燃烧 80%,Batch03-Symbiosis08\Burner\Burner_east.png,Burner/Burner_east.png,5879,2525,30982,0,0
+蚀甲·机枪 80%,Batch03-Symbiosis08\Gunner\Gunner_east.png,Gunner/Gunner_east.png,4387,1837,24497,0,0
+蚀盾共生体 80%,Batch03-Symbiosis08\Shield\Shield_east.png,Shield/Shield_east.png,9084,7819,41177,0,13
+蚀巢共生体 85%,Batch03-Symbiosis08\Brood\Brood_east.png,Brood/Brood_east.png,13617,4073,47447,0,0
+铸骸巨虫 85%,Batch03-Symbiosis08\Dreadnought\Dreadnought_east.png,Dreadnought/Dreadnought_east.png,10677,7011,33842,0,54
+临时铸卫 70%,Batch03-Symbiosis08\Drone\Drone_east.png,Drone/Drone_east.png,11765,8761,29994,0,211

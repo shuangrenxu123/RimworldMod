@@ -1,0 +1,7 @@
+Asset type: ONE original Vexara RimWorld in-game 2D sprite, Dreadnought. Three-region reference board, NOT the output layout.
+1 LEFT: silhouette inspiration only. 2 UPPER RIGHT: material language. 3 LOWER RIGHT: organic detail economy. Invent a distinct species.
+Primary request: Original massive assault beetle, living jaw and antennae. One towering armored slab on humped back, twin huge blunt mechanical impact forearms overlapping in profile, low abdomen with three broad heat vents. No centipede chassis, guns, wheels or single horn.
+Composition: One isolated animal in strict orthographic right-facing side profile. Head right tail left, no foreshortening. Far limbs occluded. Hide walking feet under mass, no standing gap. Centered with 8 percent margin, all parts intact. True transparent PNG. No other subjects, diagram, frames, text, ground, cast shadow or effects.
+Style: sparse uniform black outside contour, flat bone grey shell, graphite joints, only 4-6 values, single hard shadow plane. Keep the biological vs metal shapes readable at 48 pixels. No red, glitter, gradients, glossy rendering, cartoon faces, tiny greebles or realistic textures.
+
+References: Stage4_east.png, Breacher_east.png, Queen_east.png

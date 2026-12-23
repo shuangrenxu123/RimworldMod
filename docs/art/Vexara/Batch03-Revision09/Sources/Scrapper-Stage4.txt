@@ -1,0 +1,7 @@
+Asset type: ONE original Vexara RimWorld in-game 2D sprite, Scrapper-Stage4. Three-region reference board, NOT the output layout.
+1 LEFT: earlier form, retain species, face and orientation but radically change outer contour and proportions as described. 2 TOP RIGHT: old draft for material cues only, DO NOT keep its silhouette. 3 BOTTOM RIGHT: line style ONLY, no anatomy transfer. Obvious shape change in silhouette at 48px, not a joint swap. Living insect first. No walking legs.
+Primary request: Extend gripping mouth into a large three-fingered salvage claw. Show distinct rounded upper and lower pincers with a shorter thumb in between. Expand rear cargo abdomen upward and backward into a tall angular hump with two load-bearing metal arches around visible living storage tissue. Preserve small head and feelers. No boxes or detached tools.
+Composition: One isolated animal in strict orthographic right-facing side profile. Head right tail left, no foreshortening. Far limbs occluded. Hide walking feet under mass, no standing gap. Centered with 8 percent margin, all parts intact. True transparent PNG. No other subjects, diagram, frames, text, ground, cast shadow or effects.
+Style: sparse uniform black outside contour, flat bone grey shell, graphite joints, only 4-6 values, single hard shadow plane. Keep the biological vs metal shapes readable at 48 pixels. No red, glitter, gradients, glossy rendering, cartoon faces, tiny greebles or realistic textures.
+
+References: Stage3_east.png, Stage4_east.png, Stage4_east.png

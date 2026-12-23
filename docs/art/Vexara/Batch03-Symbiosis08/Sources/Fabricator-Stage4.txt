@@ -1,0 +1,7 @@
+Asset type: ONE original Vexara RimWorld in-game 2D sprite, Fabricator-Stage4. Three-region reference board, NOT the output layout.
+1 LEFT: earlier stage of this individual. 2 UPPER RIGHT: family motif only. 3 LOWER RIGHT: metal rendering only. Evolve the outline substantially, not a reskin or a joint swap. Keep identity and east orientation; change proportions and appendage count. Make stage difference obvious as a black silhouette at 48px.
+Primary request: Rear spool bifurcates into a raised twin winch hump. Lift two new long jointed precision tongs above shoulders forming an open arch, enlarge the third lower pincer, change crest into a branched nerve comb. Keep heavy organic abdomen, small head, no eggs.
+Composition: One isolated animal in strict orthographic right-facing side profile. Head right tail left, no foreshortening. Far limbs occluded. Hide walking feet under mass, no standing gap. Centered with 8 percent margin, all parts intact. True transparent PNG. No other subjects, diagram, frames, text, ground, cast shadow or effects.
+Style: sparse uniform black outside contour, flat bone grey shell, graphite joints, only 4-6 values, single hard shadow plane. Keep the biological vs metal shapes readable at 48 pixels. No red, glitter, gradients, glossy rendering, cartoon faces, tiny greebles or realistic textures.
+
+References: Fabricator_east.png, Queen_east.png, Stage4_east.png

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <NullIE.VexIntegration>
+    <defName>NullIE_Vex_Compat_MechanoidUpgrades</defName>
+    <requireFilter>true</requireFilter>
+    <rejectFilter>MU_AllowCorpsesWithUpgrades</rejectFilter>
+  </NullIE.VexIntegration>
+</Defs>

@@ -1,0 +1,7 @@
+Asset type: ONE original Vexara RimWorld in-game 2D sprite, Gunner. Three-region reference board, NOT the output layout.
+1 LEFT: silhouette inspiration only. 2 UPPER RIGHT: material language. 3 LOWER RIGHT: organic detail economy. Invent a distinct species. Machine host dominates, visibly invaded by living chitin and tendons; not an insect carrying a gun. No human limbs.
+Primary request: Centipede gunner sibling. Ringed machine body with short rotary cluster of stepped narrow barrels at front instead of single heavy cannon. Tall ribbed organic feed drum with curved ammunition tendon running along flank. No fuel bladder.
+Composition: One isolated animal in strict orthographic right-facing side profile. Head right tail left, no foreshortening. Far limbs occluded. Hide walking feet under mass, no standing gap. Centered with 8 percent margin, all parts intact. True transparent PNG. No other subjects, diagram, frames, text, ground, cast shadow or effects.
+Style: sparse uniform black outside contour, flat bone grey shell, graphite joints, only 4-6 values, single hard shadow plane. Keep the biological vs metal shapes readable at 48 pixels. No red, glitter, gradients, glossy rendering, cartoon faces, tiny greebles or realistic textures.
+
+References: Blaster_east.png, Riveter_east.png, Stage4_east.png

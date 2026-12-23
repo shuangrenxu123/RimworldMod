@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>NullIE_Vex_Salvage</defName>
+    <label>外派机械识别</label>
+    <description>仅处理登记的敌对外乡人和海盗机械遗骸，不开放中立或任务单位。</description>
+    <tab>NullIE_Vex_Research</tab>
+    <techLevel>Industrial</techLevel>
+    <baseCost>650</baseCost>
+    <researchViewX>6</researchViewX>
+    <researchViewY>6</researchViewY>
+    <prerequisites>
+      <li>NullIE_Vex_Analysis</li>
+      <li>NullIE_Vex_Light</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <NullIE.VexOrigin>
+    <defName>NullIE_Vex_ForeignLight</defName>
+    <research>NullIE_Vex_Salvage</research>
+    <factions>
+      <li>OutlanderCivil</li>
+      <li>OutlanderRough</li>
+      <li MayRequire="Ludeon.RimWorld.Biotech">OutlanderRoughPig</li>
+      <li MayRequire="Ludeon.RimWorld.Biotech">PirateYttakin</li>
+      <li>Pirate</li>
+      <li MayRequire="Ludeon.RimWorld.Biotech">PirateWaster</li>
+    </factions>
+    <hosts>
+      <li>Mech_Scyther</li>
+      <li>Mech_Pikeman</li>
+    </hosts>
+  </NullIE.VexOrigin>
+  <NullIE.VexOrigin>
+    <defName>NullIE_Vex_ForeignHeavy</defName>
+    <research>NullIE_Vex_Salvage</research>
+    <factions>
+      <li>Pirate</li>
+      <li MayRequire="Ludeon.RimWorld.Biotech">PirateWaster</li>
+    </factions>
+    <hosts>
+      <li>Mech_CentipedeGunner</li>
+    </hosts>
+  </NullIE.VexOrigin>
+</Defs>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Repair permission only. This does not register hosts or change gestation. -->
+  <NullIE.VexRepairList>
+    <defName>NullIE_Vex_ColonyRepairs</defName>
+    <races>
+      <li>Mech_Lifter</li><li>Mech_Constructoid</li><li>Mech_Agrihand</li>
+      <li>Mech_Cleansweeper</li><li>Mech_Fabricor</li><li>Mech_Paramedic</li>
+      <li>Mech_Tunneler</li><li>Mech_Militor</li><li>Mech_Legionary</li>
+      <li>Mech_Tesseron</li><li>Mech_Scorcher</li><li>Mech_Scyther</li>
+      <li>Mech_Lancer</li><li>Mech_Pikeman</li><li>Mech_CentipedeBlaster</li>
+      <li>Mech_CentipedeBurner</li><li>Mech_CentipedeGunner</li>
+      <li>Mech_Centurion</li><li>Mech_Warqueen</li><li>Mech_Diabolus</li>
+    </races>
+  </NullIE.VexRepairList>
+</Defs>

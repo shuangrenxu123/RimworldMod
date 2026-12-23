@@ -1,0 +1,7 @@
+Asset type: ONE original Vexara RimWorld in-game 2D sprite, Drone. Three-region reference board, NOT the output layout.
+1 LEFT: silhouette inspiration only. 2 UPPER RIGHT: material language. 3 LOWER RIGHT: organic detail economy. Invent a distinct species.
+Primary request: Small disposable melee guard. Incomplete shell over simple exposed dark mechanical rib frame. One angular scavenged face plate and paired short hooked cutting jaws. Compact immature rear with visible soft segment. No full armor, ranged weapon, cargo or long blades.
+Composition: One isolated animal in strict orthographic right-facing side profile. Head right tail left, no foreshortening. Far limbs occluded. Hide walking feet under mass, no standing gap. Centered with 8 percent margin, all parts intact. True transparent PNG. No other subjects, diagram, frames, text, ground, cast shadow or effects.
+Style: sparse uniform black outside contour, flat bone grey shell, graphite joints, only 4-6 values, single hard shadow plane. Keep the biological vs metal shapes readable at 48 pixels. No red, glitter, gradients, glossy rendering, cartoon faces, tiny greebles or realistic textures.
+
+References: Scrapper_east.png, Larva_east.png, Stage4_east.png

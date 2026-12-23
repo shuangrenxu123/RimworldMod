@@ -1,4 +1,4 @@
-﻿import csv
+import csv
 import unittest
 from test_geneline import defs, ROOT
 from xml.etree import ElementTree as E
@@ -25,6 +25,10 @@ class Content(unittest.TestCase):
                 root=E.parse(file).getroot()
                 for node in root.iter():
                     if node.tag not in ("uiIconPath","texPath","waveIconPath"):continue
+                    if file.name == 'VexaraBiomass.xml':
+                        self.assertEqual(node.text, 'Things/Item/Resource/AnimalProductRaw/InsectJelly')
+                        self.assertIs(node, root.find("ThingDef[defName='NullIE_Vex_Biomass']/graphicData/texPath"))
+                        continue
                     self.assertTrue(node.text.startswith("NullIE/"))
                     suffixes=("_south","_east","_north") if "/Pawn/" in node.text else ("",)
                     expected.update("Textures/"+node.text+s+".png" for s in suffixes)

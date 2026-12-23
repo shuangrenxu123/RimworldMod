@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchTabDef>
+    <defName>NullIE_Vex_Research</defName>
+    <label>维克萨</label>
+    <generalTitle>维克萨共生技术</generalTitle>
+    <generalDescription>研究虫群如何利用工业材料维持机械组织。</generalDescription>
+  </ResearchTabDef>
+  <ResearchProjectDef>
+    <defName>NullIE_Vex_Symbiosis</defName>
+    <label>维克萨共生学</label>
+    <description>在生物燃料精炼厂将钢铁或塑钢加工成机械生质。维克萨用这种富含金属微粒的胶质连接甲壳与机械结构。</description>
+    <tab>NullIE_Vex_Research</tab>
+    <baseCost>800</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>VFEI2_StandardHivetech</li>
+      <li>BiofuelRefining</li>
+    </prerequisites>
+    <researchViewX>1</researchViewX>
+    <researchViewY>1</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NullIE_Vex_IndustrialConversion</defName>
+    <label>工业生质转化</label>
+    <description>在生物燃料精炼厂拆散工业零部件或高级零部件，将其中的精密结构转化为机械生质。此过程不可逆。</description>
+    <tab>NullIE_Vex_Research</tab>
+    <baseCost>600</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites><li>NullIE_Vex_Symbiosis</li></prerequisites>
+    <researchViewX>2</researchViewX>
+    <researchViewY>1</researchViewY>
+  </ResearchProjectDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>NullIE_Vex_Biomass</defName>
+    <label>机械生质</label>
+    <description>裹着金属微粒的暗红胶质。维克萨用它填补机械关节与活组织之间的空隙。不能食用。</description>
+    <!-- VX102: temporary tinted Core graphic, not a food definition. -->
+    <graphicData>
+      <texPath>Things/Item/Resource/AnimalProductRaw/InsectJelly</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <color>(139, 48, 51)</color>
+    </graphicData>
+    <stackLimit>75</stackLimit>
+    <tradeability>None</tradeability>
+    <statBases>
+      <MaxHitPoints>70</MaxHitPoints>
+      <Mass>0.12</Mass>
+      <MarketValue>4</MarketValue>
+      <Flammability>0.4</Flammability>
+      <DeteriorationRate>1</DeteriorationRate>
+    </statBases>
+    <thingCategories><li>Manufactured</li></thingCategories>
+  </ThingDef>
+
+  <RecipeDef Name="NullIE_Vex_ConversionBase" Abstract="True">
+    <recipeUsers><li>BiofuelRefinery</li></recipeUsers>
+    <jobString>正在精炼机械生质。</jobString>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Cremate</effectWorking>
+    <soundWorking>Recipe_Cremate</soundWorking>
+  </RecipeDef>
+  <RecipeDef ParentName="NullIE_Vex_ConversionBase">
+    <defName>NullIE_Vex_RefineSteel</defName>
+    <label>精炼机械生质（钢铁）</label>
+    <description>消耗10份钢铁，精炼出2份机械生质。</description>
+    <researchPrerequisite>NullIE_Vex_Symbiosis</researchPrerequisite>
+    <workAmount>500</workAmount>
+    <ingredients><li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>10</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>Steel</li></thingDefs></fixedIngredientFilter>
+    <products><NullIE_Vex_Biomass>2</NullIE_Vex_Biomass></products>
+  </RecipeDef>
+  <RecipeDef ParentName="NullIE_Vex_ConversionBase">
+    <defName>NullIE_Vex_RefinePlasteel</defName>
+    <label>精炼机械生质（塑钢）</label>
+    <description>消耗10份塑钢，精炼出8份机械生质。</description>
+    <researchPrerequisite>NullIE_Vex_Symbiosis</researchPrerequisite>
+    <workAmount>900</workAmount>
+    <ingredients><li><filter><thingDefs><li>Plasteel</li></thingDefs></filter><count>10</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>Plasteel</li></thingDefs></fixedIngredientFilter>
+    <products><NullIE_Vex_Biomass>8</NullIE_Vex_Biomass></products>
+  </RecipeDef>
+  <RecipeDef ParentName="NullIE_Vex_ConversionBase">
+    <defName>NullIE_Vex_RefineComponent</defName>
+    <label>精炼机械生质（工业零部件）</label>
+    <description>消耗1个工业零部件，精炼出5份机械生质。</description>
+    <researchPrerequisite>NullIE_Vex_IndustrialConversion</researchPrerequisite>
+    <workAmount>750</workAmount>
+    <ingredients><li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>ComponentIndustrial</li></thingDefs></fixedIngredientFilter>
+    <products><NullIE_Vex_Biomass>5</NullIE_Vex_Biomass></products>
+  </RecipeDef>
+  <RecipeDef ParentName="NullIE_Vex_ConversionBase">
+    <defName>NullIE_Vex_RefineAdvanced</defName>
+    <label>精炼机械生质（高级零部件）</label>
+    <description>消耗1个高级零部件，精炼出20份机械生质。</description>
+    <researchPrerequisite>NullIE_Vex_IndustrialConversion</researchPrerequisite>
+    <workAmount>1800</workAmount>
+    <ingredients><li><filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter><count>1</count></li></ingredients>
+    <fixedIngredientFilter><thingDefs><li>ComponentSpacer</li></thingDefs></fixedIngredientFilter>
+    <products><NullIE_Vex_Biomass>20</NullIE_Vex_Biomass></products>
+  </RecipeDef>
+</Defs>
