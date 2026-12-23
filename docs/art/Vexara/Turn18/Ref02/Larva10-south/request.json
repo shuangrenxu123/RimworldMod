@@ -1,0 +1,19 @@
+{
+  "tag": "Larva10-south",
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "n": 1,
+  "response_format": "b64_json",
+  "refs": [
+    {
+      "name": "1-gray-pose.png",
+      "sha256": "45ff2cee75166891891150336420f5afacbfc200a2e62d2dcdaf2458b2504002"
+    },
+    {
+      "name": "2-east.png",
+      "sha256": "c9780bbc2fdadbd86e4ea8f0825c924731d982c2b783339804103fb32c551688"
+    }
+  ],
+  "master": "Turn17/Larva10/east.png",
+  "prompt": "SOUTH — tail at TOP, head toward viewer at BOTTOM, tool ends facing DOWN. ONE complete isolated original transparent RimWorld pawn game sprite. This is an exact turn of an existing model, NOT a redesign. Keep the same organ count, root surfaces, silhouette landmarks and proportions after projecting the body. All crops are details of one creature, NEVER duplicate a part from a crop. Elevated orthographic camera, absolute zero yaw. NO side profile. The spine runs vertically along the canvas center. y0–100 below is measured from the highest point to the lowest point of the creature. Visible height about 82 percent of a square 1024 canvas, generous transparent margins, all tips intact. No feet beyond those specifically readable in the master. No extra limbs or unrelated details. Black hand-inked contour and thinner decisive internal seams with flat opaque fills and just one restrained shadow tone per material. Natural cool lead chitin #79808C, pale soft body #A2A3A2, silver #CAD0D3 only for panels and edges, graphite #444B50 at joints. Preserve exact color placement of east image. Never add glow, chrome, lights, red flesh, green, grain, noise, decals, floor, cast shadow, lettering, diagrams, other creatures or checkerboard background. True transparent alpha.\n第一张只用已复核的北向灰阶作体节宽度参照，不作为直接翻转或上色底图。第二张东向只看软组织、分叉与节数。竖直细长，宽约高的 39%。y0–23 最小圆钝尾节，y23–46 后腹饱满，y46–68 最高肩节，y68–89 低矮头部带一处暗色嵌片，y89–100 两枚略不等长的短灰叉向下伸，根部相连、尖端留孔隙。三条横向弧缝逐段被近侧覆盖；没有纵向中缝、甲虫腿、面具、眼灯、螯臂、长角或尾针。若嘴在最右方、节缝近似竖线则失败。\nImage 1 NORTH is only spacing and shape reference. Reconstruct a fresh SOUTH view, changing which segment covers which. Image 2 original colors and four segments. Keep this soft grey larva EYЕLESS, NO black dot eyes, no extra face. Two short forks point down, never a needle. No amber.\nFINAL CHECK: SOUTH — tail at TOP, head toward viewer at BOTTOM, tool ends facing DOWN. No horizontal side view, no diagonal, no cut tips. Only one subject."
+}

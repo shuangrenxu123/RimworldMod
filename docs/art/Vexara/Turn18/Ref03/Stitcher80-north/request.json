@@ -1,0 +1,29 @@
+{
+  "model": "gpt-image-2.5",
+  "n": 1,
+  "size": "1024x1024",
+  "response_format": "b64_json",
+  "prompt": "Highest priority: DRAW BOTH EXPOSED SEWING HOOK ARMS. The last attempt lost both mechanical claws by copying a low-stage pose. In this overhead rear view the two hooks must make large open arches reaching upward OUTSIDE the left and right edges of the torso. Each arches over a long visible gap of TRANSPARENT background between arm and body. Not flush side panels. Do not omit either arm. Draw one and only one Stitcher 80% NORTH sprite. Top is forward.\nINPUT ROLES: 1 grayscale blocking sketch only, based on same-species lower stage, with two rough guide strokes marking the new 80% mechanical arms. Redraw those as curved, jointed, pointed blades matching the reference tools, NOT as grey pipes. Ignore low-stage coloring and shell design. Image 2 is the definitive 80% east identity. 3 is the single tail spool, 4 is the exact two raised dorsal hook assemblies including joints, 5 is the long snout needle and short underhook. These are crops, not separate animals. Use ONLY these five input assignments.\nEast has rear at left and nose at right; its actual tight dimensions are 464 by 305. Preserve identity, thickness and length, NOT side pose. Reconstruct in elevated orthographic game projection looking slightly down, exact vertical centerline, zero lateral yaw. NORTH: facing away at TOP, tail at BOTTOM, forward is UP. Hide only the eyes and ventral ROOTS behind the crown; the back of the head and the projecting central needle must be clearly visible. Full spread including equipment should be 59% of visible height. Height 82% of square, keep generous empty margins. Coordinates y0 to y100 are percentages of tight animal height from top to bottom. Do not stretch across canvas.\nANATOMY AND MATERIAL MAP:  Narrow sewing worker. Low segmented dark belly tucked under curved carapace. Rear carries ONE compact coiled tool cassette, ink-edged dark recessed reel with a short silver insert nested into rear shell, never a face or wheel on each side. A rigid small wedge-shaped slate head sits on the short neck. Two short pale upward swept tabs sit ON crown, not on mouth. One small black eye per lateral temple where visible. A SINGLE long thin tapered repair proboscis grows from lower center of snout: stout grey base, angular kink, thinner pointed dark needle, no hollow cannon, fork or saw. Walking legs barely two small folded dark notches against underside. No ivory worker mask or pincers. Stage 80: prominent raised circular spool at rump, one thick outer graphite hoop and recessed pale hub, dark belly beneath. One broad silver thoracic saddle plus smaller separate silver flank pads. Two elevated articulated sewing hooks emerge from DIFFERENT fore-aft sockets on TOP of saddle, one taller and behind other. Each has short dark base, angular backward elbow then thin grey arc reaching forward, descending to a hairline point. Offset them left/right so both read; never make a closed halo. Separate short hooked feeding tool tucked BELOW long mouth needle. Keep two little crown tabs much shorter than dorsal tools.\nVISIBLE ORDER AND OCCLUSION: Topmost central needle extends to y0, smaller hook partly behind it. Rear of brow at y19 hides eyes. Two thin tool tips point UP at y20 and y26 outside crown. Trace back via open curved elbows to separate saddle sockets y49 and y62. Near raised reel y72-97 covers only rearmost silver bevel. No hook below reel.\nTurn all attachments with the animal. Keep left and right homologues separated, near shell overlaps far edge. Never flip a flat bitmap. No extra limbs, unrelated pincers, new sensors, second face, repeated caterpillar rings or tank treads. Flat clean opaque fills, rounded hand inked black perimeter, narrower decisive internal seams. Soft organic asymmetry only within contour. Match reference values slate #79808C, cool silver #CAD0D3 only where shown, graphite joints #444B50. One restrained flat shadow tone. NO yellow, amber, orange, green, red, glow, grit, microtexture, gradient, specular shine, decals, cast shadow, ground, text, border, duplicate, checkerboard or vignette. Real transparent alpha around one complete centered uncut animal. Recheck both ends against requested direction before output.\n第一图改为同种北向姿势；第二至五图与南向同阶段资料相同，绝不使用失败南图。最上方是中央嘴针，短下钩仅部分可见，y19 起后脑遮住两个眼睛。左、右两侧细钩尖分别止于 y20、y26，弧形肘与头顶之间留空隙。沿每根弧回溯到 y49 和 y62 两个不同背部接口。中段是银鞍和分离侧垫。y72–97 单个近端大线轴压住银鞍后缘；轴心不画成瞳孔。下四分之一没有钩尖、针、脸和伸出尾后的线。即使外框接近正方形，若线轴仍在左侧而针朝右，也判失败。\nProjection check: 3 separate forward points at top: one central long mouth needle extending highest, one outside left hook and one outside right hook. Both dorsal arms are jointed mechanical sewing tools, NOT walking legs. Each has its own black socket staggered along the continuous broad pale silver saddle; on both sides, clear sky separates curved arms from neck and head. Forehead faces away, no visible eyes. Keep entire silhouette within 8 percent outer margins. Do not render the reference sheet.",
+  "refs": [
+    {
+      "name": "1-pose.png",
+      "sha256": "030bb6e542643841d7249927102c1ee32b296c17d988ba1c2628f8df4e5465c3"
+    },
+    {
+      "name": "2-east.png",
+      "sha256": "7f3a1e36c079e5e78904f8a5012292984104de68e35900de1ddde983b6971281"
+    },
+    {
+      "name": "3-detail1.png",
+      "sha256": "ca7d70c85505c3877f1c1493e62e65a1f20db565bcf2bab03a7df875bfb2dd23"
+    },
+    {
+      "name": "4-detail2.png",
+      "sha256": "6720f9166d39645e95a098a6ef1901c7025eaac2fe6faa9a7c458b8a75f76c59"
+    },
+    {
+      "name": "5-detail3.png",
+      "sha256": "40f3c5601905bc46a0eb38c9e94a55b690432e21a414610ee9129411774839e3"
+    }
+  ]
+}

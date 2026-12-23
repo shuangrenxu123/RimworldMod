@@ -1,0 +1,27 @@
+{
+  "tag": "Blade70-north",
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "n": 1,
+  "response_format": "b64_json",
+  "refs": [
+    {
+      "name": "1-east.png",
+      "sha256": "d0eb63fff0820cab56f225bb5f2a290ef71828c0abae9dc716a8fb95e760df5b"
+    },
+    {
+      "name": "2-detail1.png",
+      "sha256": "54a53e28237231a4840466b96098aba695f62c336ebb8ff012a4924ab95bb22a"
+    },
+    {
+      "name": "3-detail2.png",
+      "sha256": "3194490692cf92f1bce7252b7fa0d97fc6c6d6d57ff6a3ef2a99b3c74b99c0cb"
+    },
+    {
+      "name": "4-detail3.png",
+      "sha256": "44e6a32814bb87db20c42c2b89262c912e5de585e33598c7e2df70a1efb917c6"
+    }
+  ],
+  "master": "H01/Color/Blade/Blade_east.png",
+  "prompt": "NORTH — head and forward weapon ends at TOP, facing away, nearer tail BOTTOM. The back of the head and adjacent armor hide eyes, mouth and face entirely; no eyes on rear or back. ONE complete isolated original transparent RimWorld pawn game sprite. This is an exact turn of an existing model, NOT a redesign. Keep the same organ count, root surfaces, silhouette landmarks and proportions after projecting the body. All crops are details of one creature, NEVER duplicate a part from a crop. Elevated orthographic camera, absolute zero yaw. NO side profile. The spine runs vertically along the canvas center. y0–100 below is measured from the highest point to the lowest point of the creature. Visible height about 82 percent of a square 1024 canvas, generous transparent margins, all tips intact. No feet beyond those specifically readable in the master. No extra limbs or unrelated details. Black hand-inked contour and thinner decisive internal seams with flat opaque fills and just one restrained shadow tone per material. Natural cool lead chitin #79808C, pale soft body #A2A3A2, silver #CAD0D3 only for panels and edges, graphite #444B50 at joints. Preserve exact color placement of east image. Never add glow, chrome, lights, red flesh, green, grain, noise, decals, floor, cast shadow, lettering, diagrams, other creatures or checkerboard background. True transparent alpha.\nImage 1 is the full colored EAST identity, not pose. 2, 3, 4 are enlarged crops of this exact same stage: hood, far scythe and near blade root. Rotate these structures in 3D, never turn a bitmap. A mechanical Scyther host overtaken by Vexara. Preserve its sharply pointed wedge silver hood with a dark recessed slit under a forehead lip, tiny short swept feelers, slender dark neck, narrow folded graphite lower chassis with slate organic wedges inside. On EACH side exactly one high shoulder bearing, short blocky upper arm, bent elbow and ONE long hooked scythe with silver convex cutting back, dark scalloped inner edge and slender tip. Total TWO separate scythes, not four. A narrow tendon at each broken shoulder attaches to the blade arm. There must be air between each free blade and core. No human legs, no beetle abdomen. No amber. Full spread 72% of height. y0–18 two blade tips above the head at eleven and one oclock. y18–40 upper shield and backs of blade arms, two angular elbows outside the shield. y40–60 paired shoulder pivots converge into narrow back, y60–100 tapering folded tail chassis. No blades dangling from rump. Do not invent eyes: if a matched pair is visible put them on the far left and right temples with broad uninterrupted metal between, NEVER fused central eyes. Never convert a joint, hole or weapon into an eye. Keep authentic single optical assemblies as such.\nFINAL CHECK: NORTH — head and forward weapon ends at TOP, facing away, nearer tail BOTTOM. The back of the head and adjacent armor hide eyes, mouth and face entirely; no eyes on rear or back. No horizontal side view, no diagonal, no cut tips. Only one subject."
+}

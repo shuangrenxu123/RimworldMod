@@ -1,0 +1,37 @@
+{
+  "model": "gpt-image-2.5",
+  "prompt": "SCREEN LEFT = NEEDLE ONLY. CENTER = DISTINCT HEAD. SCREEN RIGHT = PINCER ONLY. Both separate arms point DOWN. SOUTH looking from the front and slightly above. The two arms extend DOWN flanking the head, never over its center. This creature is right-handed with the needle, so the viewer sees the straight pointed weapon ON THE LEFT. On the RIGHT of the image the only claw is an open C with two arcing pointed fingers, open towards bottom. Keep its inner gap transparent and empty. y0-21 a narrow swept stabilizer fork at rear behind shoulders, y17-39 softly folded rear sacs under it and a broad continuous silver backplate. y36-51 TWO widely separated shoulder sockets, each linked to a different tool. y46-73 a clearly distinct wedge head under its peaked hood and a recessed dark optical slit. If two temple eyes show, they are one at each outer edge, broad uninterrupted grey armor between them, never a circular central eye. y54-100 LEFT one outward elbow then two silver collars on the base of a single long thin straight needle extending toward 6 oclock, with the tip alone at y100. y52-94 RIGHT a different thick knuckle and two hooked pincer tips with a deep OPEN notch. Beneath chin y76-100 the middle of the screen is TRANSPARENT.\nMake a NEW orthographic 2D transparent RimWorld game pawn of the Vexara Lance 80% mechanical evolution stage. ONE upright image with the longitudinal centerline vertical on screen. No yaw, diagonal, side view, or sheet. Rotate the individual, do not rotate a bitmap.\nCRITICAL CORRECTION TO THE SIDE PROFILE: the pointed tubular weapon seen BETWEEN the claw tips in Image 1 is only there because in profile the far and near limbs align. They are NOT ONE object. Separate the two projected limbs in the new view. The spiked shaft belongs to a totally independent arm with its own shoulder and pivot, NOT a central gun. The two crescent jaws share a single joint on the OTHER arm. Keep both arms clearly outside the torso and leave long open alpha channels around them. No third arm. No center cannon, barrel inside claw, muzzle under head, symmetric pair of claws, or symmetric pair of needles.\nINPUT ROLES: Image 1 is the approved 80 percent EAST identity, tight box 464 by 269. Image 2 isolates the distinct swept beak helmet; 3 the tucked graphite pivots and shoulder armor; 4 shows the outer silver upper jaw and deeper dark hooked return jaw (IGNORE the unrelated shaft that happens to project into their gap); 5 shows the other limb's horizontal needle assembly and collars only. 6 high rear stabilizer: a shorter tine and a swept blade growing from one raised organic counterweight, keep it compact and centered on the back. 7 lower stage grayscale trunk only to guide the direction of the carapace, NEVER copy its arm arrangement. These are all references to ONE animal, never duplicate a crop.\nRetain the original cool lead grey chitin #79808C, folded pale grey flesh #A2A3A2, silver mantle and blades #CAD0D3, graphite pivot cylinders #444B50. Flat broad color areas, one restrained plane of shadow per material and near-black hand inked outside contour, thinner internal seams. Minimize feet. No warmth, red, yellow signals, glow, texture, metal reflections, ground, shadow, labels, frame or checkerboard. Complete silhouette, about 82% of canvas height, including the outer tool tips with fully transparent margin all around. Return only one RGBA PNG.\nFINAL SCREEN CHECK: SCREEN LEFT = NEEDLE ONLY. CENTER = DISTINCT HEAD. SCREEN RIGHT = PINCER ONLY. Both separate arms point DOWN. A single pincer has TWO tips, one needle has ONE point. Do not pierce the gap of the claw with the needle.",
+  "n": 1,
+  "size": "1024x1024",
+  "response_format": "b64_json",
+  "refs": [
+    {
+      "name": "1-east.png",
+      "sha256": "0793a2a4a5fe7845c92753c35ab078eac9644fb4e29b037bd35765afae53584f"
+    },
+    {
+      "name": "2-head.png",
+      "sha256": "c0e1b79e6544a848114e423ed5b5e1db321ac7e4c1b188f6f1a807d2f590d325"
+    },
+    {
+      "name": "3-shoulders.png",
+      "sha256": "d52be8f53e31b96c2509dc93c24a10196c1a371aab2e2d473235b1d90f82b63f"
+    },
+    {
+      "name": "4-claw.png",
+      "sha256": "98aa833f7bd2b73a770eeac934686264adf09a6a694e1f35ba6cf79b242dee0d"
+    },
+    {
+      "name": "5-needle.png",
+      "sha256": "9b146ab0d16c5fdafd5638051a9b687e380e19578e2e519cfc74e96aa2b7fd72"
+    },
+    {
+      "name": "6-stabilizer.png",
+      "sha256": "96db03d3c73ac879dd29f9676656cfc1eeedd96beb6d75eaa4cf44ad96a4f160"
+    },
+    {
+      "name": "7-trunk-only.png",
+      "sha256": "4150a03ac79f49507ca30dbe663feee04435505af794da61c3eda269fa9fe713"
+    }
+  ]
+}

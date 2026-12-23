@@ -1,0 +1,33 @@
+{
+  "model": "gpt-image-2.5",
+  "prompt": "Vexara Lance 75 percent. NORTH: rear-facing, slight elevated camera, centerline vertical. The top is the far forward end. Keep the small muzzle beyond the head y0-12 and at most part of one band; remaining forward barrel is occluded. Crucial: from y12-40 show a complete, exposed, large angular HEAD seen from behind, not a little nozzle. It has a broad silver hood, triangular fin swept BACK toward viewer and a small graphite inset behind the fin. A thick dark crescent neck and two transparent notches on either side separate that helmet from the shoulders. No visible eye, beak opening or forward-facing visor. y35-56 the left and right compact hinged structures stand proud beside shoulder, not flush. y48-78 a separate wide sloped armor plate arcs down over the rear sac. Below this from y70-100 show the segmented, lobed cooling tissue, its diagonal dark organic tendon and broad taper. Do NOT allow the upper head to disappear into the back or replace it with a barrel. Do not copy the front face onto the back.\nMake a faithful turnaround from a side-view 2D RimWorld game sprite. ONE pawn only. IMAGE 1: a rough positional guide ONLY; replace all placeholder shapes with the anatomical details of the east. Do not trace geometric sketch outlines. IMAGE 2: the ONLY definitive color and body shape reference, 464 by 238, snout at right, rear left. IMAGE 3: separate swept-back head hood and neck with a slit UNDER the bill. IMAGE 4: chest assembly BELOW this hood, showing the two thick collars and short projecting muzzle. IMAGE 5: rear mantle, bulging organic coolant sac, short joining tendon. IMAGE 6: hinged flank pivot and tucked undercarriage. All the crops show parts of image 2, NEVER add a second unit or duplicate the gun. Retain all equipment, proportions, detail weight, original asymmetries and contour.\nMachine host dominates, visibly invaded by living chitin and tendons; not an insect carrying a gun. No human limbs.\nPrimary request: Lancer host: upright compact angular chassis, small inset visor under a forward beak hood. ONE stout short charge lance with two thick induction rings emerging horizontally from chest, organic cooling bladder bulges at rear joined by a tendon. No long needle.\nDraw ONLY NORTH rear view facing directly AWAY from viewer. Abdomen and rear armor nearest at bottom, head distant at top behind back. NO visible face, eyes or forward-facing mouth. Strict vertical centerline. Not side view, not diagonal. Slightly elevated orthographic RimWorld pawn. Minimize legs as in source, no invented limbs.  \nDo not collapse the hood and the gun into one continuous pipe. The silhouette has three depth levels: helmet on its dark neck, the gun below the helmet, and the large dorsal carapace sweeping over a cooler grey soft folded rear. Keep two separate small hinge caps at the sides, NOT weapon barrels. The SAME continuous silver mantle, not a stack of separate steel rings. Hide walking feet under mass, no standing gap. No extra tools, insect legs, humanoid hands, lasers, hair or horns. No glowing dots. If the anatomical twin lateral eye slits are exposed, keep them separated on the outer sides of the temples, never a central black dot. Hide face on north views.\nStyle: sparse uniform black outside contour, flat bone grey shell, graphite joints, only 4-6 values, single hard shadow plane. Keep the biological vs metal shapes readable at 48 pixels. No red, glitter, gradients, glossy rendering, cartoon faces, tiny greebles or realistic textures.\nCurrent east H01 palette: muted lead slate chitin #79808C, silver #CAD0D3 with graphite #444B50 linkages, grey organic sac #A2A3A2. No warm pixels, red or gold. Rounded black hand-ink contour and narrower internal seams. No highlights. Full visible body width 65 to 70 percent of height, 8 percent blank margin even at both ends, no cast shadow, scenery, labels or frames. Transparent PNG.\nNORTH: rear-facing, slight elevated camera, centerline vertical. The top is the far forward end. Keep the small muzzle beyond the head y0-12 and at most part of one band; remaining forward barrel is occluded. Crucial: from y12-40 show a complete, exposed, large angular HEAD seen from behind, not a little nozzle. It has a broad silver hood, triangular fin swept BACK toward viewer and a small graphite inset behind the fin. A thick dark crescent neck and two transparent notches on either side separate that helmet from the shoulders. No visible eye, beak opening or forward-facing visor. y35-56 the left and right compact hinged structures stand proud beside shoulder, not flush. y48-78 a separate wide sloped armor plate arcs down over the rear sac. Below this from y70-100 show the segmented, lobed cooling tissue, its diagonal dark organic tendon and broad taper. Do NOT allow the upper head to disappear into the back or replace it with a barrel. Do not copy the front face onto the back.",
+  "n": 1,
+  "size": "1024x1024",
+  "response_format": "b64_json",
+  "refs": [
+    {
+      "name": "1-pose.png",
+      "sha256": "9298153b1dcfc77c66da17db81cd160575992c04d9f896301936b2a8b4ae30b1"
+    },
+    {
+      "name": "2-east.png",
+      "sha256": "c548abab739bcbd7e35080a1525ff43443afa94d973dc28356a8b65dff8cc8af"
+    },
+    {
+      "name": "3-head-neck.png",
+      "sha256": "25a1ff95ba38bb435c03116d7bf71d49add2b47729afcefb55edab1519a2a1aa"
+    },
+    {
+      "name": "4-rings.png",
+      "sha256": "7faf3b3d2174a3c8678500b8e7f8324ec9126f6668834d93dafb2e192235bf3e"
+    },
+    {
+      "name": "5-back.png",
+      "sha256": "3892b109111a7ec1416dabee791eb8df0970fa754f480704930013aa99d8ac6b"
+    },
+    {
+      "name": "6-front-joint.png",
+      "sha256": "39f50cd755c9ce7bd2615e0264782094728be0e47813bb2adb6b7071a17f9f44"
+    }
+  ]
+}

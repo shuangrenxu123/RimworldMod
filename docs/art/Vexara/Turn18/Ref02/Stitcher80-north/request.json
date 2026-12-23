@@ -1,0 +1,31 @@
+{
+  "tag": "Stitcher80-north",
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "n": 1,
+  "response_format": "b64_json",
+  "refs": [
+    {
+      "name": "1-gray-pose.png",
+      "sha256": "c4a8c895ad781c8565a260ad4be228c94e2761f0ceec990b1ca568844350b92f"
+    },
+    {
+      "name": "2-east.png",
+      "sha256": "7f3a1e36c079e5e78904f8a5012292984104de68e35900de1ddde983b6971281"
+    },
+    {
+      "name": "3-detail1.png",
+      "sha256": "ca7d70c85505c3877f1c1493e62e65a1f20db565bcf2bab03a7df875bfb2dd23"
+    },
+    {
+      "name": "4-detail2.png",
+      "sha256": "6720f9166d39645e95a098a6ef1901c7025eaac2fe6faa9a7c458b8a75f76c59"
+    },
+    {
+      "name": "5-detail3.png",
+      "sha256": "40f3c5601905bc46a0eb38c9e94a55b690432e21a414610ee9129411774839e3"
+    }
+  ],
+  "master": "Turn17/Stitcher80/east.png",
+  "prompt": "NORTH — head and forward weapon ends at TOP, facing away, nearer tail BOTTOM. The back of the head and adjacent armor hide eyes, mouth and face entirely; no eyes on rear or back. ONE complete isolated original transparent RimWorld pawn game sprite. This is an exact turn of an existing model, NOT a redesign. Keep the same organ count, root surfaces, silhouette landmarks and proportions after projecting the body. All crops are details of one creature, NEVER duplicate a part from a crop. Elevated orthographic camera, absolute zero yaw. NO side profile. The spine runs vertically along the canvas center. y0–100 below is measured from the highest point to the lowest point of the creature. Visible height about 82 percent of a square 1024 canvas, generous transparent margins, all tips intact. No feet beyond those specifically readable in the master. No extra limbs or unrelated details. Black hand-inked contour and thinner decisive internal seams with flat opaque fills and just one restrained shadow tone per material. Natural cool lead chitin #79808C, pale soft body #A2A3A2, silver #CAD0D3 only for panels and edges, graphite #444B50 at joints. Preserve exact color placement of east image. Never add glow, chrome, lights, red flesh, green, grain, noise, decals, floor, cast shadow, lettering, diagrams, other creatures or checkerboard background. True transparent alpha.\n第一图改为同种北向姿势；第二至五图与南向同阶段资料相同，绝不使用失败南图。最上方是中央嘴针，短下钩仅部分可见，y19 起后脑遮住两个眼睛。左、右两侧细钩尖分别止于 y20、y26，弧形肘与头顶之间留空隙。沿每根弧回溯到 y49 和 y62 两个不同背部接口。中段是银鞍和分离侧垫。y72–97 单个近端大线轴压住银鞍后缘；轴心不画成瞳孔。下四分之一没有钩尖、针、脸和伸出尾后的线。即使外框接近正方形，若线轴仍在左侧而针朝右，也判失败。\nImage 1 is the north pose only, Image 2 authoritative colored EAST view, Image 3 rear reel, Image 4 two unequal dorsal hooks, Image 5 needle and short underhook. Keep one continuous silver saddle. Short pale swept tabs are on the crown, not the mouth. The pair of eyes from the temples is fully hidden by the back of the head; NO eyes, no round black third eye on the central faceplate, needle root, hub or tail. No amber. Target spread including tools 59% of height.\nFINAL CHECK: NORTH — head and forward weapon ends at TOP, facing away, nearer tail BOTTOM. The back of the head and adjacent armor hide eyes, mouth and face entirely; no eyes on rear or back. No horizontal side view, no diagonal, no cut tips. Only one subject."
+}

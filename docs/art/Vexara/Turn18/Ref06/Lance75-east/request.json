@@ -1,0 +1,19 @@
+{
+  "inputs": [
+    {
+      "file": "Turn18/Ref04/Lance75-south/raw.png",
+      "bytes": 645761,
+      "sha256": "ea37b2c61d9d627e00e2c80b0617200162cab855cb5890eab0ec585eb5177ad8"
+    },
+    {
+      "file": "H01/Color/Lance/Lance_east.png",
+      "bytes": 66322,
+      "sha256": "c548abab739bcbd7e35080a1525ff43443afa94d973dc28356a8b65dff8cc8af"
+    }
+  ],
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "n": 1,
+  "response_format": "b64_json",
+  "prompt": "Generate a NEW full sprite from scratch of this same Vexara Lance 75% mechanical symbiote. Treat Image 1 (front/SOUTH) as authoritative for the anatomy and weapon placement. Turn it to the RIGHT to show the true EAST facing side view. Image 2 shows the desired side camera, silhouette of the hood and rear coolant organ, and art style, but its gun incorrectly looks attached on the outer flank. Correct that error in your redraw. Output ONE complete transparent RGBA PNG, not a sheet or comparison.\nThe most important change is DEPTH ORDER. As seen in the front reference the SINGLE short cannon is mounted on the centerline of the sternum, BETWEEN and BEHIND both shoulders. In the new strict side view we see the entire near shoulder and folded front limb IN FRONT of the weapon mount. A broad unbroken rounded silver shoulder cap and dark folded joint form the foreground of the chest. The cannon is BEHIND that joint: only the short forward section protrudes out through the FRONT chest under the chin, NOT along the visible side. Draw a thin dark occlusion seam where the cannon disappears behind the leading edge of the shoulder. No cylindrical tubes or rings across the visible flank. The single short graphite barrel projects to screen right from under the head with two distinct silver induction bands close together near the front and one blunt dark muzzle. Only one muzzle. Not a cheek gun. Leave a slim notch of negative space between the underside of the projecting helmet and the upper surface of the cannon. The muzzle extends a short distance farther right than the beak. Do not move the gun onto the face or the back.\nStrict true right-facing elevated orthographic RimWorld side profile, no 3/4 view, tail on LEFT, distinct wedge helmet on RIGHT. Body should read as a compact curved horizontal mass, about twice as wide as high. Retain the swept-back raised fin of the beak hood, inset dark visor under its lip, separate broad arched silver upper back, layered organic slate cooling sac bulging to rear left attached with a folded tendon and graphite hinge, tucked lower body. Machine host visibly invaded by chitin, not an insect carrying a gun. Keep all three structures distinct: head, projecting chest gun, near-side shoulder. No legs reaching ground, no human anatomy, no antennae, no added eyes or weapons.\nMatch the clean sparse hand-inked contour and flat fills of Image 2. Muted lead grey #79808C chitin, silver #CAD0D3 plates, graphite #444B50 joint recesses, restrained single shadow plane. No bright lights, no red, no gradients, no chrome, no weathering, no microtexture. Legible at 48 pixels. Centered full body with 8% safe side margins, ample empty space above and below. Transparent alpha, no white backdrop, no fake checkerboard, no shadows, no lettering, no borders. Only the EAST sprite."
+}

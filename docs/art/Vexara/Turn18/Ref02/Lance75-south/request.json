@@ -1,0 +1,27 @@
+{
+  "tag": "Lance75-south",
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "n": 1,
+  "response_format": "b64_json",
+  "refs": [
+    {
+      "name": "1-east.png",
+      "sha256": "c548abab739bcbd7e35080a1525ff43443afa94d973dc28356a8b65dff8cc8af"
+    },
+    {
+      "name": "2-detail1.png",
+      "sha256": "98a2217525bcefb718c0ab90f2e47c515e437a667224b7a0593d2658456fc6be"
+    },
+    {
+      "name": "3-detail2.png",
+      "sha256": "227f2a66c5aaf2c8100f62447b36b0dbd5160571dc33b0e760f29308970a51d6"
+    },
+    {
+      "name": "4-detail3.png",
+      "sha256": "f5c148590ff9b6f9526cbefe4f0f5f842f956dcd6e8de1e6d220ddc93314d748"
+    }
+  ],
+  "master": "H01/Color/Lance/Lance_east.png",
+  "prompt": "SOUTH — tail at TOP, head toward viewer at BOTTOM, tool ends facing DOWN. ONE complete isolated original transparent RimWorld pawn game sprite. This is an exact turn of an existing model, NOT a redesign. Keep the same organ count, root surfaces, silhouette landmarks and proportions after projecting the body. All crops are details of one creature, NEVER duplicate a part from a crop. Elevated orthographic camera, absolute zero yaw. NO side profile. The spine runs vertically along the canvas center. y0–100 below is measured from the highest point to the lowest point of the creature. Visible height about 82 percent of a square 1024 canvas, generous transparent margins, all tips intact. No feet beyond those specifically readable in the master. No extra limbs or unrelated details. Black hand-inked contour and thinner decisive internal seams with flat opaque fills and just one restrained shadow tone per material. Natural cool lead chitin #79808C, pale soft body #A2A3A2, silver #CAD0D3 only for panels and edges, graphite #444B50 at joints. Preserve exact color placement of east image. Never add glow, chrome, lights, red flesh, green, grain, noise, decals, floor, cast shadow, lettering, diagrams, other creatures or checkerboard background. True transparent alpha.\nImage 1 is the full colored EAST identity, not pose. 2, 3, 4 are enlarged crops of this exact same stage: hood and muzzle, rear sac, and side armor. Rotate these structures in 3D, never turn a bitmap. Vexara Lancer host. Angular overlapping silver sloped mantle and one swept-back triangular beak hood over a narrow recessed mechanical visor. The single short stout charge lance protrudes from chest, with two distinct broad dark-edged induction collars around ONE continuous short barrel, not two barrels. Small rear organic coolant bladder tucked under sloping back cover with a short grey tendon reaching the side socket. Compact smooth body, no walking legs, no antenna crown or red flesh, no long thin needle. No amber. Full spread about 62% of height. y0–22 rounded coolant sac at top, y22–55 wide tapering silver mantle with one recessed graphite panel on each side, y55–73 beak hood with original dark inset visor, no additional eyes. Fore-end charge lance extends vertically DOWN in front of chest at y69–100, two collars one above another and a single short muzzle lowest. Do not mistake the muzzle for an eye. Do not invent eyes: if a matched pair is visible put them on the far left and right temples with broad uninterrupted metal between, NEVER fused central eyes. Never convert a joint, hole or weapon into an eye. Keep authentic single optical assemblies as such.\nFINAL CHECK: SOUTH — tail at TOP, head toward viewer at BOTTOM, tool ends facing DOWN. No horizontal side view, no diagonal, no cut tips. Only one subject."
+}

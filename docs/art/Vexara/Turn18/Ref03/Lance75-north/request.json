@@ -1,0 +1,33 @@
+{
+  "model": "gpt-image-2.5",
+  "prompt": "Vexara Lance 75 percent. NORTH. Away from viewer, muzzle UP and rear down. HIGHEST y0-16 only the far short cannon end with one visible partial collar; other ring occluded behind head. CRUCIAL y13-39: retain the COMPLETE BACK OF THE DISTINCT HEAD as a projecting angular cap with a swept-back short raised crest and a graphite neck seam around its lower edge. Hide visor, NOT the head. Do not merge it into the barrel or large back. y36-67 broad silver sloping mantle, two graphite shoulder sockets with small silver hinged flaps to left and right. y64-100 layered slate organic cooling bladder with a short tendon sweeping over it in the foreground. The rump has no eyes or muzzle. Head must remain above mantle with the thin dark neck boundary visible.\nCreate ONE single isolated transparent RimWorld game pawn, centered vertical axis, slight elevation orthographic, 0 lateral yaw. Input 1 is a rough grayscale diagram for projection and depth ordering ONLY. Redraw everything with the actual hand-ink silhouette of IMAGE 2, the authoritative same-stage colored east body, 464 by 238. Never reproduce sketch geometry. 3 is the hood and swept crest. 4 shows one continuous barrel with TWO induction rings. 5 the rear soft bladder, 6 the hinged side armor. These are not extra creatures. Preserve the same part count and relative thickness.\nMachine host dominates, visibly invaded by living chitin and tendons; not an insect carrying a gun. No human limbs.\nPrimary request: Lancer host: upright compact angular chassis, small inset visor under a forward beak hood. ONE stout short charge lance with two thick induction rings emerging horizontally from chest, organic cooling bladder bulges at rear joined by a tendon. No long needle.\nDraw ONLY NORTH rear view facing directly AWAY from viewer. Abdomen and rear armor nearest at bottom, head distant at top behind back. NO visible face, eyes or forward-facing mouth. Strict vertical centerline. Not side view, not diagonal. Slightly elevated orthographic RimWorld pawn. Minimize legs as in source, no invented limbs.  \nANATOMY: Do NOT remove the head. Two visibly different assemblies, a raised hook-beak helmet and a single low chest weapon, separated in depth. The two silver bands wrap ONE cylinder; leave dark barrel visible between bands. No extra guns, scythes, long lance spears or human limbs. Preserve only the actual visor, not any invented eyes in the middle. If two lateral eye marks show, keep them on opposite OUTER edges of the head shield, continuous solid faceplate between them. No facial details whatsoever when viewed from behind. No duplicated coolant pods.\nStyle: sparse uniform black outside contour, flat bone grey shell, graphite joints, only 4-6 values, single hard shadow plane. Keep the biological vs metal shapes readable at 48 pixels. No red, glitter, gradients, glossy rendering, cartoon faces, tiny greebles or realistic textures.\nMatch H01 lead grey #79808C, silver #CAD0D3, graphite joints #444B50, rounded biological mass #A2A3A2. No amber, no lights. Restrained inked contour, a single darker flat plane per surface. The silhouette should be about 62% as wide as high, chassis broad and compact not worm shaped. Entire pawn within central 82 percent of square height. All tips intact, generous transparent margins. No ground, shadow, glow, text, diagram, labels or other subjects. Output true transparent PNG.\nNORTH. Away from viewer, muzzle UP and rear down. HIGHEST y0-16 only the far short cannon end with one visible partial collar; other ring occluded behind head. CRUCIAL y13-39: retain the COMPLETE BACK OF THE DISTINCT HEAD as a projecting angular cap with a swept-back short raised crest and a graphite neck seam around its lower edge. Hide visor, NOT the head. Do not merge it into the barrel or large back. y36-67 broad silver sloping mantle, two graphite shoulder sockets with small silver hinged flaps to left and right. y64-100 layered slate organic cooling bladder with a short tendon sweeping over it in the foreground. The rump has no eyes or muzzle. Head must remain above mantle with the thin dark neck boundary visible.",
+  "n": 1,
+  "size": "1024x1024",
+  "response_format": "b64_json",
+  "refs": [
+    {
+      "name": "1-pose.png",
+      "sha256": "42e187bcc208bd6c0118eeb5f4faf995fb0cdd4e3357cdc04fc5db0c5566661c"
+    },
+    {
+      "name": "2-east.png",
+      "sha256": "c548abab739bcbd7e35080a1525ff43443afa94d973dc28356a8b65dff8cc8af"
+    },
+    {
+      "name": "3-head.png",
+      "sha256": "a8fa43e2a17a087b72f5fb1cee1f60365c2348b30b80c7d355a66ef857052956"
+    },
+    {
+      "name": "4-cannon.png",
+      "sha256": "0477b8d9610b5cb3931f108f0bda35dc8fb1cd5aa309c7eab7620d94d15eac68"
+    },
+    {
+      "name": "5-coolant.png",
+      "sha256": "7a8ef12ffdf373cccfaf7b7c004957fa2e9d7d091fc0befc30a169c4a3a58cb5"
+    },
+    {
+      "name": "6-shoulder.png",
+      "sha256": "db24b7419c337c151231c493960e3aa25f2ae2cbd19f10ef498a755d22d9aec1"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "tag": "Fabricator80-north",
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "n": 1,
+  "response_format": "b64_json",
+  "refs": [
+    {
+      "name": "1-gray-pose.png",
+      "sha256": "f19a3ae28227bce08ce6287be3ccf55bfb025d0a9e627fa29c30b7710956c917"
+    },
+    {
+      "name": "2-east.png",
+      "sha256": "ed49529186ab6021b31a939a8888f58bf288400dac48a264d7ebbdea755fb43c"
+    },
+    {
+      "name": "3-detail1.png",
+      "sha256": "d7f898af7a66815bb65fcda5e43a854a9d14bc21694640ffc763d0129966bbf5"
+    },
+    {
+      "name": "4-detail2.png",
+      "sha256": "37a59caf70c05bf604d412a67bb2a74f69a4e7929c1a88f168f8c23e75102bfc"
+    },
+    {
+      "name": "5-detail3.png",
+      "sha256": "929ef54089884c38abd61ca8ad43aa8ecbc137eb35ff78a992d74d1f76c327ee"
+    }
+  ],
+  "master": "Turn17/Fabricator80/east.png",
+  "prompt": "NORTH — head and forward weapon ends at TOP, facing away, nearer tail BOTTOM. The back of the head and adjacent armor hide eyes, mouth and face entirely; no eyes on rear or back. ONE complete isolated original transparent RimWorld pawn game sprite. This is an exact turn of an existing model, NOT a redesign. Keep the same organ count, root surfaces, silhouette landmarks and proportions after projecting the body. All crops are details of one creature, NEVER duplicate a part from a crop. Elevated orthographic camera, absolute zero yaw. NO side profile. The spine runs vertically along the canvas center. y0–100 below is measured from the highest point to the lowest point of the creature. Visible height about 82 percent of a square 1024 canvas, generous transparent margins, all tips intact. No feet beyond those specifically readable in the master. No extra limbs or unrelated details. Black hand-inked contour and thinner decisive internal seams with flat opaque fills and just one restrained shadow tone per material. Natural cool lead chitin #79808C, pale soft body #A2A3A2, silver #CAD0D3 only for panels and edges, graphite #444B50 at joints. Preserve exact color placement of east image. Never add glow, chrome, lights, red flesh, green, grain, noise, decals, floor, cast shadow, lettering, diagrams, other creatures or checkerboard background. True transparent alpha.\n第一图按已复核的同种北向锁定头尾位置，不能复制 65% 的简化工具。第二张 80% 东向定甲片和比例，第三张只看高架夹具，第四张只看下层长钳，第五张只看腹部。最上沿是两个细长钳尖，中央透明槽向下延到 y17，根部在 y28 被远侧头盖遮住；整张没有正脸。y29–55 是高架横梁，一套对夹工具两支臂，黑色短粗根、向外弯出的肘、银色覆面和相向的短夹端，中央开口，禁止每侧再复制一整套。y53 后近端肩甲压住根部。下半部连续两道胸甲和灰色分层尾腹，最底端仅一枚低平尾尖。信号只在东向相应关节可见时保留，不要涂黄腹部。若高架工具仍横在侧身上方或尾巴落在左下角，退回。\nImage 1 is the 65 percent north pose only. Image 2 is authority for 80 percent colors and identity. Image 3 shows high gantry. Image 4 shows ONE paired lower jaw. Image 5 is rear and abdomen. Full spread about 72% of height. Two side eyes are completely occluded by the rear crown, no black dots on the rear.\nFINAL CHECK: NORTH — head and forward weapon ends at TOP, facing away, nearer tail BOTTOM. The back of the head and adjacent armor hide eyes, mouth and face entirely; no eyes on rear or back. No horizontal side view, no diagonal, no cut tips. Only one subject."
+}

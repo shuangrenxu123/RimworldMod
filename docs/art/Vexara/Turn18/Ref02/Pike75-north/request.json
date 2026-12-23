@@ -1,0 +1,27 @@
+{
+  "tag": "Pike75-north",
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "n": 1,
+  "response_format": "b64_json",
+  "refs": [
+    {
+      "name": "1-east.png",
+      "sha256": "b887e12074e3bd08ac7065dd7c7fe8d103bf6dcdb3ec0a81f244b28d1e2dbd8b"
+    },
+    {
+      "name": "2-detail1.png",
+      "sha256": "cd02c04f34d7658cf32a9019e91362c0f1ed7b2510a65cd5093665b9817d3cf0"
+    },
+    {
+      "name": "3-detail2.png",
+      "sha256": "480c2125cc7fe35419280318699f8eaead6690095f508d905f7872b979abaf05"
+    },
+    {
+      "name": "4-detail3.png",
+      "sha256": "5eb5a2d8ea0d4a6f9e09203c3fd65ec5fe345e9e387a26d6e6b879c09d4fea68"
+    }
+  ],
+  "master": "H01/Color/Pike/Pike_east.png",
+  "prompt": "NORTH — head and forward weapon ends at TOP, facing away, nearer tail BOTTOM. The back of the head and adjacent armor hide eyes, mouth and face entirely; no eyes on rear or back. ONE complete isolated original transparent RimWorld pawn game sprite. This is an exact turn of an existing model, NOT a redesign. Keep the same organ count, root surfaces, silhouette landmarks and proportions after projecting the body. All crops are details of one creature, NEVER duplicate a part from a crop. Elevated orthographic camera, absolute zero yaw. NO side profile. The spine runs vertically along the canvas center. y0–100 below is measured from the highest point to the lowest point of the creature. Visible height about 82 percent of a square 1024 canvas, generous transparent margins, all tips intact. No feet beyond those specifically readable in the master. No extra limbs or unrelated details. Black hand-inked contour and thinner decisive internal seams with flat opaque fills and just one restrained shadow tone per material. Natural cool lead chitin #79808C, pale soft body #A2A3A2, silver #CAD0D3 only for panels and edges, graphite #444B50 at joints. Preserve exact color placement of east image. Never add glow, chrome, lights, red flesh, green, grain, noise, decals, floor, cast shadow, lettering, diagrams, other creatures or checkerboard background. True transparent alpha.\nImage 1 is the full colored EAST identity, not pose. 2, 3, 4 are enlarged crops of this exact same stage: needle, rear quill sac and spinal cradle. Rotate these structures in 3D, never turn a bitmap. The Pikeman host, narrow low arch of cool grey machine plates invading a small soft quill sac. ONE extraordinarily LONG THIN STRAIGHT needle launcher mounted along the central spinal cradle, two short parallel tendon supports at the base only. Small tapered lens hood partly covered by barrel. Preserve one very small amber detail only if visible on the correct surface. No thick coil rings, side guns, rounded cannon end, or split prongs. Width only about 28% of visible height. y0–40 thin unbroken single needle points directly UP, y40–55 its cradle and top of the head occluded by paired grey tendons at roots. y55–84 low curved spine with overlapping silver plates leading to one soft quill sac. y84–100 single short rear projection, no second barrel, eye or mouth. Do not invent eyes: if a matched pair is visible put them on the far left and right temples with broad uninterrupted metal between, NEVER fused central eyes. Never convert a joint, hole or weapon into an eye. Keep authentic single optical assemblies as such.\nFINAL CHECK: NORTH — head and forward weapon ends at TOP, facing away, nearer tail BOTTOM. The back of the head and adjacent armor hide eyes, mouth and face entirely; no eyes on rear or back. No horizontal side view, no diagonal, no cut tips. Only one subject."
+}
