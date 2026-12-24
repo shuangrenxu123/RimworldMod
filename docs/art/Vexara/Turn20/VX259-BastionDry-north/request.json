@@ -1,0 +1,23 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn19/Bastion/north/raw.png",
+    "Turn19/Bastion/east03/raw.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "5e7d3e3fcf372a1dbc739238b0443c8f4e78ca466706418924e39e386eca2979",
+  "actual": [
+    1024,
+    1024
+  ],
+  "mode": "RGBA",
+  "box": [
+    139,
+    5,
+    885,
+    1015
+  ],
+  "outside": 0,
+  "flags": []
+}

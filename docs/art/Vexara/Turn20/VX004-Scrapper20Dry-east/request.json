@@ -1,0 +1,22 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Eye08/Scrapper_east.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "a54710ec8ded7a0283f691b881c1831fa2f6e798791f9fd9e49160dadbc25985",
+  "actual": [
+    1024,
+    1024
+  ],
+  "mode": "RGBA",
+  "box": [
+    42,
+    264,
+    982,
+    748
+  ],
+  "outside": 0,
+  "flags": []
+}

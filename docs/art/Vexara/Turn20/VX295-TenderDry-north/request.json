@@ -1,0 +1,23 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn19/Tender/north/raw.png",
+    "Turn19/Tender/east/raw.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "ef12fe3abf9dace48b9a0eaa2a8dd115e516573f215fb4a47f9bda632a3a0634",
+  "actual": [
+    1024,
+    1024
+  ],
+  "mode": "RGBA",
+  "box": [
+    120,
+    4,
+    905,
+    1019
+  ],
+  "outside": 0,
+  "flags": []
+}

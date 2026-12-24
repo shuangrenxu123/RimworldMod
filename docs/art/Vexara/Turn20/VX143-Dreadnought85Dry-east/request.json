@@ -1,0 +1,22 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "H01/Color/Dreadnought/Dreadnought_east.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "41168f9d027ccd9909bf6a92c95d4c590485919c82efd52cd57c932c4949f7f8",
+  "actual": [
+    1884,
+    835
+  ],
+  "mode": "RGBA",
+  "box": [
+    66,
+    16,
+    1835,
+    785
+  ],
+  "outside": 0,
+  "flags": []
+}

@@ -1,0 +1,23 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn19/Fang/south/raw.png",
+    "Turn19/Fang/east/raw.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "b5e1e91c2fe3b7c686f59973085c733d69b34e83172cf23e171c0c7257021608",
+  "actual": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "box": [
+    96,
+    213,
+    1159,
+    1063
+  ],
+  "outside": 0,
+  "flags": []
+}

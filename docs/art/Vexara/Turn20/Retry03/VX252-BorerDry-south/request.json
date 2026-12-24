@@ -1,0 +1,24 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn19/Borer/south04/raw.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "0f7e3eba86acbe2ac59b924043d868ee3d291bb8f500ccb9e977821462e913d7",
+  "actual": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "box": [
+    242,
+    0,
+    1011,
+    1254
+  ],
+  "outside": 0,
+  "flags": [
+    "alpha/edge"
+  ]
+}

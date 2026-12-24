@@ -1,0 +1,23 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn19/Dreadnought85/north/raw.png",
+    "H01/Color/Dreadnought/Dreadnought_east.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "5a72f407bc31105bb6dcfc8f373422359e1fad6f7daca5c2a02d5e98ccb59378",
+  "actual": [
+    1024,
+    1024
+  ],
+  "mode": "RGBA",
+  "box": [
+    42,
+    43,
+    983,
+    959
+  ],
+  "outside": 0,
+  "flags": []
+}

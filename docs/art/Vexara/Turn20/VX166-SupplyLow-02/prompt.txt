@@ -1,0 +1,2 @@
+供给不足：开裂的生质囊只剩一滴胶液，顶部橙灯仍亮。 单个正视游戏UI图标，轮廓简洁，32像素可辨，无边框。 灰蓝生物甲、银白金属分色，琥珀只用于必要的微小信号点。
+One complete original RimWorld mod sprite, bold near-black contour, flat restrained color shapes, one shadow step, no noise, no gradients, no text, no mockup or grid, no shadow. Real transparent PNG alpha, centered, 7 percent clear margin on every side. Only one view.

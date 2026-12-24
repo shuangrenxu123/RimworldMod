@@ -1,0 +1,23 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Trio09/Ripsaw/Ripsaw_south.png",
+    "Trio09/Ripsaw/Ripsaw_east.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "e2f7c260659b36683d7ada30fdb4e6bb85606bcca52ddd74c2c8b4daa7845805",
+  "actual": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "box": [
+    296,
+    39,
+    958,
+    1157
+  ],
+  "outside": 0,
+  "flags": []
+}

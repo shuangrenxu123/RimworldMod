@@ -11,6 +11,7 @@ namespace NullIE;
 
 public sealed class VexModule : Def
 {
+    public string icon;
     public BodyPartDef part;
     public ThingDef sample;
     public HediffDef effect;
@@ -127,7 +128,13 @@ public sealed partial class VexBody
     internal void ForgetRegistration()=>registered=false;
     private IEnumerable<Gizmo> Orders(){
         if(!Works.Owned(Owner) || Owner.Dead)yield break;
-        if(Available && NullIE_Vex_Rebuild.IsFinished && VexMend.Wound(Owner)!=null)yield return Works.Button("呼叫缝械工虫","脱战一分钟后，修补外部结构。消耗共生巢中 1 生质。",()=>VexMend.Order(Owner));
+        if(Load>0 && missed>0 && Now>=awakeUntil){
+            var state=missed switch { >=48=>("休眠","Dormant"), >=24=>("停摆","Stalled"), >=12=>("迟缓","Sluggish"), _=>("供给不足","SupplyLow") };
+            var status=Works.Button(state.Item1,"机械生质供给状态",null,state.Item2);
+            status.Disable($"供给不足累计 {missed} 小时，请向共生巢补充机械生质。");
+            yield return status;
+        }
+        if(Available && NullIE_Vex_Rebuild.IsFinished && VexMend.Wound(Owner)!=null)yield return Works.Button("呼叫缝械工虫","脱战一分钟后，修补外部结构。消耗共生巢中 1 生质。",()=>VexMend.Order(Owner),"Repair");
         if(!Active)yield break;
         // Paid and reconstructed insects do not belong to an upstream hive lord.
         if(Hybrid || Profile.role is VexRole.PaidLarva or VexRole.Temporary or VexRole.Queen || Power!=null){
@@ -145,18 +152,18 @@ public sealed partial class VexBody
                 });
             });
         }
-        if((Owner.def==NullIE_Vex_Stitcher || Profile.nurse) && NullIE_Vex_Rebuild.IsFinished)yield return Works.Button("结构护理","选择受伤同族、寄生茧、受损建筑或已适配的受控机械体。",()=>Find.Targeter.BeginTargeting(new TargetingParameters{canTargetBuildings=true,canTargetPawns=true,canTargetAnimals=true,canTargetMechs=true,validator=t=>VexMend.Target(t.Thing)},t=>VexMend.Order(t.Thing,Owner)));
+        if((Owner.def==NullIE_Vex_Stitcher || Profile.nurse) && NullIE_Vex_Rebuild.IsFinished)yield return Works.Button("结构护理","选择受伤同族、寄生茧、受损建筑或已适配的受控机械体。",()=>Find.Targeter.BeginTargeting(new TargetingParameters{canTargetBuildings=true,canTargetPawns=true,canTargetAnimals=true,canTargetMechs=true,validator=t=>VexMend.Target(t.Thing)},t=>VexMend.Order(t.Thing,Owner)),"Repair");
         if(Now<abilityAt)yield break;
         if(Profile.role==VexRole.PaidLarva && NullIE_Vex_Infestation.IsFinished)yield return Works.Button("蚀机侵染","干扰六格内登记的敌方机械体 15 秒，期间死亡的宿主寄生生质减免 10%。冷却一分钟。",()=>{
             bool Valid(Pawn p)=>Active && Now>=abilityAt && p!=null && !p.Dead && !p.Downed && VexOrigin.Enemy(p) && p.HostileTo(Owner) && Works.Local(Owner,p,6) && !Works.Protected(p) && VexRoute.All.Any(x=>x.host==p.def) && Get(p,NullIE_Vex_Marked)==null;
-            Find.Targeter.BeginTargeting(new TargetingParameters{canTargetPawns=true,canTargetMechs=true,validator=t=>Valid(t.Thing as Pawn)},t=>{if(Valid(t.Pawn)){t.Pawn.health.AddHediff(NullIE_Vex_Marked);abilityAt=Now+3600;}});});
+            Find.Targeter.BeginTargeting(new TargetingParameters{canTargetPawns=true,canTargetMechs=true,validator=t=>Valid(t.Thing as Pawn)},t=>{if(Valid(t.Pawn)){t.Pawn.health.AddHediff(NullIE_Vex_Marked);abilityAt=Now+3600;}});},"Infestation");
         if(Profile.cloak!=null)yield return Works.Button("折光潜行","消耗 4 生质，折光隐蔽 10 秒，冷却 90 秒。",()=>{
             if(!Active || Now<abilityAt || Get(Owner,Profile.cloak)!=null || !Works.Fuel(Owner.Map,4))return;
-            Owner.health.AddHediff(Profile.cloak);abilityAt=Now+5400;});
-        if(Profile.siege)yield return Works.Button("攻坚过载","消耗 5 生质，短时强化攻坚，冷却两分钟。",()=>{if(Active && Now>=abilityAt && Works.Fuel(Owner.Map,5)){Owner.health.AddHediff(NullIE_Vex_Frenzy);abilityAt=Now+7200;}});
+            Owner.health.AddHediff(Profile.cloak);abilityAt=Now+5400;},"Veil");
+        if(Profile.siege)yield return Works.Button("攻坚过载","消耗 5 生质，短时强化攻坚，冷却两分钟。",()=>{if(Active && Now>=abilityAt && Works.Fuel(Owner.Map,5)){Owner.health.AddHediff(NullIE_Vex_Frenzy);abilityAt=Now+7200;}},"Overdrive");
         if(Profile.brood)yield return Works.Button("组装临时铸卫","消耗 8 生质，部署一只限时 90 秒的铸卫。冷却 45 秒。",()=>{
             if(!Active || Now<abilityAt)return;var cell=VexNursery.Exit(Owner);if(!cell.IsValid || !Works.Fuel(Owner.Map,8))return;
-            var p=VexNursery.Adult(NullIE_Vex_Drone,Owner.Faction);p.GetComp<VexDrone>().expires=Now+5400;GenSpawn.Spawn(p,cell,Owner.Map);abilityAt=Now+2700;});
+            var p=VexNursery.Adult(NullIE_Vex_Drone,Owner.Faction);p.GetComp<VexDrone>().expires=Now+5400;GenSpawn.Spawn(p,cell,Owner.Map);abilityAt=Now+2700;},"NullIE/Vexara/Pawn/Drone/Drone_east");
     }
 }
 

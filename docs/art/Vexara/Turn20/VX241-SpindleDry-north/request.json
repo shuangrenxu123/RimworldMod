@@ -1,0 +1,23 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn19/Spindle/north02/raw.png",
+    "Turn19/Spindle/east03/raw.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "5153df7be3d7ae867e521a351b02edba87611fee8a9ff283d4f4c71038ad0ddd",
+  "actual": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "box": [
+    19,
+    153,
+    1236,
+    1080
+  ],
+  "outside": 0,
+  "flags": []
+}

@@ -1,0 +1,22 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "H01/Color/Blade/Blade_east.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "59c91da8276354551c76ccaa5b0f89967fc08bdf20686c4ccbd4b9534fd264cc",
+  "actual": [
+    1024,
+    1024
+  ],
+  "mode": "RGBA",
+  "box": [
+    45,
+    88,
+    980,
+    881
+  ],
+  "outside": 0,
+  "flags": []
+}

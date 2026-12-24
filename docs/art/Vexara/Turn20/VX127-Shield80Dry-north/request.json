@@ -1,0 +1,23 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn19/Shield80/north/raw.png",
+    "H01/Color/Shield/Shield_east.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "f3e7274e7e9d3ae64300a2bd79d708f65e8e97dbac360d912e612c8947ddacb9",
+  "actual": [
+    1024,
+    1024
+  ],
+  "mode": "RGBA",
+  "box": [
+    18,
+    36,
+    1007,
+    932
+  ],
+  "outside": 0,
+  "flags": []
+}

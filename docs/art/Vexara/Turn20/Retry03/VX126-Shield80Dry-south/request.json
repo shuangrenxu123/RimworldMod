@@ -1,0 +1,22 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn19/Shield80/south/raw.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "e7ed0df90dbd1431b91054f2725349bc56799d53bf9f217627f6215a6afa58cd",
+  "actual": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "box": [
+    12,
+    47,
+    1242,
+    1189
+  ],
+  "outside": 0,
+  "flags": []
+}

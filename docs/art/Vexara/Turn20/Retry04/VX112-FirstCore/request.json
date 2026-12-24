@@ -1,0 +1,22 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "FirstHeart-H02/Item/FirstHeart.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "30c55188503ee4d18d5761133f42b4cb1a2ae333fd67bb3bd771032b75f05bd5",
+  "actual": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "box": [
+    135,
+    70,
+    1125,
+    1150
+  ],
+  "outside": 0,
+  "flags": []
+}

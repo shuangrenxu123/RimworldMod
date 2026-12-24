@@ -1,0 +1,23 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn18/Ref03/Blade70-south/raw.png",
+    "H01/Color/Blade/Blade_east.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "53d688081d621915624e1cd4594a10a8c76b7202fe1032e27d2369c8ce89617d",
+  "actual": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "box": [
+    107,
+    19,
+    1146,
+    1191
+  ],
+  "outside": 0,
+  "flags": []
+}

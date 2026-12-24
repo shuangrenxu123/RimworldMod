@@ -48,6 +48,6 @@ public sealed class VexExchange : Def
                 item.SplitOff(1).Destroy();
                 if (site == null) Works.Net.Sample(input);
             },true));
-        }));
+        }),"Extract");
     }
 }

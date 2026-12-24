@@ -36,19 +36,19 @@
     <capacity>100</capacity><awakeRate>3</awakeRate><sleepRate>6</sleepRate>
     <interval>60</interval><combatGrace>180</combatGrace>
     <overdrive>
-      <label>过载供能</label><icon>NullIE/UI/Caller</icon>
+      <label>过载供能</label><icon>NullIE/Vexara/UI/Overdrive</icon>
       <description>强化一名可见同伴 15 秒：移速提高 25%，近战间隔缩短 20%，远程冷却缩短 15%。替代较弱的能源脉冲。</description>
       <research>NullIE_Vex_LivingStorage</research><effect>NullIE_Vex_Overdrive</effect>
       <radius>8</radius><cost>30</cost><cooldown>1800</cooldown>
     </overdrive>
     <restart>
-      <label>紧急重启</label><icon>NullIE/UI/FirstCore</icon>
+      <label>紧急重启</label><icon>NullIE/Vexara/UI/Restart</icon>
       <description>清除一名可见同伴的维克萨电磁迟滞。可临时唤醒断供同伴六游戏小时，不清除其他眩晕或伤势。</description>
       <research>NullIE_Vex_LivingStorage</research>
       <radius>5</radius><cost>40</cost><cooldown>3600</cooldown>
     </restart>
     <pulse>
-      <label>能源脉冲</label><icon>NullIE/UI/Storm</icon>
+      <label>能源脉冲</label><icon>NullIE/Vexara/UI/Pulse</icon>
       <description>强化周围至多六名可见同伴 12 秒：移速提高 15%，攻击冷却缩短 10%。不与过载叠加。</description>
       <research>NullIE_Vex_EnergyControl</research><effect>NullIE_Vex_Pulse</effect>
       <radius>6</radius><cost>60</cost><cooldown>3600</cooldown><limit>6</limit>

@@ -55,34 +55,31 @@
     <lifeStages>
       <li>
         <bodyGraphicData>
-          <texPath>NullIE/Pawn/Guard</texPath>
+          <texPath>NullIE/Vexara/Pawn/Spark/Spark</texPath>
           <drawSize>1.26</drawSize>
-          <color>(178,143,129)</color>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
-          <texPath>NullIE/Pawn/GuardDry</texPath>
+          <texPath>NullIE/Vexara/Pawn/Spark/SparkDry</texPath>
           <drawSize>1.26</drawSize>
         </dessicatedBodyGraphicData>
       </li>
       <li>
         <bodyGraphicData>
-          <texPath>NullIE/Pawn/Guard</texPath>
+          <texPath>NullIE/Vexara/Pawn/Spark/Spark</texPath>
           <drawSize>1.72</drawSize>
-          <color>(178,143,129)</color>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
-          <texPath>NullIE/Pawn/GuardDry</texPath>
+          <texPath>NullIE/Vexara/Pawn/Spark/SparkDry</texPath>
           <drawSize>1.72</drawSize>
         </dessicatedBodyGraphicData>
       </li>
       <li>
         <bodyGraphicData>
-          <texPath>NullIE/Pawn/Guard</texPath>
+          <texPath>NullIE/Vexara/Pawn/Spark/Spark</texPath>
           <drawSize>2.1</drawSize>
-          <color>(178,143,129)</color>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
-          <texPath>NullIE/Pawn/GuardDry</texPath>
+          <texPath>NullIE/Vexara/Pawn/Spark/SparkDry</texPath>
           <drawSize>2.1</drawSize>
         </dessicatedBodyGraphicData>
       </li>
@@ -165,34 +162,31 @@
     <lifeStages>
       <li>
         <bodyGraphicData>
-          <texPath>NullIE/Pawn/Lancer</texPath>
+          <texPath>NullIE/Vexara/Pawn/Marshal/Marshal</texPath>
           <drawSize>1.25</drawSize>
-          <color>(178,143,129)</color>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
-          <texPath>NullIE/Pawn/LancerDry</texPath>
+          <texPath>NullIE/Vexara/Pawn/Marshal/MarshalDry</texPath>
           <drawSize>1.25</drawSize>
         </dessicatedBodyGraphicData>
       </li>
       <li>
         <bodyGraphicData>
-          <texPath>NullIE/Pawn/Lancer</texPath>
+          <texPath>NullIE/Vexara/Pawn/Marshal/Marshal</texPath>
           <drawSize>1.7</drawSize>
-          <color>(178,143,129)</color>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
-          <texPath>NullIE/Pawn/LancerDry</texPath>
+          <texPath>NullIE/Vexara/Pawn/Marshal/MarshalDry</texPath>
           <drawSize>1.7</drawSize>
         </dessicatedBodyGraphicData>
       </li>
       <li>
         <bodyGraphicData>
-          <texPath>NullIE/Pawn/Lancer</texPath>
+          <texPath>NullIE/Vexara/Pawn/Marshal/Marshal</texPath>
           <drawSize>2.08</drawSize>
-          <color>(178,143,129)</color>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
-          <texPath>NullIE/Pawn/LancerDry</texPath>
+          <texPath>NullIE/Vexara/Pawn/Marshal/MarshalDry</texPath>
           <drawSize>2.08</drawSize>
         </dessicatedBodyGraphicData>
       </li>

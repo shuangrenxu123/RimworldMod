@@ -1,0 +1,22 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn17/Larva10/east.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "4be79f2d38a9f9a9597470500b2e557f174648366f27148e5bc955251378b295",
+  "actual": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "box": [
+    58,
+    371,
+    1196,
+    845
+  ],
+  "outside": 0,
+  "flags": []
+}

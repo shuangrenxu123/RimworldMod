@@ -1,0 +1,23 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Batch04-H01/Building/CallerBase.png",
+    "Batch06-08-H01/Building/CallerTop.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "683d4c9d12496a7da8fd2080de3ca7403f28cab3f53018c3c21e44f2ade06656",
+  "actual": [
+    1024,
+    1024
+  ],
+  "mode": "RGBA",
+  "box": [
+    65,
+    226,
+    961,
+    791
+  ],
+  "outside": 0,
+  "flags": []
+}

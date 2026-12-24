@@ -1,0 +1,23 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn18/Ref07/Lance75-south/raw.png",
+    "Turn18/Ref06/Lance75-east/Lance_east.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "4208ee502a63e9c37313e497346ad142b6bd75a350637f3801bdd8f5453ea011",
+  "actual": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "box": [
+    207,
+    9,
+    1047,
+    1240
+  ],
+  "outside": 0,
+  "flags": []
+}

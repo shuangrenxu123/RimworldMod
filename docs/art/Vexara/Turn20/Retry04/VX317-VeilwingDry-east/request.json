@@ -1,0 +1,22 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn19/Veilwing/east03/raw.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "f80f4a3c7e20642232fd0ba262602236f334520934aa34d2b6bf8a086161efaa",
+  "actual": [
+    1536,
+    1024
+  ],
+  "mode": "RGBA",
+  "box": [
+    29,
+    34,
+    1523,
+    982
+  ],
+  "outside": 0,
+  "flags": []
+}

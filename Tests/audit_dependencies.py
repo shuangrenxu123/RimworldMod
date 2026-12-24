@@ -75,9 +75,9 @@ for el in own:
         if el.find('researchPrerequisite') is not None: check('ResearchProjectDef', el.findtext('researchPrerequisite'))
         for product in el.findall('products/*'): check('ThingDef', product.tag)
 biomass=defs['ThingDef','NullIE_Vex_Biomass']
-jelly=defs['ThingDef','InsectJelly']
-for field in ('texPath','graphicClass'):
-    assert biomass.findtext('graphicData/'+field)==jelly.findtext('graphicData/'+field), field
+assert biomass.findtext('graphicData/texPath')=='NullIE/Vexara/Item/Biomass'
+assert biomass.findtext('graphicData/graphicClass')=='Graphic_Single'
+assert (ROOT/'Textures/NullIE/Vexara/Item/Biomass.png').is_file()
 for recipe in E.parse(ROOT/'1.7/Defs/VexaraBiomass.xml').findall('RecipeDef[@Name]'):
     for user in recipe.findall('recipeUsers/li'): check('ThingDef',user.text)
 assert defs["ThingDef","NullIE_Core"].get("ParentName")=="VFEI2_PherocoreBase"

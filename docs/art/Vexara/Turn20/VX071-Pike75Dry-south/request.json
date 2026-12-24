@@ -1,0 +1,27 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn18/Ref02/Pike75-south/raw.png",
+    "H01/Color/Pike/Pike_east.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "fdbd18f905415aaa55f7ab8909f17ef57cec18169353559b5197c0192f690c32",
+  "actual": [
+    1024,
+    1024
+  ],
+  "mode": "RGBA",
+  "box": [
+    127,
+    49,
+    812,
+    997
+  ],
+  "outside": 12,
+  "flags": [
+    "ratio",
+    "outline",
+    "parts"
+  ]
+}

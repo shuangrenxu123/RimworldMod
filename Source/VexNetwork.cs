@@ -78,8 +78,15 @@ public sealed class VexCocoon : Building
     private VexRoute route;
     private int total,progress,catalysts,nursed;
     internal bool CanNurse=>Bound && !done && !paused && progress<total && nursed<3;
-    internal void Nurse(){if(CanNurse){progress=Math.Min(total,progress+total/50);nursed++;}}
+    internal void Nurse(){if(CanNurse){Advance(total/50);nursed++;}}
     private bool paused,done;
+    private string Phase => total<=0 ? null : progress>=total*.8f ? "Hatch" : progress>=total*.4f ? "Connect" : null;
+    public override Graphic Graphic => Phase is string suffix ? Works.Variant(base.Graphic,suffix) : base.Graphic;
+    private void Advance(int ticks){
+        var before=Phase;
+        progress=Math.Min(total,progress+ticks);
+        if(Spawned && before!=Phase)DirtyMapMesh(Map);
+    }
     internal int Load=>done?0:route?.load??0;
     internal void Init(VexProcessor station,VexRoute r,int ticks){nest=station;route=r;total=ticks;SetFactionDirect(station.Faction);}
     public override void SpawnSetup(Map map,bool respawningAfterLoad){base.SpawnSetup(map,respawningAfterLoad);Works.Net.Track(this,true);}
@@ -87,17 +94,17 @@ public sealed class VexCocoon : Building
     public override void ExposeData(){base.ExposeData();Scribe_References.Look(ref nest,"vexStation");Scribe_Defs.Look(ref route,"vexRoute");Scribe_Values.Look(ref total,"vexTotal");Scribe_Values.Look(ref progress,"vexProgress");Scribe_Values.Look(ref nursed,"vexNursed");Scribe_Values.Look(ref catalysts,"vexCatalysts");Scribe_Values.Look(ref paused,"vexPause");Scribe_Values.Look(ref done,"vexDone");}
     private bool Bound=>Works.Owned(nest) && Works.Local(this,nest,12);
     internal bool CanBoost=>Works.Owned(this) && Bound && !done && !paused && catalysts<3 && progress<total;
-    internal void Boost(){if(CanBoost){catalysts++;progress=Math.Min(total,progress+total/10);}}
+    internal void Boost(){if(CanBoost){catalysts++;Advance(total/10);}}
     public override void TickRare(){
         base.TickRare();if(!Works.Owned(this) || !Bound || paused || done || route==null || total<=0)return;
-        progress=Math.Min(total,progress+250);if(progress<total)return;
+        Advance(250);if(progress<total)return;
         var cell=VexNursery.Exit(this);if(!cell.IsValid)return;
         var p=VexNursery.Adult(route.output,Faction);done=true;GenSpawn.Spawn(p,cell,Map);Destroy();
     }
     public override IEnumerable<Gizmo> GetGizmos(){foreach(var g in base.GetGizmos())yield return g;
         if(!Works.Owned(this))yield break;
-        yield return Works.Button(paused?"恢复孵化":"暂停孵化","暂停仍占用负载。",()=>paused=!paused);
-        if(!Bound)yield return Works.Button("重新连接","连接十二格内的机械分解巢。",()=>Find.Targeter.BeginTargeting(new TargetingParameters{canTargetBuildings=true,validator=t=>t.Thing is VexProcessor s && Works.Owned(s) && Works.Local(this,s,12)},t=>nest=t.Thing as VexProcessor));}
+        yield return Works.Button(paused?"恢复孵化":"暂停孵化","暂停仍占用负载。",()=>paused=!paused,paused?"Restart":"Stalled");
+        if(!Bound)yield return Works.Button("重新连接","连接十二格内的机械分解巢。",()=>Find.Targeter.BeginTargeting(new TargetingParameters{canTargetBuildings=true,validator=t=>t.Thing is VexProcessor s && Works.Owned(s) && Works.Local(this,s,12)},t=>nest=t.Thing as VexProcessor),"Load");}
     public override string GetInspectString(){var f=progress/(float)Math.Max(1,total);var state=!Bound?"等待连接":paused?"暂停":f>=1?"等待空位":f>=.8f?"复苏":f>=.6f?"重构":f>=.4f?"连接":f>=.2f?"侵蚀":"植入";return (base.GetInspectString()+$"\n{route?.output.label}：{state} {f:P1}　催化 {catalysts}/3　负载 {Load}").Trim();}
 }
 
@@ -123,6 +130,6 @@ public sealed partial class VexBody
     private bool Offline=>missed>=24 && Now>=awakeUntil;
     private Gizmo Catalyst(){var cmd=Works.Button("孵化催化","接触寄生茧，消耗 50 储能，推进总进度 10%。每茧最多三次，冷却 12 游戏小时。",()=>{
         bool Valid(VexCocoon c)=>Active && Power.pulse.research.IsFinished && energy>=50 && Now>=catalystReady && c is {CanBoost:true} && Works.Local(Owner,c,1.5f);
-        Find.Targeter.BeginTargeting(new TargetingParameters{canTargetBuildings=true,validator=t=>Valid(t.Thing as VexCocoon)},t=>{if(t.Thing is VexCocoon c && Valid(c)){c.Boost();energy-=50;catalystReady=Now+30000;}});});
+        Find.Targeter.BeginTargeting(new TargetingParameters{canTargetBuildings=true,validator=t=>Valid(t.Thing as VexCocoon)},t=>{if(t.Thing is VexCocoon c && Valid(c)){c.Boost();energy-=50;catalystReady=Now+30000;}});},"TransferPower");
         if(!Power.pulse.research.IsFinished || energy<50 || catalystReady>Now)cmd.Disable("需要生物能量调控、50 储能且冷却结束。");return cmd;}
 }

@@ -1,0 +1,22 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "H01/Color/Pike/Pike_east.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "68228477ad68fe5c30845529f35f881f4e9ed786c3f6ef2b33002b1d1472b5a5",
+  "actual": [
+    1024,
+    1024
+  ],
+  "mode": "RGBA",
+  "box": [
+    404,
+    19,
+    620,
+    975
+  ],
+  "outside": 0,
+  "flags": []
+}

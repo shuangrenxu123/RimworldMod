@@ -1,0 +1,23 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn12/Ironclad/Ironclad_south.png",
+    "Turn12/Ironclad/Ironclad_east.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "2593e9bf08c1590cd76ad99166c9fdaa43850cda712bfb695fa7588f352e4adc",
+  "actual": [
+    1024,
+    1024
+  ],
+  "mode": "RGBA",
+  "box": [
+    135,
+    50,
+    889,
+    964
+  ],
+  "outside": 0,
+  "flags": []
+}

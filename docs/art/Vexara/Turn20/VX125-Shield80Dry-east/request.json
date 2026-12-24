@@ -1,0 +1,22 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "H01/Color/Shield/Shield_east.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "389a89b5928ec2d908975f0394c73c13c1dbc7144d9c0eb9ac5f495cbc121576",
+  "actual": [
+    1024,
+    1024
+  ],
+  "mode": "RGBA",
+  "box": [
+    32,
+    278,
+    1002,
+    745
+  ],
+  "outside": 0,
+  "flags": []
+}

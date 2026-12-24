@@ -48,7 +48,10 @@ internal static class Works
     internal static int Now => Find.TickManager.TicksGame;
     internal static VexLedger Net => Current.Game.GetComponent<VexLedger>();
     internal static void Warn(string text) => Messages.Message(text,MessageTypeDefOf.RejectInput,false);
-    internal static Command_Action Button(string name,string desc,Action action,string icon="NullIE/UI/Caller") => new() {defaultLabel=name,defaultDesc=desc,action=action,icon=ContentFinder<Texture2D>.Get(icon)};
+    internal static Command_Action Button(string name,string desc,Action action,string icon="Signal") => new() {defaultLabel=name,defaultDesc=desc,action=action,icon=Icon(icon)};
+    internal static Texture2D Icon(string key) => ContentFinder<Texture2D>.Get(key.Contains('/') ? key : "NullIE/Vexara/UI/" + key);
+    internal static Graphic Variant(Graphic original, string suffix) =>
+        GraphicDatabase.Get<Graphic_Single>(original.path + suffix, original.Shader, original.drawSize, original.color);
     internal static bool Owned(Thing t) => t is {Spawned:true} && t.Faction==Faction.OfPlayer;
     internal static bool Free(Thing t,Pawn worker=null) => t is {Spawned:true} && !t.IsForbidden(Faction.OfPlayer) &&
         !t.Map.physicalInteractionReservationManager.IsReserved(t) && (!t.Map.reservationManager.IsReserved(t) || worker!=null && t.Map.reservationManager.ReservedBy(t,worker,worker.CurJob));
@@ -100,13 +103,21 @@ internal static class Works
 public enum VexMode { Digest, Extract, Incubate }
 public sealed class VexProcessor : Building
 {
+    private bool processing;
+    public override Graphic Graphic => processing ? Works.Variant(base.Graphic,"Active") : base.Graphic;
+    internal void Processing(bool active)
+    {
+        if(processing == active) return;
+        processing = active;
+        if(Spawned) DirtyMapMesh(Map);
+    }
     public override IEnumerable<Gizmo> GetGizmos()
     {
         foreach(var g in base.GetGizmos())yield return g;
         if(!Works.Owned(this))yield break;
-        yield return Works.Button("处理机械遗骸","指定已解禁的机械尸体，由拾械工虫搬回。寄生需附近有永久幼虫和材料。",()=>Find.Targeter.BeginTargeting(new TargetingParameters{canTargetPawns=false,canTargetCorpses=true,onlyTargetCorpses=true,canTargetMechs=true,canTargetItems=true,mapObjectTargetsMustBeAutoAttackable=false,validator=t=>t.Thing is Corpse},t=>Choose(t.Thing as Corpse)));
+        yield return Works.Button("处理机械遗骸","指定已解禁的机械尸体，由拾械工虫搬回。寄生需附近有永久幼虫和材料。",()=>Find.Targeter.BeginTargeting(new TargetingParameters{canTargetPawns=false,canTargetCorpses=true,onlyTargetCorpses=true,canTargetMechs=true,canTargetItems=true,mapObjectTargetsMustBeAutoAttackable=false,validator=t=>t.Thing is Corpse},t=>Choose(t.Thing as Corpse)),"Digest");
         foreach(var r in VexRoute.All.Where(r=>r.host==null && r.research.IsFinished))
-            yield return Works.Button("培育"+r.output.label,Describe(r,.7f,false),()=>Start(null,r,VexMode.Incubate,false));
+            yield return Works.Button("培育"+r.output.label,Describe(r,.7f,false),()=>Start(null,r,VexMode.Incubate,false),"Infest");
     }
     static string Describe(VexRoute r,float integrity,bool marked){var q=VexRoute.Quote(r.biomass,r.days,integrity,marked);return $"{r.output.label}：{q.price} 生质，{r.components} 工业件，{r.advanced} 高级件，{(r.requiresCore?"1 信息核，":"")}1 幼虫，负载 {r.load}，{q.time/60000f:0.##} 天";}
     void Choose(Corpse c)
@@ -117,7 +128,7 @@ public sealed class VexProcessor : Building
         foreach(var r in VexRoute.All.Where(x=>x.host==c.InnerPawn.def)){
             void Add(string title,VexMode mode){options.Add(new FloatMenuOption(title,()=>{
                 void Run()=>Start(c,r,mode,mine);
-                if(mine)Find.WindowStack.Add(Dialog_MessageBox.CreateConfirmation($"永久销毁己方机械体 {c.InnerPawn.LabelShort}，将无法复活或取回。确认执行：{title}？",Run,true));else Run();}));}
+                if(mine)Find.WindowStack.Add(Dialog_MessageBox.CreateConfirmation($"永久销毁己方机械体 {c.InnerPawn.LabelShort}，将无法复活或取回。确认执行：{title}？",Run,true));else Run();},Works.Icon(mode switch {VexMode.Incubate=>"Infest",VexMode.Extract=>"Extract",_=>"Digest"}),Color.white));}
             if(r.standard){Add($"消化（完整度 {hp:P0}，{Yield(r,hp)} 生质）",VexMode.Digest);if(hp>=.3f && VexDefs.NullIE_Vex_Analysis.IsFinished)Add("精密提取结构样本（无生质）",VexMode.Extract);}
             if(hp>=.3f && r.research.IsFinished)Add(Describe(r,hp,c.InnerPawn.health.hediffSet.HasHediff(VexDefs.NullIE_Vex_Marked)),VexMode.Incubate);
         }
@@ -185,7 +196,10 @@ public sealed class VexDelivery : JobDriver
             yield return Toils_General.Do(()=>{if(TargetB.Thing is not Corpse c || !Works.Eligible(c,mine) || !Works.Free(c,pawn))EndJobWith(JobCondition.Incompletable);});
             yield return Toils_Haul.StartCarryThing(TargetIndex.B);}
         yield return Toils_Goto.GotoThing(TargetIndex.A,PathEndMode.Touch);
-        yield return Toils_General.Wait(pawn.GetComp<VexBody>().Industrial?250:300,TargetIndex.A).WithProgressBarToilDelay(TargetIndex.A);
+        var wait=Toils_General.Wait(pawn.GetComp<VexBody>().Industrial?250:300,TargetIndex.A).WithProgressBarToilDelay(TargetIndex.A);
+        wait.AddPreInitAction(()=> (TargetA.Thing as VexProcessor)?.Processing(true));
+        wait.AddFinishAction(()=> (TargetA.Thing as VexProcessor)?.Processing(false));
+        yield return wait;
         yield return Toils_General.Do(()=>{if(!((VexProcessor)TargetA.Thing).Commit(pawn,TargetB.Thing as Corpse,TargetC.Thing as Pawn,route,mode,mine))Works.Warn("交付条件已变化，未扣料。请检查目标、幼虫、材料、负载和空位。");});
     }
 }

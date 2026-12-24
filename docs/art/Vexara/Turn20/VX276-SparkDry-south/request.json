@@ -1,0 +1,23 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn19/Spark/south/raw.png",
+    "Turn19/Spark/east/raw.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "987ca06087205ba3b74d9c8b58843f24337d03e21b71f67b31197088cb32fc45",
+  "actual": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "box": [
+    47,
+    225,
+    1206,
+    1031
+  ],
+  "outside": 0,
+  "flags": []
+}

@@ -1,0 +1,22 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "H01/Color/Burner/Burner_east.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "b3613082092d154b92f3d562e84453fe815d37c4e5c9907a3ef38b8c729af932",
+  "actual": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "box": [
+    303,
+    81,
+    951,
+    1140
+  ],
+  "outside": 0,
+  "flags": []
+}

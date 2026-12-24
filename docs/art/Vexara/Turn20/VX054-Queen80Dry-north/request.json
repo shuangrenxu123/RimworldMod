@@ -1,0 +1,23 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn17/Queen80/north.png",
+    "Turn17/Queen80/east.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "e037fa8979c9557c2df4f555ac84a757656d8434f4831aa8909e0ba495f5b129",
+  "actual": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "box": [
+    339,
+    32,
+    916,
+    1220
+  ],
+  "outside": 0,
+  "flags": []
+}

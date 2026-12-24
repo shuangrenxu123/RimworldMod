@@ -36,11 +36,9 @@
     <defName>NullIE_Vex_Biomass</defName>
     <label>机械生质</label>
     <description>裹着金属微粒的暗红胶质。维克萨用它填补机械关节与活组织之间的空隙。不能食用。</description>
-    <!-- VX102: temporary tinted Core graphic, not a food definition. -->
     <graphicData>
-      <texPath>Things/Item/Resource/AnimalProductRaw/InsectJelly</texPath>
-      <graphicClass>Graphic_StackCount</graphicClass>
-      <color>(139, 48, 51)</color>
+      <texPath>NullIE/Vexara/Item/Biomass</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <stackLimit>75</stackLimit>
     <tradeability>None</tradeability>

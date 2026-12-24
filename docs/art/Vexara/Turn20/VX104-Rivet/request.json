@@ -1,0 +1,22 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Trio09/Riveter/Riveter_east.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "354313a5c15778aabc8e36ad70b4248a670e8f7a3074c7f5b31e311bdb69bb4e",
+  "actual": [
+    1024,
+    1024
+  ],
+  "mode": "RGBA",
+  "box": [
+    343,
+    84,
+    682,
+    911
+  ],
+  "outside": 0,
+  "flags": []
+}

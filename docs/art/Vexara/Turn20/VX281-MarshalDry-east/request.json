@@ -1,0 +1,22 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn19/Marshal/east02/raw.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "f9dea737bb7c49d8ed3666f47ac22e74c0112bf177fb55a1331495a1efd9e182",
+  "actual": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "box": [
+    154,
+    19,
+    1102,
+    1232
+  ],
+  "outside": 0,
+  "flags": []
+}

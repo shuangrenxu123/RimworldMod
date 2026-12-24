@@ -18,6 +18,7 @@
   </HediffDef>
   <NullIE.VexModule>
     <defName>NullIE_Vex_ModuleHydraulic</defName>
+    <icon>NullIE/Vexara/Item/ModuleHydraulic</icon>
     <label>液压肌束</label>
     <part>InsectLeg</part>
     <sample>Mech_Scyther</sample>
@@ -48,6 +49,7 @@
   </HediffDef>
   <NullIE.VexModule>
     <defName>NullIE_Vex_ModuleBlade</defName>
+    <icon>NullIE/Vexara/Item/ModuleBlade</icon>
     <label>切割肢</label>
     <part>HeadClaw</part>
     <sample>Mech_Scyther</sample>
@@ -79,6 +81,7 @@
   </HediffDef>
   <NullIE.VexModule>
     <defName>NullIE_Vex_ModulePlate</defName>
+    <icon>NullIE/Vexara/Item/ModulePlate</icon>
     <label>复合装甲</label>
     <part>Elytra</part>
     <sample>Mech_CentipedeBlaster</sample>
@@ -109,6 +112,7 @@
   </HediffDef>
   <NullIE.VexModule>
     <defName>NullIE_Vex_ModuleOptic</defName>
+    <icon>NullIE/Vexara/Item/ModuleOptic</icon>
     <label>精密瞄准器</label>
     <part>Eye</part>
     <sample>Mech_Lancer</sample>
@@ -139,6 +143,7 @@
   </HediffDef>
   <NullIE.VexModule>
     <defName>NullIE_Vex_ModuleDrive</defName>
+    <icon>NullIE/Vexara/Item/ModuleDrive</icon>
     <label>高速执行器</label>
     <part>InsectLeg</part>
     <sample>Mech_Pikeman</sample>
@@ -165,6 +170,7 @@
   </HediffDef>
   <NullIE.VexModule>
     <defName>NullIE_Vex_ModuleRepairSac</defName>
+    <icon>NullIE/Vexara/Item/ModuleRepairSac</icon>
     <label>自修复微粒囊</label>
     <part>Stomach</part>
     <sample>Mech_CentipedeBurner</sample>
@@ -195,6 +201,7 @@
   </HediffDef>
   <NullIE.VexModule>
     <defName>NullIE_Vex_ModuleNerve</defName>
+    <icon>NullIE/Vexara/Item/ModuleNerve</icon>
     <label>冗余神经节</label>
     <part>Antenna</part>
     <sample>Mech_Lancer</sample>
@@ -225,6 +232,7 @@
   </HediffDef>
   <NullIE.VexModule>
     <defName>NullIE_Vex_ModuleShield</defName>
+    <icon>NullIE/Vexara/Item/ModuleShield</icon>
     <label>重型护盾器官</label>
     <part>Pronotum</part>
     <sample>Mech_CentipedeBlaster</sample>
@@ -256,6 +264,7 @@
   </HediffDef>
   <NullIE.VexModule>
     <defName>NullIE_Vex_ModuleProcessor</defName>
+    <icon>NullIE/Vexara/Item/ModuleProcessor</icon>
     <label>工业处理器</label>
     <part>Brain</part>
     <sample>Mech_Pikeman</sample>
@@ -287,6 +296,7 @@
   </HediffDef>
   <NullIE.VexModule>
     <defName>NullIE_Vex_ModuleOverclock</defName>
+    <icon>NullIE/Vexara/Item/ModuleOverclock</icon>
     <label>超频处理器</label>
     <part>Brain</part>
     <sample>Mech_CentipedeGunner</sample>

@@ -34,6 +34,7 @@
   </HediffDef>
   <NullIE.VexModule>
     <defName>NullIE_Vex_Chitin</defName>
+    <icon>NullIE/Vexara/UI/Chitin</icon>
     <label>复合几丁甲</label>
     <part>Elytra</part>
     <sample>GR_InsectoidGenetic</sample>

@@ -1,0 +1,27 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn19/Breaker/north/raw.png",
+    "Turn19/Breaker/east02/raw.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "6863995792942fa00d1ccca23050021914ed8eed95abcc301f254327117a3319",
+  "actual": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "box": [
+    0,
+    0,
+    1254,
+    1254
+  ],
+  "outside": 0,
+  "flags": [
+    "alpha/edge",
+    "ratio",
+    "outline"
+  ]
+}

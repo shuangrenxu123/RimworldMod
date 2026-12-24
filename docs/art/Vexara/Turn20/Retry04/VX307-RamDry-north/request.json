@@ -1,0 +1,22 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn19/Ram/north/raw.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "bdb207942d938c8f2c2e3d647f8de424074484029e2c5e94a4aa881c9d87b2f8",
+  "actual": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "box": [
+    35,
+    11,
+    1164,
+    1230
+  ],
+  "outside": 0,
+  "flags": []
+}

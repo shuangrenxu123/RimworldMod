@@ -1,0 +1,23 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Trio09/Breacher/Breacher_south.png",
+    "Trio09/Breacher/Breacher_east.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "115bbf008718165eafa05494b73d3bdbf9cabe871d7d9bcbfab346bebbea7573",
+  "actual": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "box": [
+    160,
+    29,
+    1094,
+    1159
+  ],
+  "outside": 0,
+  "flags": []
+}

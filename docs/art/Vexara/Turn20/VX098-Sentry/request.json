@@ -1,0 +1,23 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Batch04-Angle02/Building/SentryBase.png",
+    "Batch06-08-H01/Building/SentryTop.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "500b10a4bac9c60b419d1c4afad8bad6c8b92af73cb90757c9529f0ccc2886ee",
+  "actual": [
+    1024,
+    1024
+  ],
+  "mode": "RGBA",
+  "box": [
+    272,
+    15,
+    752,
+    979
+  ],
+  "outside": 0,
+  "flags": []
+}

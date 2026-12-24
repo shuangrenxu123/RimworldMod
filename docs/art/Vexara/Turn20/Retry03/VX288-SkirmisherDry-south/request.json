@@ -1,0 +1,22 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn19/Skirmisher/south/raw.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "6daff9a46a18eeb8665636c4db540080b216656a969b795ad42a671e6747db6c",
+  "actual": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "box": [
+    245,
+    6,
+    972,
+    1248
+  ],
+  "outside": 0,
+  "flags": []
+}

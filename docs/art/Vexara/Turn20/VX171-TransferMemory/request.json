@@ -1,0 +1,22 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Batch04-H01/Item/Memory.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "e5b943a85cc1980bbcc0f3ccb831bd791cc82567a54c0922fdb0b834ad15d741",
+  "actual": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "box": [
+    81,
+    128,
+    1173,
+    1134
+  ],
+  "outside": 0,
+  "flags": []
+}

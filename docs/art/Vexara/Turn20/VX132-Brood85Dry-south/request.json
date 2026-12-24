@@ -1,0 +1,23 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn19/Brood85/south07/raw.png",
+    "H01/Color/Brood/Brood_east.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "4f4c055e4ad1c1117a2d9be0c70e2d14abdeeeafd10166464639f2467aa739d6",
+  "actual": [
+    1024,
+    1024
+  ],
+  "mode": "RGBA",
+  "box": [
+    29,
+    104,
+    995,
+    832
+  ],
+  "outside": 0,
+  "flags": []
+}

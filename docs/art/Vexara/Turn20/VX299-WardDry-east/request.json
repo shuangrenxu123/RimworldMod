@@ -1,0 +1,26 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn19/Ward/east/raw.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "5ff7a58aeb2bdf73cd5fbba16e04f4887ec0b2ba427a466e32abd315702dc06f",
+  "actual": [
+    1024,
+    1024
+  ],
+  "mode": "RGB",
+  "box": [
+    0,
+    0,
+    1024,
+    1024
+  ],
+  "outside": 0,
+  "flags": [
+    "alpha/edge",
+    "ratio",
+    "outline"
+  ]
+}

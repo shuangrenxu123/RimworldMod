@@ -41,6 +41,7 @@
   </HediffDef>
   <NullIE.VexModule>
     <defName>NullIE_Vex_RepairMesh</defName>
+    <icon>NullIE/Vexara/UI/RepairMesh</icon>
     <label>自补网膜</label>
     <part>Stomach</part>
     <sample>MU_Module_Repair_A</sample>
@@ -68,6 +69,7 @@
   </HediffDef>
   <NullIE.VexModule>
     <defName>NullIE_Vex_Torque</defName>
+    <icon>NullIE/Vexara/UI/Torque</icon>
     <label>扭矩肌腱</label>
     <part>HeadClaw</part>
     <sample>MU_Module_Melee_A</sample>

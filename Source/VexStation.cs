@@ -30,7 +30,7 @@ public sealed class VexStation : Building
             yield break;
         }
         if(patient!=null){yield return Works.Button("取消处理","仅在完成时扣料。",Reset);yield break;}
-        yield return Works.Button(Clinic?"指定维修":"指定改造","指定八格内的成年虫。请用活动区让它留在设施附近。",()=>Find.Targeter.BeginTargeting(new TargetingParameters{canTargetAnimals=true,canTargetPawns=true,validator=t=>t.Thing is Pawn p && Local(p)},t=>Select(t.Pawn)));
+        yield return Works.Button(Clinic?"指定维修":"指定改造","指定八格内的成年虫。请用活动区让它留在设施附近。",()=>Find.Targeter.BeginTargeting(new TargetingParameters{canTargetAnimals=true,canTargetPawns=true,validator=t=>t.Thing is Pawn p && Local(p)},t=>Select(t.Pawn)),Clinic?"Repair":"Upgrade");
     }
     private void Reset(){patient=null;organ=null;limb=null;remaining=0;remove=false;}
     private void Select(Pawn p){
@@ -43,14 +43,14 @@ public sealed class VexStation : Building
                 var part=missing.Part;list.Add(new FloatMenuOption("重建"+part.Label+"（20 生质，8 小时）",()=>Begin(20000,part:part)));}
         }else{
             foreach(var m in DefDatabase<VexModule>.AllDefsListForReading){
-                if(b.Installed(m)){list.Add(new FloatMenuOption("拆除并销毁："+m.label,()=>Begin(2500,m,true)));continue;}
+                if(b.Installed(m)){list.Add(new FloatMenuOption("拆除并销毁："+m.label,()=>Begin(2500,m,true),Works.Icon(m.icon),UnityEngine.Color.white));continue;}
                 string title=$"{m.label} · {m.slots} 槽 / {m.cost} 生质 / {m.components} 工业件 / {m.days} 天 / +{m.load} 负载";
                 if(!Works.Net.Knows(m.sample))title+="（需解析"+m.sample.label+"）";
-                list.Add(new FloatMenuOption(title,b.CanFit(m)?()=>Begin(m.days*60000,m):null));
+                list.Add(new FloatMenuOption(title,b.CanFit(m)?()=>Begin(m.days*60000,m):null,Works.Icon(m.icon),UnityEngine.Color.white));
             }
             if(NullIE_Vex_Memory.IsFinished && b.MemoryFree){
                 foreach(var core in Map.listerThings.ThingsOfDef(NullIE_Vex_MemoryCore).OfType<VexMemory>().Where(x=>x.Readable && Works.Free(x) && Works.Local(this,x)))
-                    list.Add(new FloatMenuOption("继承："+core.data.Summary,()=>{if(Local(p) && !Busy(p) && b.MemoryFree && core.Readable && Works.Free(core) && Works.Local(this,core))b.Inherit(core);}));
+                    list.Add(new FloatMenuOption("继承："+core.data.Summary,()=>{if(Local(p) && !Busy(p) && b.MemoryFree && core.Readable && Works.Free(core) && Works.Local(this,core))b.Inherit(core);},Works.Icon("TransferMemory"),UnityEngine.Color.white));
             }
         }
         if(list.Count>0)Find.WindowStack.Add(new FloatMenu(list));else Works.Warn("没有符合条件的维修项目。");

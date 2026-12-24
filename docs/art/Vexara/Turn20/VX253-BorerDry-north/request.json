@@ -1,0 +1,23 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn19/Borer/north04/raw.png",
+    "Batch06-08-H01/Pawn/Borer/Borer_east.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "5d111e5ece7f807d9cc59b0d2762827996625b808e43174bd16d055c31df07d3",
+  "actual": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "box": [
+    296,
+    13,
+    961,
+    1231
+  ],
+  "outside": 0,
+  "flags": []
+}

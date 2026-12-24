@@ -1,0 +1,22 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn18/Ref02/Pike75-south/raw.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "f202f0958de0dceb48f586ee284048b6373ed5e3268e7e5acc7468e5dc08fdd5",
+  "actual": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "box": [
+    471,
+    13,
+    784,
+    1220
+  ],
+  "outside": 0,
+  "flags": []
+}

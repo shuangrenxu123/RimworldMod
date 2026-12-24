@@ -1,0 +1,22 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn19/Colossus/east09/raw.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "f48f504f46214f8a0bc316f77518d9578891f840366db571665d5c08ae3f69f0",
+  "actual": [
+    1024,
+    1024
+  ],
+  "mode": "RGBA",
+  "box": [
+    295,
+    18,
+    729,
+    980
+  ],
+  "outside": 0,
+  "flags": []
+}

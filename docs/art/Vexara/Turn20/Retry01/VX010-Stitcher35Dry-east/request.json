@@ -1,0 +1,22 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn17/Stitcher35/east.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "c21771a52839d8faf627410510594edc0c335714c091f0f82273884898ee5514",
+  "actual": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "box": [
+    51,
+    372,
+    1204,
+    872
+  ],
+  "outside": 0,
+  "flags": []
+}

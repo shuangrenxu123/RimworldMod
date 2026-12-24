@@ -61,7 +61,7 @@
     <description>层叠钢片下传来齿轮啮合声。惊动巢体会招来机械化虫群。</description>
     <thingClass>Hive</thingClass>
     <graphicData>
-      <texPath>NullIE/Building/Hive</texPath>
+      <texPath>NullIE/Vexara/Building/WildHive</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>2.6</drawSize>
     </graphicData>
@@ -138,7 +138,7 @@
     <description>每座巢一次养殖一种常规虫。切换会使原有巢虫结茧换种。机械生质用于独立培育及女王支援，特殊培育不参与补员。</description>
     <thingClass>VFEInsectoids.ArtificialHive</thingClass>
     <graphicData>
-      <texPath>NullIE/Building/Hive</texPath>
+      <texPath>NullIE/Vexara/Building/ColonyHive</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>2.6</drawSize>
     </graphicData>
@@ -253,7 +253,7 @@
         <showFuelGizmo>true</showFuelGizmo>
         <minimumFueledThreshold>1</minimumFueledThreshold>
         <factorByDifficulty>false</factorByDifficulty>
-        <fuelIconPath>NullIE/Item/Core</fuelIconPath>
+        <fuelIconPath>NullIE/Vexara/Item/Biomass</fuelIconPath>
         <showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
       </li>
       <li Class="NullIE.VexNodeProps"><capacity>8</capacity><!-- CompHive.additionalCapacity increases by two per upgrade. -->
@@ -291,7 +291,7 @@
     <label>维克萨信息核</label>
     <description>击败铸巢女王获得。每枚只能用于建巢、扩巢、建塔或致死孕育中的一项。</description>
     <graphicData>
-      <texPath>NullIE/Item/Core</texPath>
+      <texPath>NullIE/Vexara/Item/Core</texPath>
     </graphicData>
     <statBases>
       <MarketValue>1000</MarketValue>
@@ -312,9 +312,9 @@
     <label>铸巢召唤器</label>
     <description>一次性震动装置，召来一只铸巢女王及护卫。后续挑战将出现更强的护卫。</description>
     <graphicData>
-      <texPath>NullIE/Building/CallerBase</texPath>
+      <texPath>NullIE/Vexara/Building/CallerBase</texPath>
     </graphicData>
-    <uiIconPath>NullIE/UI/Caller</uiIconPath>
+    <uiIconPath>NullIE/Vexara/UI/Caller</uiIconPath>
     <costList>
       <Steel>70</Steel>
       <ComponentIndustrial>4</ComponentIndustrial>
@@ -326,7 +326,7 @@
     <comps>
       <li Class="VFEInsectoids.CompProperties_Thumper">
         <topGraphic>
-          <texPath>NullIE/Building/CallerTop</texPath>
+          <texPath>NullIE/Vexara/Building/CallerTop</texPath>
           <graphicClass>Graphic_Single</graphicClass>
           <drawSize>(2,2)</drawSize>
         </topGraphic>
@@ -419,7 +419,7 @@
     <hive>NullIE_Vex_WildHive</hive>
     <spawnWeight>0.025</spawnWeight>
     <boss>NullIE_Vex_Challenger</boss>
-    <waveIconPath>NullIE/UI/Storm</waveIconPath>
+    <waveIconPath>NullIE/Vexara/UI/Line</waveIconPath>
     <insects>
       <NullIE_Vex_Scrapper>8</NullIE_Vex_Scrapper>
       <NullIE_Vex_Stitcher>5</NullIE_Vex_Stitcher>

@@ -4,8 +4,8 @@
     <defName>NullIE_Vex_Rail</defName>
     <label>磁轨棘塔</label>
     <description>通电后沿磁轨发射高穿甲骨刺。初始弹仓为空，每单位机械生质可压制五发，满仓五十发。射击不产生爆炸或电磁干扰。</description>
-    <graphicData><texPath>NullIE/Building/SentryBase</texPath><drawSize>(2,2)</drawSize></graphicData>
-    <uiIconPath>NullIE/UI/Sentry</uiIconPath>
+    <graphicData><texPath>NullIE/Vexara/Building/SentryBase</texPath><drawSize>(2,2)</drawSize></graphicData>
+    <uiIconPath>NullIE/Vexara/UI/Sentry</uiIconPath>
     <designationCategory>VFEI2_Insectoids</designationCategory>
     <statBases><ShootingAccuracyTurret>0.97</ShootingAccuracyTurret></statBases>
     <costList>
@@ -23,7 +23,7 @@
         <autoRefuelPercent>0.001</autoRefuelPercent><minimumFueledThreshold>0.1999</minimumFueledThreshold>
         <allowRefuelIfNotEmpty>true</allowRefuelIfNotEmpty><factorByDifficulty>false</factorByDifficulty>
         <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed><showFuelGizmo>true</showFuelGizmo>
-        <fuelIconPath>NullIE/Item/Core</fuelIconPath>
+        <fuelIconPath>NullIE/Vexara/Item/Biomass</fuelIconPath>
       </li>
     </comps>
     <building>
@@ -35,7 +35,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseWeaponTurret">
     <defName>NullIE_Vex_RailGun</defName><label>磁轨发射器</label><description>以电磁轨道加速致密骨刺。</description>
-    <graphicData><texPath>NullIE/Building/SentryTop</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <graphicData><texPath>NullIE/Vexara/Building/SentryTop</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
     <statBases>
       <AccuracyTouch>0.35</AccuracyTouch><AccuracyShort>0.65</AccuracyShort><AccuracyMedium>0.85</AccuracyMedium><AccuracyLong>0.8</AccuracyLong>
       <RangedWeapon_Cooldown>4.5</RangedWeapon_Cooldown><DeteriorationRate>0</DeteriorationRate><Mass>40</Mass><Flammability>0</Flammability>
@@ -48,7 +48,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>NullIE_Vex_RailSpine</defName><label>磁轨骨刺</label>
-    <graphicData><texPath>NullIE/Projectile/Spine</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <graphicData><texPath>NullIE/Vexara/Projectile/Rail</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
     <projectile><damageDef>Bullet</damageDef><damageAmountBase>32</damageAmountBase><armorPenetrationBase>0.65</armorPenetrationBase><speed>120</speed></projectile>
   </ThingDef>
 </Defs>

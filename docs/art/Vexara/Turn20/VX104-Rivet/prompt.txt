@@ -1,0 +1,2 @@
+为《环世界》维克萨制作一张64×64透明 PNG：铆刺。单枚头尖尾宽的灰钢短铆钉，尖端正上，尾缘暗红。学习附件的视角、黑色外轮廓和少量柔和阴影，原创重画，单个完整资产居中留边，48 像素可辨。无文字、无背景、无投影、无耀光。 仅画一枚向上飞行的弹体，尖端在正上，绝不画发射者、炮或弹道。参考只供形状材质，不要复制参考整图。 灰蓝生物甲、银白金属分色，琥珀只用于必要的微小信号点。
+One complete original RimWorld mod sprite, bold near-black contour, flat restrained color shapes, one shadow step, no noise, no gradients, no text, no mockup or grid, no shadow. Real transparent PNG alpha, centered, 7 percent clear margin on every side. Only one view.

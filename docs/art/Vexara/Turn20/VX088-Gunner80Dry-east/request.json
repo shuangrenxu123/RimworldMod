@@ -1,0 +1,22 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "H01/Color/Gunner/Gunner_east.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "2c35e256d25c40da1fc75252436932a533e860362263fc5c98a4f750c691cad7",
+  "actual": [
+    1024,
+    1024
+  ],
+  "mode": "RGBA",
+  "box": [
+    44,
+    366,
+    980,
+    655
+  ],
+  "outside": 0,
+  "flags": []
+}

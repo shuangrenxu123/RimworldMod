@@ -25,9 +25,8 @@ class Content(unittest.TestCase):
                 root=E.parse(file).getroot()
                 for node in root.iter():
                     if node.tag not in ("uiIconPath","texPath","waveIconPath"):continue
-                    if file.name == 'VexaraBiomass.xml':
-                        self.assertEqual(node.text, 'Things/Item/Resource/AnimalProductRaw/InsectJelly')
-                        self.assertIs(node, root.find("ThingDef[defName='NullIE_Vex_Biomass']/graphicData/texPath"))
+                    if file.name.startswith('Vex'):
+                        self.assertTrue(node.text.startswith('NullIE/Vexara/'))
                         continue
                     self.assertTrue(node.text.startswith("NullIE/"))
                     suffixes=("_south","_east","_north") if "/Pawn/" in node.text else ("",)

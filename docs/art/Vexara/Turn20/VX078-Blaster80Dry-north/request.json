@@ -1,0 +1,23 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn18/Ref13/Blaster80-north/raw.png",
+    "H01/Color/Blaster/Blaster_east.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "4939a638244fa03145bf6f997dab74ef596a334b599f278da3dc291c2f380d8d",
+  "actual": [
+    1024,
+    1536
+  ],
+  "mode": "RGBA",
+  "box": [
+    263,
+    18,
+    763,
+    1504
+  ],
+  "outside": 0,
+  "flags": []
+}

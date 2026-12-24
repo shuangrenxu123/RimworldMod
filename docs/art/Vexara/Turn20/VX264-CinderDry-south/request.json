@@ -1,0 +1,23 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn19/Cinder/south/raw.png",
+    "Turn19/Cinder/east/raw.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "b1333165a247362359d5e159df5ad236d8d9515bf0a345f8af833a24d133482c",
+  "actual": [
+    1024,
+    1024
+  ],
+  "mode": "RGBA",
+  "box": [
+    273,
+    45,
+    749,
+    926
+  ],
+  "outside": 0,
+  "flags": []
+}

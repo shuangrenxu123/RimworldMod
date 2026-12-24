@@ -1,0 +1,22 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [],
+  "endpoint": "generations",
+  "sha256": "8c74e5901cea78530755dd3cd3ef04ab9fbcab1af112f601ee5a32e848999f3f",
+  "actual": [
+    1024,
+    1024
+  ],
+  "mode": "RGBA",
+  "box": [
+    131,
+    63,
+    893,
+    936
+  ],
+  "outside": 123316,
+  "flags": [
+    "parts"
+  ]
+}

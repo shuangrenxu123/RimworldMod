@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <AchievementsExpanded.AchievementDef>
+    <defName>NullIE_Vex_FirstInformationCore</defName>
+    <label>初识铸巢</label>
+    <description>在殖民地拥有一枚维克萨信息核。</description>
+    <tab>VFEI2_AchievementsTab</tab>
+    <tracker Class="AchievementsExpanded.ItemTracker">
+      <thingList>
+        <li><key>NullIE_Vex_Core</key><value>1</value></li>
+      </thingList>
+      <mustHaveAll>true</mustHaveAll>
+    </tracker>
+    <texPath>NullIE/Vexara/UI/FirstCore</texPath>
+    <points>10</points>
+  </AchievementsExpanded.AchievementDef>
+</Defs>

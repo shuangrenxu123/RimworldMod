@@ -1,0 +1,22 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "H01/Color/Blaster/Blaster_east.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "513a148f8183680ce5ed18e9e1a8020ac0b2115583fd68ff33b0bbb20f983afb",
+  "actual": [
+    2100,
+    749
+  ],
+  "mode": "RGBA",
+  "box": [
+    39,
+    19,
+    2053,
+    637
+  ],
+  "outside": 0,
+  "flags": []
+}

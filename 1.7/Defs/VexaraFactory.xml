@@ -56,28 +56,28 @@
   <ThingDef ParentName="NullIE_Vex_FactoryPartBase">
     <defName>NullIE_Vex_Line</defName><label>寄生组装线</label>
     <description>清场后派一名殖民者操作，选择如何处置这条生产线。</description>
-    <graphicData><texPath>NullIE/Building/SentryBase</texPath><graphicClass>Graphic_Single</graphicClass><color>(164,142,114)</color><drawSize>(2.8,2.8)</drawSize></graphicData><size>(3,3)</size><statBases><MaxHitPoints>500</MaxHitPoints><Flammability>0</Flammability></statBases><thingClass>NullIE.VexFactoryMachine</thingClass><tickerType>Rare</tickerType><comps><li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>处置组装线</useLabel><useDuration>180</useDuration></li><li Class="CompProperties"><compClass>NullIE.VexOperateFactory</compClass></li></comps>
+    <graphicData><texPath>NullIE/Vexara/Building/Line</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(2.8,2.8)</drawSize></graphicData><size>(3,3)</size><statBases><MaxHitPoints>500</MaxHitPoints><Flammability>0</Flammability></statBases><thingClass>NullIE.VexFactoryMachine</thingClass><tickerType>Rare</tickerType><comps><li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>处置组装线</useLabel><useDuration>180</useDuration></li><li Class="CompProperties"><compClass>NullIE.VexOperateFactory</compClass></li></comps>
   </ThingDef>
 
 
   <ThingDef ParentName="NullIE_Vex_FactoryPartBase">
     <defName>NullIE_Vex_FirstBody</defName><label>原初机巢主核心</label>
     <description>固定在厂房地基中的搏动核心。供能器官或神经节点仍在线时，主核心无法被击破。</description>
-    <graphicData><texPath>NullIE/Building/Hive</texPath><graphicClass>Graphic_Single</graphicClass><color>(168,92,87)</color><drawSize>(3.4,3.4)</drawSize></graphicData><size>(3,3)</size><statBases><MaxHitPoints>1600</MaxHitPoints><Flammability>0</Flammability></statBases><thingClass>NullIE.VexFactoryMachine</thingClass><tickerType>Rare</tickerType>
+    <graphicData><texPath>NullIE/Vexara/Building/FirstConfluence</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(3.4,3.4)</drawSize></graphicData><size>(3,3)</size><statBases><MaxHitPoints>1600</MaxHitPoints><Flammability>0</Flammability></statBases><thingClass>NullIE.VexFactoryMachine</thingClass><tickerType>Rare</tickerType>
   </ThingDef>
 
 
   <ThingDef ParentName="NullIE_Vex_FactoryPartBase">
     <defName>NullIE_Vex_Generator</defName><label>增援供能器官</label>
     <description>它驱动侧翼孵化架。摧毁可永久切断本次交战的增援。</description>
-    <graphicData><texPath>NullIE/Building/CallerBase</texPath><graphicClass>Graphic_Single</graphicClass><color>(179,143,86)</color><drawSize>(2,2)</drawSize></graphicData><size>(2,2)</size><statBases><MaxHitPoints>540</MaxHitPoints><Flammability>0</Flammability></statBases>
+    <graphicData><texPath>NullIE/Vexara/Building/Generator</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(2,2)</drawSize></graphicData><size>(2,2)</size><statBases><MaxHitPoints>540</MaxHitPoints><Flammability>0</Flammability></statBases>
   </ThingDef>
 
 
   <ThingDef ParentName="NullIE_Vex_FactoryPartBase">
     <defName>NullIE_Vex_Link</defName><label>维修神经节点</label>
     <description>每隔一段时间修补受损的供能器官，无法复活被毁器官。</description>
-    <graphicData><texPath>NullIE/Building/SentryBase</texPath><graphicClass>Graphic_Single</graphicClass><color>(181,80,89)</color><drawSize>(2,2)</drawSize></graphicData><size>(2,2)</size><statBases><MaxHitPoints>360</MaxHitPoints><Flammability>0</Flammability></statBases>
+    <graphicData><texPath>NullIE/Vexara/Building/FirstLink</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(2,2)</drawSize></graphicData><size>(2,2)</size><statBases><MaxHitPoints>360</MaxHitPoints><Flammability>0</Flammability></statBases>
   </ThingDef>
 
 
@@ -89,11 +89,11 @@
   <ThingDef ParentName="NullIE_Vex_FactoryItemBase">
     <defName>NullIE_Vex_FirstCore</defName><label>原初共生核心</label>
     <description>整座厂房熄灭后留下的唯一活体核心。可由殖民者分析以开放原初共生技术；分析保留核心，不可用作普通女王信息核。</description>
-    <graphicData><texPath>NullIE/Item/Core</texPath><graphicClass>Graphic_Single</graphicClass><color>(218,165,80)</color></graphicData><comps>
+    <graphicData><texPath>NullIE/Vexara/Item/FirstHeart</texPath><graphicClass>Graphic_Single</graphicClass></graphicData><comps>
       <li Class="CompProperties_CompAnalyzableUnlockResearch">
         <analysisID>1847210573</analysisID><requiresMechanitor>false</requiresMechanitor><analysisDurationHours>1</analysisDurationHours><destroyedOnAnalyzed>false</destroyedOnAnalyzed>
         <completedLetterLabel>完成原初核心分析</completedLetterLabel><completedLetter>{PAWN_labelShort}已解读原初共生核心。研究台现在可以开展{RESEARCH}。</completedLetter><completedLetterDef>PositiveEvent</completedLetterDef>
-        <activateTexPath>NullIE/Item/Core</activateTexPath><activateLabelString>分析原初核心</activateLabelString><activateDescString>在研究台分析这个核心。</activateDescString>
+        <activateTexPath>NullIE/Vexara/Item/FirstHeart</activateTexPath><activateLabelString>分析原初核心</activateLabelString><activateDescString>在研究台分析这个核心。</activateDescString>
         <jobString>分析原初核心</jobString><guiLabelString>选择分析人员</guiLabelString><inspectString>可由殖民者在研究台分析。</inspectString>
         <targetingParameters><canTargetBuildings>false</canTargetBuildings><canTargetAnimals>false</canTargetAnimals><canTargetMechs>false</canTargetMechs><onlyTargetControlledPawns>true</onlyTargetControlledPawns></targetingParameters>
       </li></comps>
@@ -103,7 +103,7 @@
   <ThingDef ParentName="NullIE_Vex_FactoryItemBase">
     <defName>NullIE_Vex_FactoryLocator</defName><label>原初坐标译码器</label>
     <description>从普通维克萨女王信息核中提取的坐标。由殖民者启用，成功建立原初机巢地点后消耗。</description>
-    <graphicData><texPath>NullIE/Item/Core</texPath><graphicClass>Graphic_Single</graphicClass><color>(124,172,194)</color></graphicData><comps><li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>追踪原初坐标</useLabel><useDuration>180</useDuration></li><li Class="CompProperties"><compClass>NullIE.VexFactoryLocator</compClass></li></comps>
+    <graphicData><texPath>NullIE/Vexara/Item/FactoryLocator</texPath><graphicClass>Graphic_Single</graphicClass></graphicData><comps><li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>追踪原初坐标</useLabel><useDuration>180</useDuration></li><li Class="CompProperties"><compClass>NullIE.VexFactoryLocator</compClass></li></comps>
   </ThingDef>
 
 

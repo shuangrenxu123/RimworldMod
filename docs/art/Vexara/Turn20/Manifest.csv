@@ -1,0 +1,124 @@
+﻿编号,名称,选稿,画布,紧框,备注,机器提示,SHA256,参考图
+VX004,拾械 · 东,VX004-Scrapper20Dry-east,1024×1024,"[42, 264, 982, 748]",,,a54710ec8ded7a0283f691b881c1831fa2f6e798791f9fd9e49160dadbc25985,Eye08/Scrapper_east.png
+VX005,拾械 · 南,VX005-Scrapper20Dry-south,1024×1024,"[254, 9, 772, 985]",,,3de16b8dfb9529e363c959c4ba4f0993b0be086311fb64be8224757cb9548c15,Cheek07/Scrapper_south.png;Eye08/Scrapper_east.png
+VX006,拾械 · 北,VX006-Scrapper20Dry-north,1254×1254,"[312, 70, 942, 1180]",,,6c662a8ca3b3836809ef5b94e89053d8d9a8b6c92aaced1b095abc51604ab821,Turn04/Scrapper_north.png;Eye08/Scrapper_east.png
+VX010,缝械 · 东,Retry01/VX010-Stitcher35Dry-east,1254×1254,"[51, 372, 1204, 872]",,,c21771a52839d8faf627410510594edc0c335714c091f0f82273884898ee5514,Turn17/Stitcher35/east.png
+VX011,缝械 · 南,VX011-Stitcher35Dry-south,1024×1024,"[290, 29, 734, 996]",,,7fb16ba80bc5f28f72c0e31a2184874141270c926ce2914049eec3ab3802b386,Turn17/Stitcher35/south.png;Turn17/Stitcher35/east.png
+VX012,缝械 · 北,VX012-Stitcher35Dry-north,1254×1254,"[337, 24, 915, 1170]",,,cbc10adb8c8c6945eb5a36918ae7dba16345d662038d7e298144abe985b8b053,Turn17/Stitcher35/north.png;Turn17/Stitcher35/east.png
+VX016,锯刃 · 东,VX016-Ripsaw40Dry-east,1024×1024,"[22, 108, 1005, 860]",,,7e62f9e34c41194911f0a00fc880dfc134b2c4349991f7c118b8f0468b6eca96,Trio09/Ripsaw/Ripsaw_east.png
+VX017,锯刃 · 南,VX017-Ripsaw40Dry-south,1254×1254,"[296, 39, 958, 1157]",,,e2f7c260659b36683d7ada30fdb4e6bb85606bcca52ddd74c2c8b4daa7845805,Trio09/Ripsaw/Ripsaw_south.png;Trio09/Ripsaw/Ripsaw_east.png
+VX018,锯刃 · 北,VX018-Ripsaw40Dry-north,1254×1254,"[317, 64, 938, 1166]",,,2e8f3361f7641d04fa239de2f8e217a6a14d6f014f44a197206442f1e07f0e4a,Trio09/Ripsaw/Ripsaw_north.png;Trio09/Ripsaw/Ripsaw_east.png
+VX022,铆刺 · 东,VX022-Riveter50Dry-east,1254×1254,"[32, 347, 1219, 883]",,,1c698391f8488f8ddf37fb23a758a845f979a593a3805c8fabe5417b1927ce99,Trio09/Riveter/Riveter_east.png
+VX023,铆刺 · 南,VX023-Riveter50Dry-south,1024×1024,"[329, 29, 697, 949]",,,318b40489fc93b32b7c5656ec87e881fc02bbb04b46f28b28d6700000972c081,Plate11/Riveter_south.png;Trio09/Riveter/Riveter_east.png
+VX024,铆刺 · 北,VX024-Riveter50Dry-north,1024×1024,"[325, 35, 699, 982]",,,c06ddab17ae3ee591aad5e0770bc79dbbedc93779d156fecc4c1a632a2603230,Trio09/Riveter/Riveter_north.png;Trio09/Riveter/Riveter_east.png
+VX028,熔甲 · 东,VX028-Ironclad65Dry-east,1254×1254,"[44, 365, 1210, 889]",,,bb13b3f44b7d79a20f8a996d7cd1b611bdbc388cfe2eb08bd12379499a320b42,Turn12/Ironclad/Ironclad_east.png
+VX029,熔甲 · 南,VX029-Ironclad65Dry-south,1024×1024,"[135, 50, 889, 964]",,,2593e9bf08c1590cd76ad99166c9fdaa43850cda712bfb695fa7588f352e4adc,Turn12/Ironclad/Ironclad_south.png;Turn12/Ironclad/Ironclad_east.png
+VX030,熔甲 · 北,VX030-Ironclad65Dry-north,1254×1254,"[140, 49, 1115, 1189]",,,a5193622b10efb352ee8737ab300d96dac4f8ac4c7c08c4b98518a941eb0e037,Turn12/Ironclad/Ironclad_north.png;Turn12/Ironclad/Ironclad_east.png
+VX034,破城 · 东,VX034-Breacher70Dry-east,1024×1024,"[29, 219, 994, 766]",,,20dcef2d132c3859be562e70957e84c1355c416d12cb1696bb650daca7a55627,Trio09/Breacher/Breacher_east.png
+VX035,破城 · 南,VX035-Breacher70Dry-south,1254×1254,"[160, 29, 1094, 1159]",,,115bbf008718165eafa05494b73d3bdbf9cabe871d7d9bcbfab346bebbea7573,Trio09/Breacher/Breacher_south.png;Trio09/Breacher/Breacher_east.png
+VX036,破城 · 北,VX036-Breacher70Dry-north,1254×1254,"[253, 57, 1002, 1174]",,,09ee2f8ae7f622f731e11cb3612bd8cbeac70c2f38facf2c5e21767df976e207,Trio09/Breacher/Breacher_north.png;Trio09/Breacher/Breacher_east.png
+VX040,蚀机幼虫 · 东,VX040-Larva10Dry-east,1024×1024,"[37, 326, 990, 683]",,,bd814c61369136e36ca8b371224d849aeeba21361416c2234059e17c2541da48,Turn17/Larva10/east.png
+VX041,蚀机幼虫 · 南,VX041-Larva10Dry-south,1024×1024,"[341, 38, 684, 979]",,,cf21ccd53df57822ba627d0fb06d00092c5ac6471d0f8a0b680cdcc8aa0b5515,Turn18/Ref02/Larva10-south/raw.png;Turn17/Larva10/east.png
+VX042,蚀机幼虫 · 北,VX042-Larva10Dry-north,1024×1024,"[322, 24, 701, 965]",,,cd6e8f75331d1c58bfa567de7e74b9ab8ed40bb284feb97ef4000a63ca44db93,Turn17/Larva10/north.png;Turn17/Larva10/east.png
+VX046,蓄能 · 东,Retry01/VX046-Capacitor40Dry-east,1254×1254,"[56, 258, 1216, 975]",,,09ac153824ae826db78667ffbaf5cbf0c222fcbc9728bdb7763fa38cfe64faf4,Turn12/Capacitor/Capacitor_east.png
+VX047,蓄能 · 南,VX047-Capacitor40Dry-south,1254×1254,"[276, 82, 980, 1156]",,,ab373cf9a7ba42ce2954a4f95eee7bc93a6e6369356c0be91b20b48a5d4d257b,Turn12/Capacitor/Capacitor_south.png;Turn12/Capacitor/Capacitor_east.png
+VX048,蓄能 · 北,VX048-Capacitor40Dry-north,1024×1024,"[221, 53, 802, 969]",,,6a4eb1c1fec2122fdbe42da945f1057e895db6161dc696109ad70cea12d87b3a,Turn12/Capacitor/Capacitor_north.png;Turn12/Capacitor/Capacitor_east.png
+VX052,铸巢女王 · 东,Retry01/VX052-Queen80Dry-east,1254×1254,"[34, 239, 1215, 997]",,,f5a66d0f153a54ad5ee540bed45a2fd69b3459f607f93e277a87010549984d39,Turn17/Queen80/east.png
+VX053,铸巢女王 · 南,VX053-Queen80Dry-south,1254×1254,"[299, 34, 956, 1153]",,,f6e38ef63dc6afa2c0bceea254abb3249b32924d9a035586f2cde15645ad076d,Turn17/Queen80/south.png;Turn17/Queen80/east.png
+VX054,铸巢女王 · 北,VX054-Queen80Dry-north,1254×1254,"[339, 32, 916, 1220]",,,e037fa8979c9557c2df4f555ac84a757656d8434f4831aa8909e0ba495f5b129,Turn17/Queen80/north.png;Turn17/Queen80/east.png
+VX058,蚀刃 · 东,Retry01/VX058-Blade70Dry-east,1254×1254,"[34, 52, 1220, 1132]",,,49671be94b432613efb238b0e2db6cb7b89f1a36f08b3d8eb8c09cabbc929e6f,H01/Color/Blade/Blade_east.png
+VX059,蚀刃 · 南,VX059-Blade70Dry-south,1254×1254,"[107, 19, 1146, 1191]",,,53d688081d621915624e1cd4594a10a8c76b7202fe1032e27d2369c8ce89617d,Turn18/Ref03/Blade70-south/raw.png;H01/Color/Blade/Blade_east.png
+VX060,蚀刃 · 北,VX060-Blade70Dry-north,1024×1024,"[163, 2, 861, 1015]",上边距约2像素，刀尖完整,,21e98f6201690f942766ce8ff44124820750dea018102450bcff3ce0e7a95c86,Turn18/Ref03/Blade70-north/raw.png;H01/Color/Blade/Blade_east.png
+VX064,蚀矛 · 东,VX064-Lance75Dry-east,1024×1024,"[27, 246, 983, 753]",,,3e431e2854de1aa279a931b0e6edca905e71ca4af88b6b0b693147ba26cdcec5,Turn18/Ref06/Lance75-east/Lance_east.png
+VX065,蚀矛 · 南,VX065-Lance75Dry-south,1254×1254,"[221, 13, 1031, 1240]",旧参考为不透明底，轮廓数值不可靠；目视与活体对应,"ratio,outline",461d75999b7933be3730723faf2642800d2152cb16d13b54e22c443e179f887f,Turn18/Ref07/Lance75-south/raw.png;Turn18/Ref06/Lance75-east/Lance_east.png
+VX066,蚀矛 · 北,VX066-Lance75Dry-north,1254×1254,"[182, 7, 1072, 1218]",,,2df722a05dd688d95387cde706efa1fba5cd2c5809731aa56074bf2b1f98af59,Turn18/Ref07/Lance75-north/raw.png;Turn18/Ref06/Lance75-east/Lance_east.png
+VX070,蚀针 · 东,VX070-Pike75Dry-east,1024×1024,"[29, 412, 994, 616]",,,888e42fdec9b8bb2c67ab2bb93cccc335921b4bb2590abb29f82f1649fdc7a80,H01/Color/Pike/Pike_east.png
+VX071,蚀针 · 南,Retry04/VX071-Pike75Dry-south,1254×1254,"[471, 13, 784, 1220]",,,f202f0958de0dceb48f586ee284048b6373ed5e3268e7e5acc7468e5dc08fdd5,Turn18/Ref02/Pike75-south/raw.png
+VX072,蚀针 · 北,VX072-Pike75Dry-north,1024×1024,"[374, 5, 650, 979]",,,349f51c8425ea8ae545f6f8dfc23ed438e6e33fb9c312976f22ef60f81680408,Turn18/Ref02/Pike75-north/raw.png;H01/Color/Pike/Pike_east.png
+VX076,蚀甲重炮 · 东,VX076-Blaster80Dry-east,2100×749,"[39, 19, 2053, 637]",,,513a148f8183680ce5ed18e9e1a8020ac0b2115583fd68ff33b0bbb20f983afb,H01/Color/Blaster/Blaster_east.png
+VX077,蚀甲重炮 · 南,VX077-Blaster80Dry-south,1024×1024,"[242, 12, 782, 1012]",,,45c237a7aaead527100315100c5b1e58452620c02fbd6209a03e86466b501656,Turn18/Ref13/Blaster80-south/raw.png;H01/Color/Blaster/Blaster_east.png
+VX078,蚀甲重炮 · 北,VX078-Blaster80Dry-north,1024×1536,"[263, 18, 763, 1504]",,,4939a638244fa03145bf6f997dab74ef596a334b599f278da3dc291c2f380d8d,Turn18/Ref13/Blaster80-north/raw.png;H01/Color/Blaster/Blaster_east.png
+VX082,蚀甲燃烧 · 东,VX082-Burner80Dry-east,1254×1254,"[52, 393, 1203, 859]",,,b5c2c4c8332ead523ca5abe74a9774a36df9d47ad04bc3e16a32e5b44d2c47cd,H01/Color/Burner/Burner_east.png
+VX083,蚀甲燃烧 · 南,Retry03/VX083-Burner80Dry-south,1254×1254,"[241, 6, 1013, 1235]",最窄边距约6像素,,690cd524b12ccf52a7a63465ab62187c137ad6479a17964c89c0075abc58b93e,Turn18/Ref14/Burner80-south/raw.png
+VX084,蚀甲燃烧 · 北,VX084-Burner80Dry-north,1024×1024,"[289, 16, 734, 1008]",,,e03a7c2a8197914e438578f79d94fb5687f2e9570ca9dfca9fac9da9b5610dd3,Turn18/Ref14/Burner80-north/raw.png;H01/Color/Burner/Burner_east.png
+VX088,蚀甲机枪 · 东,VX088-Gunner80Dry-east,1024×1024,"[44, 366, 980, 655]",,,2c35e256d25c40da1fc75252436932a533e860362263fc5c98a4f750c691cad7,H01/Color/Gunner/Gunner_east.png
+VX089,蚀甲机枪 · 南,VX089-Gunner80Dry-south,1024×1024,"[285, 23, 735, 975]",,,9750b195341be34b48afc61375b9aed2398a2d4bf2cecc08b523f34070c16b1e,Turn19/Gunner80/south/raw.png;H01/Color/Gunner/Gunner_east.png
+VX090,蚀甲机枪 · 北,VX090-Gunner80Dry-north,1024×1024,"[325, 9, 697, 999]",,,21ecc2bf7de8b2542fcf28e3d3501002046bfa3cf9dad631292d453091c042bd,Turn19/Gunner80/north/raw.png;H01/Color/Gunner/Gunner_east.png
+VX125,蚀盾 · 东,VX125-Shield80Dry-east,1024×1024,"[32, 278, 1002, 745]",,,389a89b5928ec2d908975f0394c73c13c1dbc7144d9c0eb9ac5f495cbc121576,H01/Color/Shield/Shield_east.png
+VX126,蚀盾 · 南,Retry03/VX126-Shield80Dry-south,1254×1254,"[12, 47, 1242, 1189]",中央圆件偏浅，熄灭感偏弱,,e7ed0df90dbd1431b91054f2725349bc56799d53bf9f217627f6215a6afa58cd,Turn19/Shield80/south/raw.png
+VX127,蚀盾 · 北,VX127-Shield80Dry-north,1024×1024,"[18, 36, 1007, 932]",,,f3e7274e7e9d3ae64300a2bd79d708f65e8e97dbac360d912e612c8947ddacb9,Turn19/Shield80/north/raw.png;H01/Color/Shield/Shield_east.png
+VX131,蚀巢 · 东,VX131-Brood85Dry-east,1024×1024,"[45, 239, 984, 784]",,,3fda9a07460221057af6e422a74089b2fbfc2a2d922a9e35e87e85f5133fbd4b,H01/Color/Brood/Brood_east.png
+VX132,蚀巢 · 南,VX132-Brood85Dry-south,1024×1024,"[29, 104, 995, 832]",,,4f4c055e4ad1c1117a2d9be0c70e2d14abdeeeafd10166464639f2467aa739d6,Turn19/Brood85/south07/raw.png;H01/Color/Brood/Brood_east.png
+VX133,蚀巢 · 北,VX133-Brood85Dry-north,1254×1254,"[92, 29, 1163, 1190]",,,570f3d07e130136ac3ac7054c9cece8caf83c036c857d84bde8b222fb3b830d2,Turn19/Brood85/north/raw.png;H01/Color/Brood/Brood_east.png
+VX137,万械母虫 · 东,VX137-Fabricator65Dry-east,1024×1024,"[11, 244, 1017, 770]",,,cc4dbd7dfdb98c3cc9defc8e48f4b95de7ad49826a356642b06f209bc261d8a0,Turn17/Fabricator65/east.png
+VX138,万械母虫 · 南,VX138-Fabricator65Dry-south,1024×1024,"[242, 27, 783, 955]",,,067e6fdc51b32a535c0a6c16fac2a1ae8a14c696db6fbca546fdb9b44075fe3e,Turn17/Fabricator65/south.png;Turn17/Fabricator65/east.png
+VX139,万械母虫 · 北,VX139-Fabricator65Dry-north,1024×1024,"[265, 22, 761, 969]",,,80a61f11ddd136f4571b1c235adef754a69995d1720e4ce06be1568d5c6c6626,Turn17/Fabricator65/north.png;Turn17/Fabricator65/east.png
+VX143,铸骸巨虫 · 东,VX143-Dreadnought85Dry-east,1884×835,"[66, 16, 1835, 785]",,,41168f9d027ccd9909bf6a92c95d4c590485919c82efd52cd57c932c4949f7f8,H01/Color/Dreadnought/Dreadnought_east.png
+VX144,铸骸巨虫 · 南,VX144-Dreadnought85Dry-south,1024×1024,"[14, 50, 1011, 910]",,,33aac74abb6e67843817ac570f9012b349d8d53109b60bb4e49493ee5c5ce902,Turn19/Dreadnought85/south/raw.png;H01/Color/Dreadnought/Dreadnought_east.png
+VX145,铸骸巨虫 · 北,VX145-Dreadnought85Dry-north,1024×1024,"[42, 43, 983, 959]",,,5a72f407bc31105bb6dcfc8f373422359e1fad6f7daca5c2a02d5e98ccb59378,Turn19/Dreadnought85/north/raw.png;H01/Color/Dreadnought/Dreadnought_east.png
+VX233,短刃 · 东,VX233-FangDry-east,1254×1254,"[66, 305, 1231, 952]",,,1e38728b5ea1fdf38e28415ad9971c8420e971706973244069987b69667ac7eb,Turn19/Fang/east/raw.png
+VX234,短刃 · 南,VX234-FangDry-south,1254×1254,"[96, 213, 1159, 1063]",,,b5e1e91c2fe3b7c686f59973085c733d69b34e83172cf23e171c0c7257021608,Turn19/Fang/south/raw.png;Turn19/Fang/east/raw.png
+VX235,短刃 · 北,VX235-FangDry-north,1024×1024,"[40, 217, 984, 820]",,,147fe62cadc19198fdb7bbddcfd75c732ab27c067a5bfb1d6680fe75a714c8fd,Turn19/Fang/north/raw.png;Turn19/Fang/east/raw.png
+VX239,浮棘 · 东,VX239-SpindleDry-east,1024×1024,"[137, 8, 931, 1017]",,,b227a02dca81bb00ca954802b34a8c359ef1c8dcc0e6e7ecc3c955aba2312001,Turn19/Spindle/east03/raw.png
+VX240,浮棘 · 南,Retry03/VX240-SpindleDry-south,1254×1254,"[19, 109, 1235, 1151]",,,561987bf7ce7f6377d2f08fec840a67ea69b4cf9d1ed219d7adcb8478a6a9760,Turn19/Spindle/south03/raw.png
+VX241,浮棘 · 北,VX241-SpindleDry-north,1254×1254,"[19, 153, 1236, 1080]",,,5153df7be3d7ae867e521a351b02edba87611fee8a9ff283d4f4c71038ad0ddd,Turn19/Spindle/north02/raw.png;Turn19/Spindle/east03/raw.png
+VX245,巨铳 · 东,VX245-ColossusDry-east,1254×1254,"[35, 51, 1219, 1184]",,,e98742d95fd496542ec6b7e3f58880e99535944b3ceb3b405676580a0663e36a,Turn19/Colossus/east09/raw.png
+VX246,巨铳 · 南,Retry03/VX246-ColossusDry-south,1254×1254,"[100, 19, 1164, 1196]",头胸甲撑裂感偏弱，单腔位置正确,,daecff475a6dca0a9ba3861f390d3b77ecc7fb69c1f6583c82f42a7452bb5556,Turn19/Colossus/south/raw.png
+VX247,巨铳 · 北,Retry03/VX247-ColossusDry-north,1254×1254,"[155, 13, 1143, 1157]",,,bfc41cd19c357694a37f92aeb3e288be7029294b30aea5ebb70f92d2d3581492,Turn19/Colossus/north/raw.png
+VX251,穴锤 · 东,VX251-BorerDry-east,1024×1024,"[51, 232, 983, 738]",,,06cb0305c1c395ad7cd7491e847545d7b5797b0368cd57565ebcee38241cd305,Batch06-08-H01/Pawn/Borer/Borer_east.png
+VX252,穴锤 · 南,Retry04/VX252-BorerDry-south,1024×1024,"[214, 19, 810, 1016]",下边距7像素，颚尖完整,,54658de6b7f55dc32595f8a902c4f3600e143b39512e94e6d549445fcd11e991,Turn19/Borer/south04/raw.png
+VX253,穴锤 · 北,VX253-BorerDry-north,1254×1254,"[296, 13, 961, 1231]",,,5d111e5ece7f807d9cc59b0d2762827996625b808e43174bd16d055c31df07d3,Turn19/Borer/north04/raw.png;Batch06-08-H01/Pawn/Borer/Borer_east.png
+VX257,垒甲 · 东,Retry04/VX257-BastionDry-east,1536×1024,"[36, 313, 1488, 756]",,,d203b7a7a0143502b3cbc8fb39b0f2c164133c6fe897e2f1375e023bbb0c46b4,Turn19/Bastion/east03/raw.png
+VX258,垒甲 · 南,Retry03/VX258-BastionDry-south,1254×1254,"[127, 19, 1128, 1202]",,,9ac356181e726155bb541760720b89e463f1b8a627b2a103f0db72bd43896122,Turn19/Bastion/south/raw.png
+VX259,垒甲 · 北,VX259-BastionDry-north,1024×1024,"[139, 5, 885, 1015]",,,5e7d3e3fcf372a1dbc739238b0443c8f4e78ca466706418924e39e386eca2979,Turn19/Bastion/north/raw.png;Turn19/Bastion/east03/raw.png
+VX263,灼喉 · 东,VX263-CinderDry-east,1024×1024,"[38, 296, 994, 672]",,,49811629ae8319d8ad638d8013b3f712d91b0edd6d5bf7e7b0fb84a060a32069,Turn19/Cinder/east/raw.png
+VX264,灼喉 · 南,Retry04/VX264-CinderDry-south,1254×1254,"[331, 20, 924, 1218]",,,99bd79347521698a84285a1c8f131f348b3d7cc8bb8f686660927a15dd14aa17,Turn19/Cinder/south/raw.png
+VX265,灼喉 · 北,VX265-CinderDry-north,1024×1024,"[139, 9, 885, 1015]",,,25514ed0b5f0f9ac393480ec8e8b854d9f66d67831964fb97e4c7a18e9fcda14,Turn19/Cinder/north03/raw.png;Turn19/Cinder/east/raw.png
+VX269,裂阵 · 东,VX269-BreakerDry-east,1254×1254,"[54, 339, 1199, 913]",,,e383ebb3f7afbe8364904a85f33648298c81ba4950905313ecc0356e579633d4,Turn19/Breaker/east02/raw.png
+VX270,裂阵 · 南,VX270-BreakerDry-south,1254×1254,"[283, 60, 972, 1188]",,,88261541463bb492430e42f196d90d73c48628a797da2a4fcfbd8b97584851a7,Turn19/Breaker/south/raw.png;Turn19/Breaker/east02/raw.png
+VX271,裂阵 · 北,Retry03/VX271-BreakerDry-north,1254×1254,"[219, 31, 1035, 1186]",,,456e475ead2d959da5fabe6bcaef05881eb670e6d2f65d0dc5a6ac775acdd691,Turn19/Breaker/north/raw.png
+VX275,闪锥 · 东,VX275-SparkDry-east,1024×1024,"[96, 230, 969, 788]",,,171db03b13364ded1bb7500d7175d12fdd9173ea7e36825b43901e5cb856e661,Turn19/Spark/east/raw.png
+VX276,闪锥 · 南,VX276-SparkDry-south,1254×1254,"[47, 225, 1206, 1031]",,,987ca06087205ba3b74d9c8b58843f24337d03e21b71f67b31197088cb32fc45,Turn19/Spark/south/raw.png;Turn19/Spark/east/raw.png
+VX277,闪锥 · 北,Retry03/VX277-SparkDry-north,1254×1254,"[19, 264, 1235, 1006]",,,42ec58db55b5f344472e2e6ab483e57cdac3259394116751f71666c3af68d7a9,Turn19/Spark/north/raw.png
+VX281,督铸 · 东,VX281-MarshalDry-east,1254×1254,"[154, 19, 1102, 1232]",,,f9dea737bb7c49d8ed3666f47ac22e74c0112bf177fb55a1331495a1efd9e182,Turn19/Marshal/east02/raw.png
+VX282,督铸 · 南,Retry03/VX282-MarshalDry-south,1254×1254,"[94, 9, 1161, 1231]",,,5712b18815c8342b2eb005f9ac73f84c5da8f8948a5e90fbbb2eec0d62b0c4c6,Turn19/Marshal/south02/raw.png
+VX283,督铸 · 北,Retry03/VX283-MarshalDry-north,1254×1254,"[83, 21, 1171, 1233]",,,f9aaff77ce1d89e53c14e9e51cc4ec77fd32c4c32c1204c8cdb01e4f60ddcd7a,Turn19/Marshal/north02/raw.png
+VX287,游针 · 东,VX287-SkirmisherDry-east,1024×1024,"[239, 29, 963, 985]",,,ffed1253ba6796a29a69c660d6469eb5f5dae48208e97c290c4510c595031b91,Turn19/Skirmisher/east/raw.png
+VX288,游针 · 南,Retry03/VX288-SkirmisherDry-south,1254×1254,"[245, 6, 972, 1248]",最窄边距约6像素,,6daff9a46a18eeb8665636c4db540080b216656a969b795ad42a671e6747db6c,Turn19/Skirmisher/south/raw.png
+VX289,游针 · 北,Retry03/VX289-SkirmisherDry-north,1254×1254,"[267, 5, 980, 1226]",顶部约4像素，轮廓完整,,078a24f191edfcb5335eb1c6f5ed12f8c6c6258ec5b8b6c71490bd0b03ec5019,Turn19/Skirmisher/north02/raw.png
+VX293,护育 · 东,VX293-TenderDry-east,1024×1024,"[12, 74, 1015, 936]",,,7e2be09dcc0f0a04f80ed7578aaf58475bd1280d5193a317d5172ac5e52b711d,Turn19/Tender/east/raw.png
+VX294,护育 · 南,Retry05/VX294-TenderDry-south,1024×1536,"[177, 211, 847, 1265]",,,a667dfd8d5799792e9cf99f5b56db89c3d0c72ead7a9f402c72afb006490f580,Turn19/Tender/south03/raw.png
+VX295,护育 · 北,VX295-TenderDry-north,1024×1024,"[120, 4, 905, 1019]",,,ef12fe3abf9dace48b9a0eaa2a8dd115e516573f215fb4a47f9bda632a3a0634,Turn19/Tender/north/raw.png;Turn19/Tender/east/raw.png
+VX299,哨铳 · 东,Retry03/VX299-WardDry-east,1254×1254,"[232, 12, 1036, 1234]",,,0c6f926b97a953e70f16844dcc07b47974cbb2d1d9c0a4eb692f61236fff83c3,Turn19/Ward/east/raw.png
+VX300,哨铳 · 南,VX300-WardDry-south,1254×1254,"[175, 41, 1080, 1158]",,,36c72f6c57a6e135967ef8862ae9dd5a456ce8512000685481462396598376b5,Turn19/Ward/south02/raw.png;Turn19/Ward/east/raw.png
+VX301,哨铳 · 北,VX301-WardDry-north,1254×1254,"[106, 4, 1148, 1240]",,,6c529e804acee807b7f6b5e3c06bfbfbef51c350e35a9bc9f266fb4b5a6c816c,Turn19/Ward/north/raw.png;Turn19/Ward/east/raw.png
+VX305,震地 · 东,VX305-RamDry-east,1024×1024,"[52, 46, 1011, 945]",,,2d862cac29e2bd41e8fdeb6020a35d7445ce09d87e2359fbd0261fbae4026719,Turn19/Ram/east/raw.png
+VX306,震地 · 南,Retry04/VX306-RamDry-south,1254×1254,"[98, 19, 1232, 1231]",,,1c556c5559dadf459dd6bb5daee585e1417fa7b66aa6ac1bdff96834e57da59b,Turn19/Ram/south/raw.png
+VX307,震地 · 北,Retry04/VX307-RamDry-north,1254×1254,"[35, 11, 1164, 1230]",顶部11像素，盾锤位置正确,,bdb207942d938c8f2c2e3d647f8de424074484029e2c5e94a4aa881c9d87b2f8,Turn19/Ram/north/raw.png
+VX311,远矛 · 东,VX311-MortarDry-east,1254×1254,"[13, 310, 1240, 931]",,,0bd31f1e387d2432d3f11b0179a03f0d5553f9c3961263a8ba4b327877b28a10,Turn19/Mortar/east05/raw.png
+VX312,远矛 · 南,VX312-MortarDry-south,1024×1024,"[10, 36, 1016, 990]",,,b1a2b37fc1a23e006db7233ce4e5118e6f16d83798eb57aedc9c2b2e7d7e5626,Turn19/Mortar/south/raw.png;Turn19/Mortar/east05/raw.png
+VX313,远矛 · 北,VX313-MortarDry-north,1254×1254,"[8, 12, 1247, 1175]",,,6fe1cb8366d95d5df2f131a873c9d1bb60a3dd19471f8edcee13840eaf31cf6b,Turn19/Mortar/north05/raw.png;Turn19/Mortar/east05/raw.png
+VX317,影跃 · 东,Retry04/VX317-VeilwingDry-east,1536×1024,"[29, 34, 1523, 982]",右侧13像素，聚焦器完整,,f80f4a3c7e20642232fd0ba262602236f334520934aa34d2b6bf8a086161efaa,Turn19/Veilwing/east03/raw.png
+VX318,影跃 · 南,VX318-VeilwingDry-south,1024×1024,"[15, 14, 1010, 992]",,,54ae4b30a07384c229b48083a225193decc590d0714ec9f06c609f181904b6ae,Turn19/Veilwing/south02/raw.png;Turn19/Veilwing/east03/raw.png
+VX319,影跃 · 北,VX319-VeilwingDry-north,1254×1254,"[29, 47, 1225, 1199]",,,55d36e39c7fd3dc6611d9ccf9ac56eb03cbb400bd9ca23bb8bd59541ce6b3a62,Turn19/Veilwing/north/raw.png;Turn19/Veilwing/east03/raw.png
+VX062,蚀矛75%·南,VX062-Lance75-south,1254×1254,"[207, 9, 1047, 1240]",,,4208ee502a63e9c37313e497346ad142b6bd75a350637f3801bdd8f5453ea011,Turn18/Ref07/Lance75-south/raw.png;Turn18/Ref06/Lance75-east/Lance_east.png
+VX326,巨铳电荷骨弹,VX326-ColossusSlug,1024×1024,"[295, 18, 729, 980]",,,f48f504f46214f8a0bc316f77518d9578891f840366db571665d5c08ae3f69f0,Turn19/Colossus/east09/raw.png
+VX104,铆刺,VX104-Rivet,1024×1024,"[343, 84, 682, 911]",,,354313a5c15778aabc8e36ad70b4248a670e8f7a3074c7f5b31e311bdb69bb4e,Trio09/Riveter/Riveter_east.png
+VX105,女王铸棘,VX105-Cast,1024×1024,"[346, 30, 678, 994]",,,e62239fc1a85dad830163520ac237bbedbd4428a9c0ccb7daa9a8be945b00953,Turn17/Queen80/east.png
+VX106,蚀矛电荷,Retry04/VX106-Lance,1254×1254,"[457, 67, 797, 1187]",,,b17e561e9a705c3945520feb00dbd361bfa68027e383e13e45c0ad5e24e3f6f6,Turn18/Ref06/Lance75-east/Lance_east.png
+VX107,蚀针,Retry06/VX107-Pike,1254×1254,"[514, 32, 741, 1214]",,,0adc02462619d7f66f6b940840858ba8a6d1ca0227f0aed236a017fa3d5bada7,
+VX108,重炮弹,VX108-Blaster,1024×1024,"[348, 76, 675, 947]",弹身偏细长,,ef0952eb6c53f1206a65e8abf601e1f630565887d9f3854483ba6933a463280b,H01/Color/Blaster/Blaster_east.png
+VX109,燃烧囊,Retry04/VX109-Burner,1254×1254,"[303, 81, 951, 1140]",封闭单囊，外壳偏厚,,b3613082092d154b92f3d562e84453fe815d37c4e5c9907a3ef38b8c729af932,H01/Color/Burner/Burner_east.png
+VX110,机枪弹,VX110-Gunner,1024×1024,"[368, 96, 657, 925]",分层偏多，短钢屑辨识度待核,,ed52233f7d85efac80dd88bd67059b96b5be7399b277655145032de1f84afc26,H01/Color/Gunner/Gunner_east.png
+VX111,磁轨骨刺,VX111-Rail,1024×1024,"[394, 49, 631, 944]",,,385d12dab9b3bb976c73b4c7d5d0d8b6ccae46086dd8e3bdcfc3c787aa6b0877,
+VX095,召唤器,VX095-Caller,1024×1024,"[65, 226, 961, 791]",底座支脚不明显,,683d4c9d12496a7da8fd2080de3ca7403f28cab3f53018c3c21e44f2ade06656,Batch04-H01/Building/CallerBase.png;Batch06-08-H01/Building/CallerTop.png
+VX098,棘塔,Retry06/VX098-Sentry,1254×1254,"[153, 32, 1101, 1077]",,,c553166fc30ab1bc9004045749f2b0718dca29e28d88eaf703c607e0eebfc134,
+VX103,波次,VX103-Line,1024×1024,"[67, 59, 957, 965]",,,31c06b87eb87cd1617359bb56b9d8db3d7b9a0a1800b2bbb252ed45ade03e55a,Turn17/Queen80/east.png
+VX112,首次夺核,Retry06/VX112-FirstCore,1254×1254,"[97, 237, 1157, 1048]",,parts,ab25e7b5a4cbf9e75cc79b3a00c1d24e592a1528136e0cee723a8fbe219e3b9a,
+VX113,寄生,VX113-Infest,1254×1254,"[58, 371, 1196, 845]",动作也可能读作破壳而出,,4be79f2d38a9f9a9597470500b2e557f174648366f27148e5bc955251378b295,Turn17/Larva10/east.png
+VX114,消化,VX114-Digest,1024×1024,"[131, 63, 893, 936]",存在分离色块，缩小后需核对,parts,8c74e5901cea78530755dd3cd3ef04ab9fbcab1af112f601ee5a32e848999f3f,
+VX116,维修,VX116-Repair,1254×1254,"[144, 130, 1112, 1033]",,,e388bcfea786d7530173f8d371be61d9540b6734e1e03a3260dba7fb1193841b,
+VX117,改造,VX117-Upgrade,1254×1254,"[202, 89, 1052, 1117]",,,debb87c7f426bd2f6bd7164bc466944d6eb281d56b951337be4c5fa49247da25,
+VX118,共生负载,VX118-Load,1024×1024,"[98, 75, 927, 885]",,,4115b9b3865fc927ab88a650509794b09847b2cc99adfe1059244f5bbf19519e,
+VX166,供给不足,VX166-SupplyLow-02,1254×1254,"[302, 114, 951, 1126]",外形较像硬质储液罐,,4a17649b6965afce8ade82c926dd680532d68a746f9acfe1d42e39a7631ecd0f,
+VX171,记忆继承,VX171-TransferMemory,1254×1254,"[81, 128, 1173, 1134]",,,e5b943a85cc1980bbcc0f3ccb831bd791cc82567a54c0922fdb0b834ad15d741,Batch04-H01/Item/Memory.png

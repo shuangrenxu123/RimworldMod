@@ -1,0 +1,22 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn12/Capacitor/Capacitor_east.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "09ac153824ae826db78667ffbaf5cbf0c222fcbc9728bdb7763fa38cfe64faf4",
+  "actual": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "box": [
+    56,
+    258,
+    1216,
+    975
+  ],
+  "outside": 0,
+  "flags": []
+}

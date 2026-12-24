@@ -1,0 +1,23 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn19/Mortar/south/raw.png",
+    "Turn19/Mortar/east05/raw.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "b1a2b37fc1a23e006db7233ce4e5118e6f16d83798eb57aedc9c2b2e7d7e5626",
+  "actual": [
+    1024,
+    1024
+  ],
+  "mode": "RGBA",
+  "box": [
+    10,
+    36,
+    1016,
+    990
+  ],
+  "outside": 0,
+  "flags": []
+}

@@ -222,7 +222,7 @@
     <description>维克萨的机械分解巢。通过神经束联结活体组织与机械结构。</description>
     <thingClass>NullIE.VexProcessor</thingClass>
     <graphicData>
-      <texPath>NullIE/Building/Hive</texPath>
+      <texPath>NullIE/Vexara/Building/Processor</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>1.45</drawSize>
     </graphicData>
@@ -251,7 +251,7 @@
     <description>维克萨的机械寄生茧。通过神经束联结活体组织与机械结构。</description>
     <thingClass>NullIE.VexCocoon</thingClass>
     <graphicData>
-      <texPath>NullIE/Building/Hive</texPath>
+      <texPath>NullIE/Vexara/Building/Cocoon</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>1.45</drawSize>
     </graphicData>
@@ -272,7 +272,7 @@
     <description>维克萨的机械神经中继器。通过神经束联结活体组织与机械结构。</description>
     <thingClass>Building</thingClass>
     <graphicData>
-      <texPath>NullIE/Building/CallerBase</texPath>
+      <texPath>NullIE/Vexara/Building/Relay</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>1.45</drawSize>
     </graphicData>
@@ -311,7 +311,7 @@
     <description>维克萨的高级神经节点。通过神经束联结活体组织与机械结构。</description>
     <thingClass>Building</thingClass>
     <graphicData>
-      <texPath>NullIE/Building/CallerBase</texPath>
+      <texPath>NullIE/Vexara/Building/Node</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>1.45</drawSize>
     </graphicData>
@@ -350,7 +350,7 @@
     <description>消耗唯一原初共生核心，供电时增加 20 负载容量。断电缓冲十二小时。拆除或摧毁不会返还核心。</description>
     <thingClass>Building</thingClass>
     <graphicData>
-      <texPath>NullIE/Building/CallerBase</texPath>
+      <texPath>NullIE/Vexara/Building/FirstRelay</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>1.45</drawSize>
     </graphicData>
@@ -391,7 +391,7 @@
     <description>维克萨的结构档案囊。通过神经束联结活体组织与机械结构。</description>
     <thingClass>NullIE.VexStation</thingClass>
     <graphicData>
-      <texPath>NullIE/Building/Hive</texPath>
+      <texPath>NullIE/Vexara/Building/Archive</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>1.45</drawSize>
     </graphicData>
@@ -420,7 +420,7 @@
     <description>维克萨的改造蛹室。通过神经束联结活体组织与机械结构。</description>
     <thingClass>NullIE.VexStation</thingClass>
     <graphicData>
-      <texPath>NullIE/Building/Hive</texPath>
+      <texPath>NullIE/Vexara/Building/Graft</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>1.45</drawSize>
     </graphicData>
@@ -449,7 +449,7 @@
     <description>维克萨的活体维修巢。通过神经束联结活体组织与机械结构。</description>
     <thingClass>NullIE.VexStation</thingClass>
     <graphicData>
-      <texPath>NullIE/Building/Hive</texPath>
+      <texPath>NullIE/Vexara/Building/Repair</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>1.45</drawSize>
     </graphicData>
@@ -478,7 +478,7 @@
     <description>封存了历代共生体的战斗记录。可在改造蛹室由新宿主继承。</description>
     <thingClass>NullIE.VexMemory</thingClass>
     <graphicData>
-      <texPath>NullIE/Item/Core</texPath>
+      <texPath>NullIE/Vexara/Item/Memory</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <stackLimit>1</stackLimit>

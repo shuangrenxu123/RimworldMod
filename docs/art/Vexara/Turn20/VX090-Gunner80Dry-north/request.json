@@ -1,0 +1,23 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn19/Gunner80/north/raw.png",
+    "H01/Color/Gunner/Gunner_east.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "21ecc2bf7de8b2542fcf28e3d3501002046bfa3cf9dad631292d453091c042bd",
+  "actual": [
+    1024,
+    1024
+  ],
+  "mode": "RGBA",
+  "box": [
+    325,
+    9,
+    697,
+    999
+  ],
+  "outside": 0,
+  "flags": []
+}

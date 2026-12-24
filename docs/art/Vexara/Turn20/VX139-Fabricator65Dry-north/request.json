@@ -1,0 +1,23 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn17/Fabricator65/north.png",
+    "Turn17/Fabricator65/east.png"
+  ],
+  "endpoint": "edits",
+  "sha256": "80a61f11ddd136f4571b1c235adef754a69995d1720e4ce06be1568d5c6c6626",
+  "actual": [
+    1024,
+    1024
+  ],
+  "mode": "RGBA",
+  "box": [
+    265,
+    22,
+    761,
+    969
+  ],
+  "outside": 0,
+  "flags": []
+}
