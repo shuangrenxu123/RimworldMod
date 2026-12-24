@@ -1,0 +1,14 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "images": [
+    "south04/raw.png",
+    "south02/raw.png crop 353 398 672 719 x2",
+    "H01/Color/Brood/Brood_east.png crop 356 181 488 309 x5"
+  ],
+  "mask": "mask.png",
+  "sha256": "3fe19aa3a9d451a0012b994fef1cf0f988463730fb9d04bd9ada252f019a6aca",
+  "outsideChanged": 0,
+  "changed": 116717,
+  "blend": "inside only Gaussian 3px; RGB black background, original south04 alpha retained"
+}

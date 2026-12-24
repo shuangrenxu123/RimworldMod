@@ -1,0 +1,41 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "AM_MechGoliath_north.png",
+    "Turn19/Colossus/east09/raw.png"
+  ],
+  "tight": [
+    37,
+    52,
+    988,
+    961
+  ],
+  "eastCrops2x": [
+    [
+      426,
+      38,
+      825,
+      456
+    ],
+    [
+      217,
+      100,
+      617,
+      508
+    ],
+    [
+      505,
+      439,
+      951,
+      623
+    ],
+    [
+      149,
+      603,
+      777,
+      909
+    ]
+  ],
+  "sha256": "b85dbdc7164a6f4388ebeaff735e0c0be2c9aaac154ded32b5a58c2df07bfd00"
+}

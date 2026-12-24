@@ -246,10 +246,25 @@
     <low>24</low>
     <high>30</high>
   </NullIE.VexRoute>
+  <ThingDef ParentName="BaseBullet">
+    <defName>NullIE_Vex_ColossusSlug</defName>
+    <label>电荷骨弹</label>
+    <graphicData>
+      <!-- VX326 验收前复用现有骨刺贴图。 -->
+      <texPath>NullIE/Projectile/Spine</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <speed>55</speed>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>17</damageAmountBase>
+      <armorPenetrationBase>0.42</armorPenetrationBase>
+    </projectile>
+  </ThingDef>
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Colossus</defName>
     <label>巨铳共生体</label>
-    <description>六连发电荷重炮。 只继承重构后的结构，不继承原机装备、控制关系或死亡效果。</description>
+    <description>蚀机幼虫将宿主的一侧前臂重构成单腔生物电荷铳。肘部腺体生成致密的骨弹，储能囊从宿主的供能系统汲取能量，驱动同一发射腔连续射出六枚骨弹。它不继承原机的装备、控制关系或死亡效果。</description>
     <statBases>
       <MoveSpeed>3.2</MoveSpeed>
       <MarketValue>2000</MarketValue>
@@ -285,15 +300,15 @@
     <verbs>
       <li>
         <verbClass>Verb_Shoot</verbClass>
-        <label>巨铳共生体射击</label>
+        <label>单腔生物电荷铳</label>
         <hasStandardCommand>true</hasStandardCommand>
         <range>28</range>
         <warmupTime>2.4</warmupTime>
         <defaultCooldownTime>4.5</defaultCooldownTime>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>12</ticksBetweenBurstShots>
-        <defaultProjectile>NullIE_Vex_BlasterShot</defaultProjectile>
-        <soundCast>Hive_Spawn</soundCast>
+        <defaultProjectile>NullIE_Vex_ColossusSlug</defaultProjectile>
+        <soundCast>Shot_ChargeBlaster</soundCast>
       </li>
     </verbs>
   </ThingDef>

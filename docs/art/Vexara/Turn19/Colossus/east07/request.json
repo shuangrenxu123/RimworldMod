@@ -1,0 +1,20 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "master": "E:/SteamLibrary/steamapps/workshop/content/294100/2973169158/Textures/Things/Pawn/Mechanoid/AM_MechGoliath/AM_MechGoliath_east.png",
+  "crops2x": [
+    [
+      49,
+      18,
+      216,
+      140
+    ],
+    [
+      81,
+      115,
+      220,
+      213
+    ]
+  ],
+  "sha256": "db30deaf92c59272cedab9ada770db7a603793bc71981c9227fe6674dfaf3930"
+}

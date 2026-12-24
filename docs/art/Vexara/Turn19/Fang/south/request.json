@@ -1,0 +1,41 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "AM_MechDaggersnout_south.png",
+    "Turn19/Fang/east/raw.png"
+  ],
+  "tight": [
+    70,
+    260,
+    997,
+    770
+  ],
+  "eastCrops2x": [
+    [
+      510,
+      195,
+      927,
+      510
+    ],
+    [
+      115,
+      0,
+      686,
+      299
+    ],
+    [
+      0,
+      220,
+      575,
+      510
+    ],
+    [
+      430,
+      295,
+      805,
+      510
+    ]
+  ],
+  "sha256": "47e298b65f8cf1adfdec685dc624950f5beaa8e40b6adfe965d7be5dd1bcb123"
+}

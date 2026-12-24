@@ -1,0 +1,35 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn19/Cinder/south/raw.png",
+    "Turn19/Cinder/east/raw.png"
+  ],
+  "tight": [
+    41,
+    304,
+    991,
+    667
+  ],
+  "eastCrops2x": [
+    [
+      455,
+      55,
+      703,
+      269
+    ],
+    [
+      0,
+      70,
+      505,
+      363
+    ],
+    [
+      428,
+      0,
+      815,
+      164
+    ]
+  ],
+  "sha256": "abac528db829593c577bc654a7ff430526aededef39d6ebfb662f03f3fb12449"
+}

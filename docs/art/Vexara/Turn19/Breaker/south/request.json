@@ -1,0 +1,41 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "AM_MechSiegebreaker_south.png",
+    "Turn19/Breaker/east02/raw.png"
+  ],
+  "tight": [
+    47,
+    281,
+    977,
+    740
+  ],
+  "eastCrops2x": [
+    [
+      478,
+      0,
+      930,
+      217
+    ],
+    [
+      0,
+      0,
+      500,
+      240
+    ],
+    [
+      0,
+      183,
+      592,
+      459
+    ],
+    [
+      590,
+      221,
+      865,
+      408
+    ]
+  ],
+  "sha256": "c14e6ca715c6dfc575bf780776ef55bb9d39d2f1f89a66ef78f766abcf37f82f"
+}

@@ -1,0 +1,11 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "master": "E:/SteamLibrary/steamapps/workshop/content/294100/2973169158/Textures/Things/Pawn/Mechanoid/AM_Blitzkrieg/AM_Blitzkrieg_east.png",
+  "refs": [
+    "E:/SteamLibrary/steamapps/workshop/content/294100/2973169158/Textures/Things/Pawn/Mechanoid/AM_Blitzkrieg/AM_Blitzkrieg_east.png",
+    "E:/SteamLibrary/steamapps/workshop/content/294100/2973169158/Textures/Things/Pawn/Mechanoid/AM_Blitzkrieg/AM_Blitzkrieg_south.png",
+    "E:/SteamLibrary/steamapps/workshop/content/294100/2973169158/Textures/Things/Pawn/Mechanoid/AM_Blitzkrieg/AM_Blitzkrieg_north.png"
+  ],
+  "sha256": "06bf71600651cf2d5cb665981ca140c7a48fbedaa7b12968ab435662e417b7ff"
+}

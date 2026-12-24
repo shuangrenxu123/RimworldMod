@@ -1,0 +1,45 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "master": "H01/Color/Dreadnought/Dreadnought_east.png",
+  "tight": [
+    24,
+    153,
+    488,
+    358
+  ],
+  "crops4x": [
+    [
+      297,
+      0,
+      464,
+      193
+    ],
+    [
+      265,
+      86,
+      411,
+      202
+    ],
+    [
+      73,
+      0,
+      328,
+      144
+    ],
+    [
+      0,
+      59,
+      240,
+      205
+    ],
+    [
+      331,
+      72,
+      395,
+      119
+    ]
+  ],
+  "sha256": "49ef25cad2c63af86b9b27f12a4f0ab2d2f61db75caa76bd55bcecc125b96738",
+  "direction": "north"
+}

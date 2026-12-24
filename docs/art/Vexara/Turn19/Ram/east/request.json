@@ -1,0 +1,26 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "host": "Reinforced Mechs 3853558632 Behemoth",
+  "refs": [
+    "Tests/Engine/obj/rm-Behemoth_east.png",
+    "Tests/Engine/obj/rm-Behemoth_south.png",
+    "Tests/Engine/obj/rm-Behemoth_north.png",
+    "docs/art/Vexara/Turn19/Colossus/east09/raw.png"
+  ],
+  "eastCrops5x": [
+    [
+      190,
+      195,
+      384,
+      367
+    ],
+    [
+      4,
+      18,
+      331,
+      201
+    ]
+  ],
+  "sha256": "e486ff7ad2449069ad1fbe1941531ea8b1ad46525440a772eb8e6da84b6ecd71"
+}

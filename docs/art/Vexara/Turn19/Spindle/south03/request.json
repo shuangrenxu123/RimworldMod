@@ -1,0 +1,28 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn19/Spindle/north02/raw.png",
+    [
+      323,
+      197,
+      935,
+      660
+    ],
+    "Turn19/Spindle/east03/raw.png",
+    [
+      500,
+      230,
+      949,
+      675
+    ],
+    "AM_MechAura_south.png"
+  ],
+  "hostFace8x": [
+    104,
+    30,
+    152,
+    90
+  ],
+  "sha256": "393610e44c96e104b3ccffc10e87ce12521213a910d0936d7f59704242890b71"
+}

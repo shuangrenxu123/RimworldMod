@@ -1,0 +1,26 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "master": "Turn19/Colossus/east07/raw.png",
+  "crops2x": [
+    [
+      285,
+      146,
+      728,
+      490
+    ],
+    [
+      249,
+      346,
+      662,
+      684
+    ],
+    [
+      245,
+      568,
+      641,
+      881
+    ]
+  ],
+  "sha256": "d0fd6466fa82908038bddcf295f3fa2feab3f1e523261e3cc0a3a7a0e932aa28"
+}

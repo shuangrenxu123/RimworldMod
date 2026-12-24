@@ -1,0 +1,46 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "master": "H01/Color/Blade/Stage4_east.png",
+  "tight": [
+    24,
+    62,
+    488,
+    449
+  ],
+  "crops4x": [
+    [
+      310,
+      190,
+      464,
+      387
+    ],
+    [
+      319,
+      83,
+      386,
+      174
+    ],
+    [
+      177,
+      0,
+      388,
+      180
+    ],
+    [
+      0,
+      91,
+      189,
+      350
+    ]
+  ],
+  "order": [
+    "fork",
+    "eye",
+    "helmet",
+    "sickle",
+    "H01/Color/Blade/Stage4_east.png",
+    "Turn19/Blade80/north/raw.png"
+  ],
+  "sha256": "2838524671553d3193ae0e0560804336fe1e4b4024ef108ed4ec5ba69da42020"
+}

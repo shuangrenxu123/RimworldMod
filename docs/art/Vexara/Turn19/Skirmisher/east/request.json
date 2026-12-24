@@ -1,0 +1,13 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "host": "Reinforced Mechs 3853558632 Ranger",
+  "refs": [
+    "Tests/Engine/obj/rm-Ranger_east.png",
+    "Tests/Engine/obj/rm-Ranger_south.png",
+    "Tests/Engine/obj/rm-Ranger_north.png",
+    "docs\\art\\Vexara\\Turn19\\Colossus\\east09\\raw.png"
+  ],
+  "eastCrops5x": [],
+  "sha256": "8be7e467b73296968b7eb6c25b1db84c0812b4c77b92f1bbe4b65adeb842d4be"
+}

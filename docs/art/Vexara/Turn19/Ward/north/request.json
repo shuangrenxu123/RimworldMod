@@ -1,0 +1,41 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "rm-Sentinel_north.png",
+    "Turn19/Ward/east/raw.png"
+  ],
+  "tight": [
+    196,
+    13,
+    842,
+    1005
+  ],
+  "eastCrops2x": [
+    [
+      50,
+      0,
+      578,
+      425
+    ],
+    [
+      0,
+      282,
+      646,
+      643
+    ],
+    [
+      324,
+      396,
+      646,
+      585
+    ],
+    [
+      65,
+      560,
+      540,
+      992
+    ]
+  ],
+  "sha256": "52bc848b6fc7894a3e266a35d813812a9ceec55b4bba52a8fdaaad01c01b0738"
+}

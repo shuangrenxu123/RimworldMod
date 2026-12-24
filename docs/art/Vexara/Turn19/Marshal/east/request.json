@@ -1,0 +1,31 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "master": "E:/SteamLibrary/steamapps/workshop/content/294100/2973169158/Textures/Things/Pawn/Mechanoid/AM_Apoptosis/AM_Apoptosis_east.png",
+  "refs": [
+    "E:/SteamLibrary/steamapps/workshop/content/294100/2973169158/Textures/Things/Pawn/Mechanoid/AM_Apoptosis/AM_Apoptosis_east.png",
+    "E:/SteamLibrary/steamapps/workshop/content/294100/2973169158/Textures/Things/Pawn/Mechanoid/AM_Apoptosis/AM_Apoptosis_south.png",
+    "E:/SteamLibrary/steamapps/workshop/content/294100/2973169158/Textures/Things/Pawn/Mechanoid/AM_Apoptosis/AM_Apoptosis_north.png"
+  ],
+  "eastCrops4x": [
+    [
+      9,
+      0,
+      153,
+      183
+    ],
+    [
+      113,
+      44,
+      228,
+      162
+    ],
+    [
+      19,
+      138,
+      211,
+      256
+    ]
+  ],
+  "sha256": "a96e535beefae9c743d4637ca666e16f09920a716eeb75d3d55e971d3ec6a55a"
+}

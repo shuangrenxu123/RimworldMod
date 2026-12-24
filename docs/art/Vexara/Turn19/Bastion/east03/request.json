@@ -1,0 +1,20 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "master": "Turn19/Bastion/east/raw.png",
+  "crops2x": [
+    [
+      20,
+      300,
+      805,
+      650
+    ],
+    [
+      685,
+      405,
+      1020,
+      729
+    ]
+  ],
+  "sha256": "c142852377cdd5935ddfc8b2361a623254c78dc6b4d870a0f18fb6339c3eaa92"
+}

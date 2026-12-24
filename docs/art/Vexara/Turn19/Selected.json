@@ -1,0 +1,252 @@
+{
+  "Blade70": [
+    "H01/Color/Blade/Blade_east.png",
+    "Turn18/Ref03/Blade70-south/raw.png",
+    "Turn18/Ref03/Blade70-north/raw.png"
+  ],
+  "Lance75": [
+    "Turn18/Ref06/Lance75-east/Lance_east.png",
+    "Turn18/Ref07/Lance75-south/raw.png",
+    "Turn18/Ref07/Lance75-north/raw.png"
+  ],
+  "Lance80": [
+    "H01/Color/Lance/Stage4_east.png",
+    "Turn18/Ref11/Lance80-south/raw.png",
+    "Turn18/Ref10/Lance80-north/raw.png"
+  ],
+  "Pike75": [
+    "H01/Color/Pike/Pike_east.png",
+    "Turn18/Ref02/Pike75-south/raw.png",
+    "Turn18/Ref02/Pike75-north/raw.png"
+  ],
+  "Pike80": [
+    "H01/Color/Pike/Stage4_east.png",
+    "Turn18/Ref12/Pike80-south/raw.png",
+    "Turn18/Ref12/Pike80-north/raw.png"
+  ],
+  "Blaster80": [
+    "H01/Color/Blaster/Blaster_east.png",
+    "Turn18/Ref13/Blaster80-south/raw.png",
+    "Turn18/Ref13/Blaster80-north/raw.png"
+  ],
+  "Burner80": [
+    "H01/Color/Burner/Burner_east.png",
+    "Turn18/Ref14/Burner80-south/raw.png",
+    "Turn18/Ref14/Burner80-north/raw.png"
+  ],
+  "Ripsaw40": [
+    "Trio09/Ripsaw/Ripsaw_east.png",
+    "Trio09/Ripsaw/Ripsaw_south.png",
+    "Trio09/Ripsaw/Ripsaw_north.png"
+  ],
+  "Breacher70": [
+    "Trio09/Breacher/Breacher_east.png",
+    "Trio09/Breacher/Breacher_south.png",
+    "Trio09/Breacher/Breacher_north.png"
+  ],
+  "Ironclad65": [
+    "Turn12/Ironclad/Ironclad_east.png",
+    "Turn12/Ironclad/Ironclad_south.png",
+    "Turn12/Ironclad/Ironclad_north.png"
+  ],
+  "Capacitor40": [
+    "Turn12/Capacitor/Capacitor_east.png",
+    "Turn12/Capacitor/Capacitor_south.png",
+    "Turn12/Capacitor/Capacitor_north.png"
+  ],
+  "Breacher80": [
+    "Turn13/Breacher/Stage4_east.png",
+    "Turn13/Breacher/Stage4_south.png",
+    "Turn13/Breacher/Stage4_north.png"
+  ],
+  "Ironclad80": [
+    "Turn13/Ironclad/Stage4_east.png",
+    "Plate14/Stage4_south.png",
+    "Turn13/Ironclad/Stage4_north.png"
+  ],
+  "Riveter55": [
+    "Turn15/Riveter55/east.png",
+    "Turn15/Riveter55/south.png",
+    "Turn15/Riveter55/north.png"
+  ],
+  "Riveter80": [
+    "Turn15/Riveter80/east.png",
+    "Turn15/Riveter80/south.png",
+    "Turn15/Riveter80/north.png"
+  ],
+  "Scrapper80": [
+    "Turn15/Scrapper80/east.png",
+    "Turn15/Scrapper80/south.png",
+    "Turn15/Scrapper80/north.png"
+  ],
+  "Ripsaw55": [
+    "Turn16/55/east.png",
+    "Turn16/55/south.png",
+    "Turn16/55/north.png"
+  ],
+  "Ripsaw80": [
+    "Turn16/80/east.png",
+    "Turn16/80/south.png",
+    "Turn16/80/north.png"
+  ],
+  "Drone70": [
+    "Turn17/Drone70/east.png",
+    "Turn17/Drone70/south.png",
+    "Turn17/Drone70/north.png"
+  ],
+  "Fabricator65": [
+    "Turn17/Fabricator65/east.png",
+    "Turn17/Fabricator65/south.png",
+    "Turn17/Fabricator65/north.png"
+  ],
+  "Fabricator80": [
+    "Turn17/Fabricator80/east.png",
+    "Turn18/Ref03/Fabricator80-south/raw.png",
+    "Turn18/Ref03/Fabricator80-north/raw.png"
+  ],
+  "Larva10": [
+    "Turn17/Larva10/east.png",
+    "Turn18/Ref02/Larva10-south/raw.png",
+    "Turn17/Larva10/north.png"
+  ],
+  "Queen80": [
+    "Turn17/Queen80/east.png",
+    "Turn17/Queen80/south.png",
+    "Turn17/Queen80/north.png"
+  ],
+  "Scrapper30": [
+    "Turn17/Scrapper30/east.png",
+    "Turn17/Scrapper30/south.png",
+    "Turn17/Scrapper30/north.png"
+  ],
+  "Scrapper55": [
+    "Turn17/Scrapper55/east.png",
+    "Turn17/Scrapper55/south.png",
+    "Turn17/Scrapper55/north.png"
+  ],
+  "Stitcher35": [
+    "Turn17/Stitcher35/east.png",
+    "Turn17/Stitcher35/south.png",
+    "Turn17/Stitcher35/north.png"
+  ],
+  "Stitcher55": [
+    "Turn17/Stitcher55/east.png",
+    "Turn17/Stitcher55/south.png",
+    "Turn17/Stitcher55/north.png"
+  ],
+  "Stitcher80": [
+    "Turn17/Stitcher80/east.png",
+    "Turn18/Ref01/Stitcher80-south-eyes02.png",
+    "Turn18/Ref03/Stitcher80-north/raw.png"
+  ],
+  "Scrapper20": [
+    "Eye08/Scrapper_east.png",
+    "Cheek07/Scrapper_south.png",
+    "Turn04/Scrapper_north.png"
+  ],
+  "Riveter50": [
+    "Trio09/Riveter/Riveter_east.png",
+    "Plate11/Riveter_south.png",
+    "Trio09/Riveter/Riveter_north.png"
+  ],
+  "Blade80": [
+    "H01/Color/Blade/Stage4_east.png",
+    "Turn19/Blade80/south03/raw.png",
+    "Turn19/Blade80/north/raw.png"
+  ],
+  "Brood85": [
+    "H01/Color/Brood/Brood_east.png",
+    "Turn19/Brood85/south07/raw.png",
+    "Turn19/Brood85/north/raw.png"
+  ],
+  "Gunner80": [
+    "H01/Color/Gunner/Gunner_east.png",
+    "Turn19/Gunner80/south/raw.png",
+    "Turn19/Gunner80/north/raw.png"
+  ],
+  "Shield80": [
+    "H01/Color/Shield/Shield_east.png",
+    "Turn19/Shield80/south/raw.png",
+    "Turn19/Shield80/north/raw.png"
+  ],
+  "Dreadnought85": [
+    "H01/Color/Dreadnought/Dreadnought_east.png",
+    "Turn19/Dreadnought85/south/raw.png",
+    "Turn19/Dreadnought85/north/raw.png"
+  ],
+  "Fang": [
+    "Turn19/Fang/east/raw.png",
+    "Turn19/Fang/south/raw.png",
+    "Turn19/Fang/north/raw.png"
+  ],
+  "Spindle": [
+    "Turn19/Spindle/east03/raw.png",
+    "Turn19/Spindle/south03/raw.png",
+    "Turn19/Spindle/north02/raw.png"
+  ],
+  "Colossus": [
+    "Turn19/Colossus/east09/raw.png",
+    "Turn19/Colossus/south/raw.png",
+    "Turn19/Colossus/north/raw.png"
+  ],
+  "Borer": [
+    "Batch06-08-H01/Pawn/Borer/Borer_east.png",
+    "Turn19/Borer/south04/raw.png",
+    "Turn19/Borer/north04/raw.png"
+  ],
+  "Bastion": [
+    "Turn19/Bastion/east03/raw.png",
+    "Turn19/Bastion/south/raw.png",
+    "Turn19/Bastion/north/raw.png"
+  ],
+  "Cinder": [
+    "Turn19/Cinder/east/raw.png",
+    "Turn19/Cinder/south/raw.png",
+    "Turn19/Cinder/north03/raw.png"
+  ],
+  "Breaker": [
+    "Turn19/Breaker/east02/raw.png",
+    "Turn19/Breaker/south/raw.png",
+    "Turn19/Breaker/north/raw.png"
+  ],
+  "Spark": [
+    "Turn19/Spark/east/raw.png",
+    "Turn19/Spark/south/raw.png",
+    "Turn19/Spark/north/raw.png"
+  ],
+  "Marshal": [
+    "Turn19/Marshal/east02/raw.png",
+    "Turn19/Marshal/south02/raw.png",
+    "Turn19/Marshal/north02/raw.png"
+  ],
+  "Skirmisher": [
+    "Turn19/Skirmisher/east/raw.png",
+    "Turn19/Skirmisher/south/raw.png",
+    "Turn19/Skirmisher/north02/raw.png"
+  ],
+  "Tender": [
+    "Turn19/Tender/east/raw.png",
+    "Turn19/Tender/south03/raw.png",
+    "Turn19/Tender/north/raw.png"
+  ],
+  "Ward": [
+    "Turn19/Ward/east/raw.png",
+    "Turn19/Ward/south02/raw.png",
+    "Turn19/Ward/north/raw.png"
+  ],
+  "Ram": [
+    "Turn19/Ram/east/raw.png",
+    "Turn19/Ram/south/raw.png",
+    "Turn19/Ram/north/raw.png"
+  ],
+  "Mortar": [
+    "Turn19/Mortar/east05/raw.png",
+    "Turn19/Mortar/south/raw.png",
+    "Turn19/Mortar/north05/raw.png"
+  ],
+  "Veilwing": [
+    "Turn19/Veilwing/east03/raw.png",
+    "Turn19/Veilwing/south02/raw.png",
+    "Turn19/Veilwing/north/raw.png"
+  ]
+}

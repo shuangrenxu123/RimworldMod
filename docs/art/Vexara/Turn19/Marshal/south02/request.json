@@ -1,0 +1,35 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "AM_Apoptosis_south.png",
+    "Turn19/Marshal/east02/raw.png"
+  ],
+  "tight": [
+    129,
+    19,
+    896,
+    1004
+  ],
+  "eastCrops2x": [
+    [
+      425,
+      60,
+      767,
+      455
+    ],
+    [
+      0,
+      0,
+      535,
+      434
+    ],
+    [
+      302,
+      334,
+      692,
+      685
+    ]
+  ],
+  "sha256": "7fd70d4826262e9bf40b69c1445c134efd9b1d8e1907a5321799fcf8a68437f9"
+}

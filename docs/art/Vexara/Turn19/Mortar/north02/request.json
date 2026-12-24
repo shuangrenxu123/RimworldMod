@@ -1,0 +1,41 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "rm-Wraith_north.png",
+    "Turn19/Mortar/east05/raw.png"
+  ],
+  "tight": [
+    12,
+    269,
+    1011,
+    756
+  ],
+  "eastCrops2x": [
+    [
+      123,
+      0,
+      540,
+      177
+    ],
+    [
+      395,
+      0,
+      999,
+      125
+    ],
+    [
+      222,
+      135,
+      750,
+      487
+    ],
+    [
+      0,
+      71,
+      387,
+      386
+    ]
+  ],
+  "sha256": "f088cfb82fdce47ba38db8cb2bd224e80ae0d94c5dbb152d4c5d1fce3e0f4d80"
+}

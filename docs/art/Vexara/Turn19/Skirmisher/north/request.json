@@ -1,0 +1,41 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "rm-Ranger_north.png",
+    "Turn19/Skirmisher/east/raw.png"
+  ],
+  "tight": [
+    310,
+    65,
+    1159,
+    1199
+  ],
+  "eastCrops2x": [
+    [
+      0,
+      0,
+      595,
+      560
+    ],
+    [
+      0,
+      460,
+      505,
+      900
+    ],
+    [
+      265,
+      595,
+      849,
+      854
+    ],
+    [
+      35,
+      835,
+      495,
+      1134
+    ]
+  ],
+  "sha256": "42fd13dc756167a2da155b632e788deb42666a0b569c79d1baafa836e3e67b9e"
+}

@@ -1,0 +1,35 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "Turn19/Borer/south03/raw.png",
+    "Batch06-08-H01/Pawn/Borer/Borer_east.png"
+  ],
+  "tight": [
+    24,
+    129,
+    488,
+    383
+  ],
+  "eastCrops2x": [
+    [
+      102,
+      0,
+      381,
+      145
+    ],
+    [
+      0,
+      0,
+      194,
+      213
+    ],
+    [
+      150,
+      134,
+      346,
+      254
+    ]
+  ],
+  "sha256": "0f4db7dbeac15715c3dd911ea1d4558a23ffa27f12ec75288627efe511193eca"
+}

@@ -1,0 +1,31 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "host": "Alpha Mechs 2973169158",
+  "refs": [
+    "AM_MechDaggersnout_east.png",
+    "AM_MechDaggersnout_south.png",
+    "AM_MechDaggersnout_north.png"
+  ],
+  "eastCrops5x": [
+    [
+      44,
+      50,
+      237,
+      170
+    ],
+    [
+      138,
+      100,
+      237,
+      170
+    ],
+    [
+      44,
+      50,
+      183,
+      132
+    ]
+  ],
+  "sha256": "fba365a7b8ec4c149f0c1a51731ab34033d3152d0a1fabc3d6cd96f7448dc1c5"
+}

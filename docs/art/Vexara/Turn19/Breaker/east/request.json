@@ -1,0 +1,20 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "master": "E:/SteamLibrary/steamapps/workshop/content/294100/2973169158/Textures/Things/Pawn/Mechanoid/AM_MechSiegebreaker/AM_MechSiegebreaker_east.png",
+  "crops4x": [
+    [
+      48,
+      27,
+      219,
+      103
+    ],
+    [
+      5,
+      99,
+      256,
+      193
+    ]
+  ],
+  "sha256": "41bd727992888002f9ec01855f489a4e852257355efc2e9fabba108f5fd65278"
+}

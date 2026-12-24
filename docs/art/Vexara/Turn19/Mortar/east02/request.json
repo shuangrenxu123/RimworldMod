@@ -1,0 +1,26 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "host": "Reinforced Mechs 3853558632 Wraith",
+  "refs": [
+    "Tests/Engine/obj/rm-Wraith_east.png",
+    "Tests/Engine/obj/rm-Wraith_south.png",
+    "Tests/Engine/obj/rm-Wraith_north.png",
+    "docs/art/Vexara/Turn19/Colossus/east09/raw.png"
+  ],
+  "eastCrops5x": [
+    [
+      7,
+      118,
+      320,
+      351
+    ],
+    [
+      163,
+      153,
+      506,
+      424
+    ]
+  ],
+  "sha256": "48a4eb6639f35b6168585e5102229e6f42ca6538d2deb6f43e24ade11bf57596"
+}

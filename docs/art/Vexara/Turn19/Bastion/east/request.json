@@ -1,0 +1,26 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "master": "Batch06-08-H01/Pawn/Bastion/Bastion_east.png",
+  "crops2x": [
+    [
+      320,
+      155,
+      492,
+      355
+    ],
+    [
+      64,
+      145,
+      360,
+      290
+    ],
+    [
+      24,
+      233,
+      396,
+      361
+    ]
+  ],
+  "sha256": "647ea8a6d2c3b52663952d00e5d3774de3afa9f6cb6b73cab3f53b06f9aa248a"
+}

@@ -1,0 +1,20 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "master": "Batch06-08-H01/Pawn/Breaker/Breaker_east.png",
+  "crops2x": [
+    [
+      18,
+      130,
+      385,
+      380
+    ],
+    [
+      352,
+      245,
+      497,
+      354
+    ]
+  ],
+  "sha256": "1f4697a8bbc9f2a8e2705b59e99b5d9f82c3dece7cf4a7fb5963e7998395e949"
+}

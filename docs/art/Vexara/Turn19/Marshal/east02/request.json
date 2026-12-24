@@ -1,0 +1,10 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "master": "E:/SteamLibrary/steamapps/workshop/content/294100/2973169158/Textures/Things/Pawn/Mechanoid/AM_Apoptosis/AM_Apoptosis_east.png",
+  "refs": [
+    "E:/SteamLibrary/steamapps/workshop/content/294100/2973169158/Textures/Things/Pawn/Mechanoid/AM_Apoptosis/AM_Apoptosis_east.png",
+    "Turn19/Colossus/east09/raw.png"
+  ],
+  "sha256": "f3d2693462e67592fa59b8b2234207f03902091488ce862230a0a8586e8436d5"
+}

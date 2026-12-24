@@ -1,0 +1,39 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "firstGrayscalePose": "Turn18/Ref03/Blade70-south/raw.png",
+  "master": "H01/Color/Blade/Stage4_east.png",
+  "tight": [
+    24,
+    62,
+    488,
+    449
+  ],
+  "crops4x": [
+    [
+      310,
+      190,
+      464,
+      387
+    ],
+    [
+      0,
+      91,
+      189,
+      350
+    ],
+    [
+      163,
+      58,
+      299,
+      162
+    ],
+    [
+      67,
+      198,
+      319,
+      387
+    ]
+  ],
+  "sha256": "ec1221ecf7a254b1baa070a2091fa5ca23ccd4d10e36193312049973b3364567"
+}

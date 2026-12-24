@@ -1,0 +1,20 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "master": "Batch06-08-H01/Pawn/Cinder/Cinder_east.png",
+  "crops2x": [
+    [
+      240,
+      150,
+      490,
+      310
+    ],
+    [
+      24,
+      175,
+      260,
+      283
+    ]
+  ],
+  "sha256": "bb3a2fbac64001f9fc0b8cbee5966b20a2644f975497e4b97aef3e9af4c1afc4"
+}

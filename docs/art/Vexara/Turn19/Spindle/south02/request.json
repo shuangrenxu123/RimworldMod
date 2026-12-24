@@ -1,0 +1,36 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "AM_MechAura_south.png",
+    "AM_MechAura_south.png 4x",
+    "Turn19/Spindle/east03/raw.png"
+  ],
+  "tight": [
+    173,
+    9,
+    1133,
+    1245
+  ],
+  "eastCrops2x": [
+    [
+      0,
+      180,
+      646,
+      840
+    ],
+    [
+      515,
+      540,
+      930,
+      819
+    ],
+    [
+      454,
+      687,
+      960,
+      1236
+    ]
+  ],
+  "sha256": "b1b0f35975be89f9ea69d8ea44e4a20a184587e537ada026c8568f350993215a"
+}

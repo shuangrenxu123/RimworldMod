@@ -1,0 +1,32 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "master": "Batch06-08-H01/Pawn/Colossus/Colossus_east.png",
+  "crops2x": [
+    [
+      242,
+      180,
+      500,
+      365
+    ],
+    [
+      174,
+      182,
+      340,
+      339
+    ],
+    [
+      60,
+      90,
+      285,
+      268
+    ],
+    [
+      56,
+      256,
+      334,
+      427
+    ]
+  ],
+  "sha256": "ba8636df74b0f67bcdd6cabd1a20b021c17b72c2b36f9061541b544bab1ac8d4"
+}

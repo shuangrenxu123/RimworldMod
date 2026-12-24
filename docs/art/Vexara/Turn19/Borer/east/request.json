@@ -1,0 +1,31 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "master": "E:/SteamLibrary/steamapps/workshop/content/294100/2973169158/Textures/Things/Pawn/Mechanoid/AM_MechDemolisher/AM_MechDemolisher_east.png",
+  "crops2x": [
+    [
+      134,
+      87,
+      253,
+      211
+    ],
+    [
+      19,
+      53,
+      173,
+      191
+    ]
+  ],
+  "otherRefs": [
+    "E:/SteamLibrary/steamapps/workshop/content/294100/2973169158/Textures/Things/Pawn/Mechanoid/AM_MechDemolisher/AM_MechDemolisher_south.png",
+    "E:/SteamLibrary/steamapps/workshop/content/294100/2973169158/Textures/Things/Pawn/Mechanoid/AM_MechDemolisher/AM_MechDemolisher_north.png",
+    "Turn19/Colossus/east09/raw.png"
+  ],
+  "detailBox": [
+    328,
+    104,
+    790,
+    430
+  ],
+  "sha256": "f70481cb8a76678b39f0aad6e2c5ffba07e9218251bf4043d78a2a67afae83c9"
+}

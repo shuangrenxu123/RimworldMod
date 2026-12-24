@@ -1,0 +1,26 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "host": "Reinforced Mechs 3853558632 Locust",
+  "refs": [
+    "Tests/Engine/obj/rm-Locust_east.png",
+    "Tests/Engine/obj/rm-Locust_south.png",
+    "Tests/Engine/obj/rm-Locust_north.png",
+    "docs/art/Vexara/Turn19/Colossus/east09/raw.png"
+  ],
+  "eastCrops5x": [
+    [
+      193,
+      65,
+      379,
+      241
+    ],
+    [
+      11,
+      49,
+      373,
+      316
+    ]
+  ],
+  "sha256": "1e1d4674752217dc8ffa365bdeb328ea2d086c11e9a5f0fc78329026a36ff59f"
+}

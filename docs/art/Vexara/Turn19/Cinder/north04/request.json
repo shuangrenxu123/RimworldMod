@@ -1,0 +1,35 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "AM_MechFireworm_north.png",
+    "Turn19/Cinder/east/raw.png"
+  ],
+  "tight": [
+    41,
+    304,
+    991,
+    667
+  ],
+  "eastCrops2x": [
+    [
+      455,
+      55,
+      703,
+      269
+    ],
+    [
+      0,
+      70,
+      505,
+      363
+    ],
+    [
+      428,
+      0,
+      815,
+      164
+    ]
+  ],
+  "sha256": "2e2b126ab421157c345eff7be651125eb8384ee0f200dff2e5ef55fd4eb27c51"
+}

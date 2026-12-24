@@ -1,0 +1,23 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "host": "Reinforced Mechs 3853558632 Locust",
+  "refs": [
+    "docs/art/Vexara/Turn19/Veilwing/east/raw.png"
+  ],
+  "eastDetailCrops1x": [
+    [
+      25,
+      125,
+      1017,
+      612
+    ],
+    [
+      809,
+      452,
+      1015,
+      806
+    ]
+  ],
+  "sha256": "77a984cb343a8cd8242494986f9ffcd64afbae01b3d0b2383de2ec188795696c"
+}

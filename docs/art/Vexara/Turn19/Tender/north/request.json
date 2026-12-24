@@ -1,0 +1,41 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "rm-Caretaker_north.png",
+    "Turn19/Tender/east/raw.png"
+  ],
+  "tight": [
+    16,
+    80,
+    1008,
+    930
+  ],
+  "eastCrops2x": [
+    [
+      95,
+      0,
+      892,
+      565
+    ],
+    [
+      592,
+      465,
+      992,
+      850
+    ],
+    [
+      0,
+      310,
+      412,
+      780
+    ],
+    [
+      775,
+      685,
+      992,
+      850
+    ]
+  ],
+  "sha256": "823da282ef3c40e338ec5beafbdedf9301241511e71c7a00cb6dea42700f0c34"
+}

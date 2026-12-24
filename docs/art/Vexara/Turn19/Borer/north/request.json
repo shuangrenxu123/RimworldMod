@@ -1,0 +1,41 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "AM_MechDemolisher_north.png",
+    "Batch06-08-H01/Pawn/Borer/Borer_east.png"
+  ],
+  "tight": [
+    24,
+    129,
+    488,
+    383
+  ],
+  "eastCrops2x": [
+    [
+      247,
+      60,
+      464,
+      254
+    ],
+    [
+      89,
+      0,
+      370,
+      152
+    ],
+    [
+      0,
+      0,
+      201,
+      183
+    ],
+    [
+      120,
+      103,
+      340,
+      254
+    ]
+  ],
+  "sha256": "9e80e47d0f953b0805fbe6ee211021bee7abddcaa12719f0ca6540dfbf1bb253"
+}

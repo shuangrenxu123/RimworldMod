@@ -1,0 +1,52 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "master": "H01/Color/Brood/Brood_east.png",
+  "tight": [
+    24,
+    122,
+    488,
+    389
+  ],
+  "crops4x": [
+    [
+      349,
+      56,
+      464,
+      181
+    ],
+    [
+      223,
+      0,
+      398,
+      151
+    ],
+    [
+      26,
+      83,
+      271,
+      207
+    ],
+    [
+      158,
+      159,
+      416,
+      267
+    ]
+  ],
+  "sha256": "196b1c23e8c052872f62d8588ed72479ceb1e61758ea94e8e306a956aa805530",
+  "direction": "south",
+  "revision": 4,
+  "firstReferences": [
+    "north/raw.png",
+    "south/raw.png",
+    "south02/raw.png",
+    "east master"
+  ],
+  "headCrop2x": [
+    353,
+    398,
+    672,
+    719
+  ]
+}

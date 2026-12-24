@@ -1,0 +1,26 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "host": "Reinforced Mechs 3853558632 Sentinel",
+  "refs": [
+    "Tests/Engine/obj/rm-Sentinel_east.png",
+    "Tests/Engine/obj/rm-Sentinel_south.png",
+    "Tests/Engine/obj/rm-Sentinel_north.png",
+    "docs/art/Vexara/Turn19/Colossus/east09/raw.png"
+  ],
+  "eastCrops5x": [
+    [
+      118,
+      8,
+      315,
+      184
+    ],
+    [
+      78,
+      110,
+      297,
+      274
+    ]
+  ],
+  "sha256": "e1b2b28bf8bd4522ae8ac87fc95d91c2e84ea3b7fe87734e2d3b5342f7a977db"
+}

@@ -1,0 +1,42 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "refs": [
+    "rm-Locust_south.png",
+    "Turn19/Veilwing/east03/raw.png"
+  ],
+  "extraRef7": "Turn19/Veilwing/north/raw.png",
+  "tight": [
+    16,
+    33,
+    1527,
+    979
+  ],
+  "eastCrops2x": [
+    [
+      885,
+      95,
+      1511,
+      705
+    ],
+    [
+      0,
+      0,
+      960,
+      430
+    ],
+    [
+      43,
+      472,
+      830,
+      946
+    ],
+    [
+      1060,
+      460,
+      1511,
+      946
+    ]
+  ],
+  "sha256": "6ab02f08b1a61c08967dda6cdd60221b78f93ee864e2bc5b2de9de0d2cb00e38"
+}
