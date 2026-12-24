@@ -298,7 +298,7 @@ public sealed class VexScavengers : IncidentWorker
     {
         if (!CanFireNowSub(parms)) return false;
         var map = (Map)parms.target; var corpse = Pick(map);
-        var letter = (VexScavengerLetter)LetterMaker.MakeLetter("战场清道夫", $"工虫正在战场边缘窥视{corpse.LabelCap}。放行或追踪将永久失去这一具遗骸；保卫会与小群工虫交战。忽略不会损失遗骸。", VexFactoryDefs.NullIE_Vex_SalvageOffer, corpse);
+        var letter = (VexScavengerLetter)LetterMaker.MakeLetter("战场清道夫", $"几只拾械工虫正从战场边缘靠近{corpse.LabelCap}。它们试探着夹住甲板，似乎在等同伴一起把它拖走。\n\n放行或成功跟踪都会永久失去这具遗骸。跟踪可找到一座组装工厂；选择保卫则会与两只拾械工虫交战。若一天内不作回应，虫群会放弃这具遗骸。", VexFactoryDefs.NullIE_Vex_SalvageOffer, corpse);
         letter.origin = map; letter.prey = corpse; letter.source = def;
         letter.StartTimeout(GenDate.TicksPerDay);
         Find.LetterStack.ReceiveLetter(letter); return true;

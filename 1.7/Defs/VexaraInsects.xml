@@ -3,6 +3,7 @@
   <BodyDef>
     <defName>NullIE_Vex_Chassis</defName>
     <label>维克萨嵌甲虫体</label>
+    <description>甲片下的肌束沿金属支架生长，神经穿过关节的缝隙。改造器官依附于特定部位；若该部位缺失，需要先重建才能恢复相应功能。</description>
     <corePart>
       <def>Shell</def>
       <customLabel>嵌甲躯干</customLabel>
@@ -138,6 +139,7 @@
   <ThingDef ParentName="BaseBullet">
     <defName>NullIE_Vex_Rivet</defName>
     <label>铆刺</label>
+    <description>一枚裹着金属硬壳的短骨刺。扁平的尾端正好嵌进铆刺猎虫背上的发射轨。</description>
     <graphicData>
       <texPath>NullIE/Vexara/Projectile/Rivet</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -189,7 +191,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Scrapper</defName>
     <label>拾械工虫</label>
-    <description>偏置的剪钳能从废甲上剥下整片金属，紧贴甲背的软囊则用来装运碎片。</description>
+    <description>一只小型维克萨工虫。它用偏在一侧的剪钳剥开废甲，把松脱的金属片塞进紧贴背甲的软囊。\n\n在机械分解巢指定要处理的机械遗骸后，空闲的成年拾械工虫会把它搬回巢中。它也负责为蚀机幼虫备好结茧的场地。</description>
     <statBases>
       <MoveSpeed>4.6</MoveSpeed>
       <MarketValue>190</MarketValue>
@@ -267,7 +269,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Stitcher</defName>
     <label>缝械工虫</label>
-    <description>吻端的细针与送丝臂合拢时，像一副精密的手术钳。</description>
+    <description>缝械工虫从尾部的线轴抽出金属细丝。吻端的细针穿过破裂的甲板，送丝臂随即收紧，把裂口一针针缝合。\n\n研究活体维修后，可指派成年缝械工虫消耗巢内的机械生质，护理寄生茧、修理建筑，或在战后修补同族的外伤。部分受控机械体也能接受维修，但要消耗自身的能量。</description>
     <statBases>
       <MoveSpeed>4.2</MoveSpeed>
       <MarketValue>310</MarketValue>
@@ -345,7 +347,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Ripsaw</defName>
     <label>锯刃猎虫</label>
-    <description>追击敌人时短距离冲刺，以折叠锯镰切入后排。关节过热后会暂时减速。</description>
+    <description>锯刃猎虫平时把一对锯镰紧贴在前胸两侧。一旦猎物进入冲刺距离，它就会让传动关节超负荷运转，在贴近敌人的一瞬间展开锯镰。\n\n这阵短促的加速足以让它突入后排。冲刺过后，过热的关节会使它暂时慢下来。</description>
     <statBases>
       <MoveSpeed>5.4</MoveSpeed>
       <MarketValue>450</MarketValue>
@@ -431,7 +433,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Riveter</defName>
     <label>铆刺猎虫</label>
-    <description>背部发射轨将金属骨刺连续推出三次。铆刺只造成物理穿刺，不释放电磁脉冲。</description>
+    <description>铆刺猎虫的背甲中央有一道硬槽，槽下的肌肉依次收缩，把三枚金属骨刺沿发射轨接连射出。打完一轮，它得花些时间把下一排骨刺推入槽中。\n\n铆刺适合在中距离杀伤敌人，只造成穿刺伤，不释放电磁脉冲。敌人一旦贴身，它就只能用短颚还击。</description>
     <statBases>
       <MoveSpeed>4.1</MoveSpeed>
       <MarketValue>560</MarketValue>
@@ -523,7 +525,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Ironclad</defName>
     <label>熔甲卫虫</label>
-    <description>熔合废甲包裹背部，实心液压撞锤适合守住狭窄通道。</description>
+    <description>熔甲卫虫的背甲里熔进了层层废弃装甲。它能把身子压得很低，让来袭的利刃顺着弧形甲面滑开，再用实心液压撞锤迎头痛击。\n\n背上的重量使它很难追上逃敌。让它守在门洞或狭窄的通道里，更能发挥这副厚甲的长处。</description>
     <statBases>
       <MoveSpeed>3</MoveSpeed>
       <MarketValue>900</MarketValue>
@@ -601,7 +603,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Breacher</defName>
     <label>破城卫虫</label>
-    <description>楔锤把力量集中在接缝处，对建筑尤其有效。厚重支架使它难以追击。</description>
+    <description>破城卫虫的头甲下藏有一枚楔形重锤。撞击时，肩部支架锁紧，整头虫子的重量都压在楔尖上。几次撞击就能把墙缝撑开。\n\n这种楔锤对建筑格外有效，但两次挥击之间的间隔很长，笨重的支架也使它难以追击移动的目标。</description>
     <statBases>
       <MoveSpeed>2.7</MoveSpeed>
       <MarketValue>1100</MarketValue>
@@ -679,7 +681,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Larva</defName>
     <label>蚀机幼虫</label>
-    <description>柔软的接口须会沿断开的机械线路生长。这是独立的虫种，不是其他工虫的幼年阶段。</description>
+    <description>蚀机幼虫终生保留柔软的体节和分叉的接口须。即使长到成体，它也不会蜕变成别的工虫。\n\n这种虫要在共生巢单独培育。每次在机械分解巢结茧，都要消耗一只成年的蚀机幼虫。寄生时，它的接口须会沿宿主断开的线路生长，接管整副机壳。</description>
     <statBases>
       <MoveSpeed>3.8</MoveSpeed>
       <MarketValue>100</MarketValue>
@@ -756,7 +758,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Capacitor</defName>
     <label>蓄能虫</label>
-    <description>腹部电极靠代谢储能。成年后可按研究进度为同族提供能量支援，不连接电网。</description>
+    <description>蓄能虫膨大的腹部装着层层电极，彼此只隔着一层薄膜。它靠自身代谢缓慢积蓄电能，不能接入殖民地的电网。\n\n成年后，它能为同族过载供能，或紧急重启受干扰的同伴。掌握生物能量调控后，它还能释放群体脉冲，或贴近寄生茧加快孵化。</description>
     <statBases>
       <MoveSpeed>3.4</MoveSpeed>
       <MarketValue>400</MarketValue>

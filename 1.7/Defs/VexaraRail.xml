@@ -3,7 +3,7 @@
   <ThingDef ParentName="AutocannonTurret">
     <defName>NullIE_Vex_Rail</defName>
     <label>磁轨棘塔</label>
-    <description>通电后沿磁轨发射高穿甲骨刺。初始弹仓为空，每单位机械生质可压制五发，满仓五十发。射击不产生爆炸或电磁干扰。</description>
+    <description>信息核控制着炮座里的压制器。它把机械生质压成坚硬的骨刺，再由通电的磁轨逐发射出。骨刺能穿透厚甲，不会爆炸或释放电磁脉冲。\n\n建成时弹仓为空，须另行装填。每份机械生质可发射 5 次，满仓 50 发。拆除不返还信息核。</description>
     <graphicData><texPath>NullIE/Vexara/Building/SentryBase</texPath><drawSize>(2,2)</drawSize></graphicData>
     <uiIconPath>NullIE/Vexara/UI/Sentry</uiIconPath>
     <designationCategory>VFEI2_Insectoids</designationCategory>
@@ -34,7 +34,7 @@
     <researchPrerequisites><li>NullIE_Vex_RailTech</li></researchPrerequisites>
   </ThingDef>
   <ThingDef ParentName="BaseWeaponTurret">
-    <defName>NullIE_Vex_RailGun</defName><label>磁轨发射器</label><description>以电磁轨道加速致密骨刺。</description>
+    <defName>NullIE_Vex_RailGun</defName><label>磁轨发射器</label><description>磁轨棘塔的旋转炮头。两条平行导轨将一枚致密骨刺加速射出。每次只发射一枚，在中远距离比近身时更准确。</description>
     <graphicData><texPath>NullIE/Vexara/Building/SentryTop</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
     <statBases>
       <AccuracyTouch>0.35</AccuracyTouch><AccuracyShort>0.65</AccuracyShort><AccuracyMedium>0.85</AccuracyMedium><AccuracyLong>0.8</AccuracyLong>
@@ -48,6 +48,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>NullIE_Vex_RailSpine</defName><label>磁轨骨刺</label>
+    <description>由机械生质压成的致密短刺。磁轨赋予它穿透装甲的速度，命中时只造成直接穿刺伤害。</description>
     <graphicData><texPath>NullIE/Vexara/Projectile/Rail</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
     <projectile><damageDef>Bullet</damageDef><damageAmountBase>32</damageAmountBase><armorPenetrationBase>0.65</armorPenetrationBase><speed>120</speed></projectile>
   </ThingDef>

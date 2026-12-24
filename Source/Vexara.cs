@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using RimWorld;
 using Verse;
 using UnityEngine;
@@ -153,7 +154,9 @@ public sealed partial class VexBody : ThingComp
     {
         var p = Profile;
         var text = $"机械化：{Ratio:P0}（结构等级 {p.rules.Stage(Ratio)}）";
-        if(Load>0)text+=$"\n负载 {Load} · 生质应付 {debt:0.00} · 断供 {missed} 小时";
+        if(p.organSlots>0)text+=$"\n器官槽位：{modules.Sum(m=>m.slots)}/{p.organSlots}";
+        if(Load>0)text+=$"\n共生负载：{Load}　待付生质：{debt:0.00}　累计断供：{missed} 小时";
+        if(awakeUntil>Now && missed>=24)text+="\n紧急重启剩余："+(awakeUntil-Now).ToStringTicksToPeriod();
         if(history!=null)text+="\n"+history.Summary;
         return Power == null ? text : text + $"\n储能：{energy:0.0} / {Power.capacity}";
     }

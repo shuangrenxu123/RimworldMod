@@ -130,8 +130,8 @@ public sealed partial class VexBody
         if(!Works.Owned(Owner) || Owner.Dead)yield break;
         if(Load>0 && missed>0 && Now>=awakeUntil){
             var state=missed switch { >=48=>("休眠","Dormant"), >=24=>("停摆","Stalled"), >=12=>("迟缓","Sluggish"), _=>("供给不足","SupplyLow") };
-            var status=Works.Button(state.Item1,"机械生质供给状态",null,state.Item2);
-            status.Disable($"供给不足累计 {missed} 小时，请向共生巢补充机械生质。");
+            var status=Works.Button(state.Item1,"机械生质供给状态。生质储备与神经网络容量是两项独立需求。",null,state.Item2);
+            status.Disable($"断供累计 {missed} 小时。请向同一地图的共生巢装填机械生质，结清欠料后逐步恢复。"+(Offline?"蓄能虫的紧急重启可临时唤醒 6 小时。":""));
             yield return status;
         }
         if(Available && NullIE_Vex_Rebuild.IsFinished && VexMend.Wound(Owner)!=null)yield return Works.Button("呼叫缝械工虫","脱战一分钟后，修补外部结构。消耗共生巢中 1 生质。",()=>VexMend.Order(Owner),"Repair");
@@ -152,7 +152,7 @@ public sealed partial class VexBody
                 });
             });
         }
-        if((Owner.def==NullIE_Vex_Stitcher || Profile.nurse) && NullIE_Vex_Rebuild.IsFinished)yield return Works.Button("结构护理","选择受伤同族、寄生茧、受损建筑或已适配的受控机械体。",()=>Find.Targeter.BeginTargeting(new TargetingParameters{canTargetBuildings=true,canTargetPawns=true,canTargetAnimals=true,canTargetMechs=true,validator=t=>VexMend.Target(t.Thing)},t=>VexMend.Order(t.Thing,Owner)),"Repair");
+        if((Owner.def==NullIE_Vex_Stitcher || Profile.nurse) && NullIE_Vex_Rebuild.IsFinished)yield return Works.Button("结构护理","每次消耗巢内 1 份机械生质。可修补同族一处外伤（最多 10 点）、修理建筑（最多 20 点），或推进寄生茧约 2% 的进度（每茧最多三次）。\n伤员须脱战满一分钟。维修已适配的受控机械体还会消耗目标自身的能量。",()=>Find.Targeter.BeginTargeting(new TargetingParameters{canTargetBuildings=true,canTargetPawns=true,canTargetAnimals=true,canTargetMechs=true,validator=t=>VexMend.Target(t.Thing)},t=>VexMend.Order(t.Thing,Owner)),"Repair");
         if(Now<abilityAt)yield break;
         if(Profile.role==VexRole.PaidLarva && NullIE_Vex_Infestation.IsFinished)yield return Works.Button("蚀机侵染","干扰六格内登记的敌方机械体 15 秒，期间死亡的宿主寄生生质减免 10%。冷却一分钟。",()=>{
             bool Valid(Pawn p)=>Active && Now>=abilityAt && p!=null && !p.Dead && !p.Downed && VexOrigin.Enemy(p) && p.HostileTo(Owner) && Works.Local(Owner,p,6) && !Works.Protected(p) && VexRoute.All.Any(x=>x.host==p.def) && Get(p,NullIE_Vex_Marked)==null;
@@ -160,7 +160,7 @@ public sealed partial class VexBody
         if(Profile.cloak!=null)yield return Works.Button("折光潜行","消耗 4 生质，折光隐蔽 10 秒，冷却 90 秒。",()=>{
             if(!Active || Now<abilityAt || Get(Owner,Profile.cloak)!=null || !Works.Fuel(Owner.Map,4))return;
             Owner.health.AddHediff(Profile.cloak);abilityAt=Now+5400;},"Veil");
-        if(Profile.siege)yield return Works.Button("攻坚过载","消耗 5 生质，短时强化攻坚，冷却两分钟。",()=>{if(Active && Now>=abilityAt && Works.Fuel(Owner.Map,5)){Owner.health.AddHediff(NullIE_Vex_Frenzy);abilityAt=Now+7200;}},"Overdrive");
+        if(Profile.siege)yield return Works.Button("攻坚过载","消耗巢内 5 份机械生质。15 秒内移速提高 50%，近战间隔和远程冷却缩短 30%。冷却两分钟。",()=>{if(Active && Now>=abilityAt && Works.Fuel(Owner.Map,5)){Owner.health.AddHediff(NullIE_Vex_Frenzy);abilityAt=Now+7200;}},"Overdrive");
         if(Profile.brood)yield return Works.Button("组装临时铸卫","消耗 8 生质，部署一只限时 90 秒的铸卫。冷却 45 秒。",()=>{
             if(!Active || Now<abilityAt)return;var cell=VexNursery.Exit(Owner);if(!cell.IsValid || !Works.Fuel(Owner.Map,8))return;
             var p=VexNursery.Adult(NullIE_Vex_Drone,Owner.Faction);p.GetComp<VexDrone>().expires=Now+5400;GenSpawn.Spawn(p,cell,Owner.Map);abilityAt=Now+2700;},"NullIE/Vexara/Pawn/Drone/Drone_east");

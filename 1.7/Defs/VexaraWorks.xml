@@ -3,7 +3,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Network</defName>
     <label>神经网络</label>
-    <description>激活神经中继器，扩展寄生负载。</description>
+    <description>用机械神经中继器放大巢群信号。每座通电的中继器增加 6 点共生负载容量，可维持更多寄生茧、共生体和改造器官。它不会增加普通巢虫的数量。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>900</baseCost>
@@ -16,7 +16,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Decompose</defName>
     <label>机械分解</label>
-    <description>拾械工虫可向分解巢交付残骸。</description>
+    <description>建造机械分解巢，让拾械工虫搬回指定的机械遗骸。消化能获得机械生质，残骸越完整，通常产量越高。想用来复活、提取样本或寄生的遗骸必须单独留出。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>800</baseCost>
@@ -30,7 +30,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Light</defName>
     <label>轻型寄生</label>
-    <description>孵化蚀刃共生体。</description>
+    <description>让一只蚀机幼虫接管机械飞螳的双刃，在机械分解巢旁结茧。遗骸完整度须达到 30%。破茧的蚀刃共生体占用 2 点共生负载，不占机械师带宽。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>1000</baseCost>
@@ -45,7 +45,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Medium</defName>
     <label>中型寄生</label>
-    <description>孵化蚀矛和蚀针共生体。</description>
+    <description>利用肌腱固定残存的射击机构。机械静螳可重构为擅长穿甲的蚀矛共生体，机械蝎蝽可重构为擅长远射的蚀针共生体。两者分别占用 3 点和 2 点共生负载。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>1400</baseCost>
@@ -58,7 +58,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Heavy</defName>
     <label>重型寄生</label>
-    <description>孵化三种蚀甲共生体。</description>
+    <description>让幼虫沿机械蜈蚣的分节外壳生长，接管重型武器。冲击、狱火、速射蜈蚣分别重构为重炮、燃烧、机枪型蚀甲共生体。每只从结茧起占用 7 点共生负载。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>1800</baseCost>
@@ -71,7 +71,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Royal</defName>
     <label>铸巢女王重构</label>
-    <description>从重型遗骸和信息核孕育女王。</description>
+    <description>在机械分解巢选择机械蜈蚣遗骸，用一枚维克萨信息核和一只蚀机幼虫培育铸巢女王。无需牺牲人类宿主，但遗骸和信息核都会消耗，养殖女王死亡也不返还信息核。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>2000</baseCost>
@@ -85,7 +85,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Analysis</defName>
     <label>结构解析</label>
-    <description>提取机械结构，建造结构档案囊。</description>
+    <description>在机械分解巢精密提取完整度至少 30% 的适配遗骸，记录该型号的结构，供后续器官移植使用。提取会消耗遗骸，不产生机械生质。建造结构档案囊可查阅已有记录。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>900</baseCost>
@@ -98,7 +98,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Rebuild</defName>
     <label>活体维修</label>
-    <description>开放缝械维修、虫茧护理与活体维修巢。</description>
+    <description>让缝械工虫修补同族的外部伤口、护理寄生茧或修理建筑。建造活体维修巢后，还能为成年维克萨重建缺失的外部肢体。维修所需的机械生质来自同一地图上的共生巢。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>1000</baseCost>
@@ -111,7 +111,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Graft</defName>
     <label>机械器官移植</label>
-    <description>开放改造蛹室和基础器官。</description>
+    <description>建造改造蛹室，为成年维克萨移植基础机械器官。先解析对应的结构样本，再检查宿主的槽位和安装部位。器官会提高机械化程度，也可能让宿主更容易受电磁脉冲干扰。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>1300</baseCost>
@@ -125,7 +125,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_AdvancedNode</defName>
     <label>高级神经节点</label>
-    <description>建造高容量神经节点。</description>
+    <description>将多条神经束接入同一座高级神经节点。每座节点耗电 800 瓦，增加 12 点共生负载容量，适合维持重型共生体。断电后仍能短暂维持连接。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>1500</baseCost>
@@ -139,7 +139,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_AdvancedSymbiosis</defName>
     <label>高级共生</label>
-    <description>解锁高级器官与重型共生技术。</description>
+    <description>让机械微粒、备用神经和储能组织协同工作。可移植自修复微粒囊、冗余神经节、重型护盾器官和超频处理器。还能在机械加工台用维克萨信息核译出原初机巢的坐标。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>2200</baseCost>
@@ -154,7 +154,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Memory</defName>
     <label>机械记忆</label>
-    <description>共生体死亡遗留可继承的记忆核心。</description>
+    <description>让己方共生体在地图上死亡时留下机械记忆核心，记录历代宿主的服役时间与击杀数。在改造蛹室中，一只尚未继承记忆的成年共生体可以接过这段记录。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>1800</baseCost>
@@ -167,7 +167,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Infestation</defName>
     <label>蚀机侵染</label>
-    <description>蚀机幼虫短时干扰机械宿主，标记死亡后降低寄生成本。</description>
+    <description>蚀机幼虫可以干扰六格内已适配的敌方机械体，持续 15 秒。若目标在标记期间死亡，寄生其合格遗骸所需的机械生质减少 10%。不能接管活体，也不会提高消化产量。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>1200</baseCost>
@@ -181,7 +181,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Fabrication</defName>
     <label>万械生产</label>
-    <description>培育万械母虫，协助消化和改造。</description>
+    <description>在机械分解巢用蚀机幼虫直接培育万械母虫，无需机械遗骸。让成年母虫留在设施十格内且视线通畅，可让每次消化多产 1 份机械生质，并使蛹室改造进度加快 20%。多只母虫不能叠加。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>2000</baseCost>
@@ -194,7 +194,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Siege</defName>
     <label>铸骸攻坚</label>
-    <description>培育可短时过载的铸骸巨虫。</description>
+    <description>用层叠甲板与重载关节培育铸骸巨虫。可在机械分解巢直接使用蚀机幼虫和工业材料，无需大型机械宿主。巨虫占用 8 点共生负载，能消耗巢内生质发动攻坚过载。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>2400</baseCost>
@@ -219,7 +219,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>NullIE_Vex_Processor</defName>
     <label>机械分解巢</label>
-    <description>维克萨的机械分解巢。通过神经束联结活体组织与机械结构。</description>
+    <description>一对剪钳将残骸送入不断收缩的分解腔。指定一具解禁、未被占用的机械遗骸，成年拾械工虫会把它搬回来。消化、精密提取和寄生只能选一项，处理后不能复活原机。\n\n提取和寄生要求完整度至少 30%。培育时，把永久蚀机幼虫和解禁的散装材料放在分解巢八格内、可见且可达的位置，巢旁留一格空地供结茧。</description>
     <thingClass>NullIE.VexProcessor</thingClass>
     <graphicData>
       <texPath>NullIE/Vexara/Building/Processor</texPath>
@@ -248,7 +248,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>NullIE_Vex_Cocoon</defName>
     <label>机械寄生茧</label>
-    <description>维克萨的机械寄生茧。通过神经束联结活体组织与机械结构。</description>
+    <description>茧膜下的神经丝正逐根接通机械关节。结茧时已消耗幼虫和原料，茧毁后无法取回。暂停仍占用共生负载。\n\n失去连接时，指定十二格内可见的己方机械分解巢。缝械工虫可以护理，蓄能虫可以催化。进度已满却无法破茧时，请清出相邻的安全落脚点。</description>
     <thingClass>NullIE.VexCocoon</thingClass>
     <graphicData>
       <texPath>NullIE/Vexara/Building/Cocoon</texPath>
@@ -269,7 +269,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>NullIE_Vex_Relay</defName>
     <label>机械神经中继器</label>
-    <description>维克萨的机械神经中继器。通过神经束联结活体组织与机械结构。</description>
+    <description>盘绕在电极上的活神经能把微弱的巢群信号传得更远。通电时耗电 300 瓦，为共生网络增加 6 点负载容量。断电后可维持 12 个游戏小时。若虫群因断供而迟滞，应补充生质，而非增建中继器。</description>
     <thingClass>Building</thingClass>
     <graphicData>
       <texPath>NullIE/Vexara/Building/Relay</texPath>
@@ -308,7 +308,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>NullIE_Vex_Node</defName>
     <label>高级神经节点</label>
-    <description>维克萨的高级神经节点。通过神经束联结活体组织与机械结构。</description>
+    <description>成束的神经纤维在节点内分流，让重型共生体也能及时收到指令。通电时耗电 800 瓦，增加 12 点共生负载容量。断电缓冲为 12 个游戏小时，恢复供电后可重新提供容量。</description>
     <thingClass>Building</thingClass>
     <graphicData>
       <texPath>NullIE/Vexara/Building/Node</texPath>
@@ -347,7 +347,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>NullIE_Vex_FirstRelay</defName>
     <label>原初神经中枢</label>
-    <description>消耗唯一原初共生核心，供电时增加 20 负载容量。断电缓冲十二小时。拆除或摧毁不会返还核心。</description>
+    <description>早已沉寂的厂房信号，在这座中枢里重新响起。通电时耗电 1200 瓦，增加 20 点共生负载容量；断电后可维持 12 个游戏小时。\n\n建造会消耗唯一的原初共生核心。即使拆除中枢，也无法取回这枚核心。</description>
     <thingClass>Building</thingClass>
     <graphicData>
       <texPath>NullIE/Vexara/Building/FirstRelay</texPath>
@@ -388,7 +388,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>NullIE_Vex_Archive</defName>
     <label>结构档案囊</label>
-    <description>维克萨的结构档案囊。通过神经束联结活体组织与机械结构。</description>
+    <description>囊壁上的神经褶皱保存着虫群已经解析的结构。选中后可查看样本清单；若缺少某种结构，可在机械分解巢对相应遗骸进行精密提取。记录由整个虫群共享，不随档案囊被毁而消失。</description>
     <thingClass>NullIE.VexStation</thingClass>
     <graphicData>
       <texPath>NullIE/Vexara/Building/Archive</texPath>
@@ -417,7 +417,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>NullIE_Vex_Chamber</defName>
     <label>改造蛹室</label>
-    <description>维克萨的改造蛹室。通过神经束联结活体组织与机械结构。</description>
+    <description>夹臂沿着甲缝接入神经束，为八格内可见的成年维克萨安装或拆除器官。需要相应研究、样本、空闲部位、槽位和负载容量。安装完成时从八格内扣除散装材料；拆下的器官会被销毁。\n\n完成机械记忆研究后，可让尚未继承记忆的共生体读取附近的机械记忆核心。继承立即消耗核心。</description>
     <thingClass>NullIE.VexStation</thingClass>
     <graphicData>
       <texPath>NullIE/Vexara/Building/Graft</texPath>
@@ -446,7 +446,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>NullIE_Vex_Clinic</defName>
     <label>活体维修巢</label>
-    <description>维克萨的活体维修巢。通过神经束联结活体组织与机械结构。</description>
+    <description>细小的送丝臂把机械生质织进破损的外壳。指定八格内可见的成年维克萨，并让它在脱战后留在附近。\n\n修补一处非永久性外伤消耗 1 份巢内生质，最多恢复 10 点；重建一个缺失的外部部位消耗 20 份，耗时 8 个游戏小时。无法治疗内伤。</description>
     <thingClass>NullIE.VexStation</thingClass>
     <graphicData>
       <texPath>NullIE/Vexara/Building/Repair</texPath>
@@ -475,7 +475,7 @@
   <ThingDef ParentName="ResourceBase">
     <defName>NullIE_Vex_MemoryCore</defName>
     <label>机械记忆核心</label>
-    <description>封存了历代共生体的战斗记录。可在改造蛹室由新宿主继承。</description>
+    <description>一枚从死亡共生体身上脱落的记录器，保存着历代宿主的名字、服役时间和击杀数。每枚记录各自独立，无法堆叠。\n\n将它放在改造蛹室八格内，选定尚未继承记忆的成年共生体。继承会消耗核心，使新宿主移动和攻击更快，不会复活前任或复制它的器官。</description>
     <thingClass>NullIE.VexMemory</thingClass>
     <graphicData>
       <texPath>NullIE/Vexara/Item/Memory</texPath>
@@ -494,7 +494,7 @@
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_Marked</defName>
     <label>蚀机标记</label>
-    <description>神经信号影响机械执行器的响应。</description>
+    <description>蚀机幼虫正在干扰这具机体的传动信号。15 秒内，目标移速降低 35%，攻击间隔延长。若它在标记期间死亡，寄生合格遗骸的生质费用可减少 10%，不增加消化产量。</description>
     <comps>
       <li Class="HediffCompProperties_Disappears">
         <disappearsAfterTicks>900</disappearsAfterTicks>
@@ -513,7 +513,7 @@
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_Starved</defName>
     <label>供给不足</label>
-    <description>神经信号影响机械执行器的响应。</description>
+    <description>同一地图上的共生巢没能付清这只虫的维护费用。关节开始发涩，移动和攻击略微减慢。向共生巢装填机械生质；放在仓库或棘塔弹仓里都不算补给。</description>
     <stages>
       <li>
         <statFactors>
@@ -527,7 +527,7 @@
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_Slow</defName>
     <label>机械迟滞</label>
-    <description>神经信号影响机械执行器的响应。</description>
+    <description>机械生质断供累计已达 12 小时，移速降低 35%，攻击间隔延长。继续断供会导致停摆。向本地图的共生巢补足机械生质，症状会随欠账结清逐步缓解。电磁迟滞则是另一种故障。</description>
     <stages>
       <li>
         <statFactors>
@@ -541,7 +541,7 @@
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_Halt</defName>
     <label>系统停摆</label>
-    <description>神经信号影响机械执行器的响应。</description>
+    <description>断供累计已达 24 小时。传动器停转，虫体无法正常行动，改造器官停用。向同一地图的共生巢装填机械生质。蓄能虫可用紧急重启暂时唤醒它 6 小时，但不能抵消欠账。</description>
     <stages>
       <li>
         <hungerRateFactor>0</hungerRateFactor>
@@ -556,7 +556,7 @@
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_Sleep</defName>
     <label>机械休眠</label>
-    <description>神经信号影响机械执行器的响应。</description>
+    <description>断供累计已达 48 小时。虫体进入深度休眠，不再感到饥饿，仍占用共生负载。向同图共生巢补足机械生质，等待维护逐步恢复。紧急重启只能临时唤醒，无法代替补给。</description>
     <stages>
       <li>
         <hungerRateFactor>0</hungerRateFactor>
@@ -571,7 +571,7 @@
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_Strain</defName>
     <label>神经超载</label>
-    <description>神经信号影响机械执行器的响应。</description>
+    <description>共生负载已超过网络容量的 120%，信号开始延误。移速降低 15%，攻击间隔延长。检查中继器和节点是否断电，或扩巢、增建节点、拆除占用负载的器官。暂停寄生茧不会释放负载。</description>
     <stages>
       <li>
         <statFactors>
@@ -585,7 +585,7 @@
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_Critical</defName>
     <label>严重神经超载</label>
-    <description>神经信号影响机械执行器的响应。</description>
+    <description>共生负载超过网络容量的 150%。移速降低 30%，攻击变慢，结构维修受阻。负载超过容量的两倍时，额外占用负载的器官也会停用。请恢复节点供电、扩容或拆除高负载器官。</description>
     <stages>
       <li>
         <statFactors>
@@ -599,7 +599,7 @@
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_Legacy</defName>
     <label>机械记忆</label>
-    <description>神经信号影响机械执行器的响应。</description>
+    <description>前代宿主留下的运动记录已经融入这只共生体的神经。移速提高 5%，近战攻击间隔和远程冷却缩短约 5%。今后的服役时间和击杀数会续记在同一条传承中，不能再叠加另一枚核心。</description>
     <stages>
       <li>
         <statFactors>

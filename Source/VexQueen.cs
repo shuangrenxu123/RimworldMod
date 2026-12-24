@@ -229,7 +229,7 @@ public sealed class VexQueen : ThingComp
         if (phase == 3 && repairs < P.repairBudget && Now >= repairAt && !Support(true)) repairAt = Now + P.retry;
     }
 
-    private static void Reject() => Messages.Message("没有合格目标，或共生巢储备不足。未消耗生质。", MessageTypeDefOf.RejectInput, false);
+    private static void Reject() => Messages.Message("未消耗生质。请检查目标是否符合条件，并确认同一地图上至少有一座共生巢能单独支付本次费用。", MessageTypeDefOf.RejectInput, false);
     public override IEnumerable<Gizmo> CompGetGizmosExtra()
     {
         if (!Queen.Spawned || !Player || Queen.Dead) yield break;
@@ -241,9 +241,9 @@ public sealed class VexQueen : ThingComp
             else if (Now < ready) cmd.Disable("冷却：" + (ready - Now).ToStringTicksToPeriod());
             return cmd;
         }
-        yield return Button("集群指挥",P.signalIcon,$"加速 {P.signalRadius} 格内至多 {P.signalLimit} 名同伴。",P.signalCost,signalAt,
+        yield return Button("集群指挥",P.signalIcon,$"让 {P.signalRadius} 格内至多 {P.signalLimit} 名维克萨同伴的移速提高 20%，持续 5 秒。多只女王的指挥不能叠加。",P.signalCost,signalAt,
             () => { if (!Support(false)) Reject(); });
-        yield return Button("强化维修",P.repairIcon,$"修复 {P.repairRadius} 格内至多 {P.repairLimit} 名同族的非永久伤口，不再生肢体。",P.repairCost,repairAt,
+        yield return Button("强化维修",P.repairIcon,$"修复 {P.repairRadius} 格内至多 {P.repairLimit} 名同族的伤口。每名只修一处非永久伤口，最多恢复 {P.repairAmount} 点，不再生肢体。",P.repairCost,repairAt,
             () => { if (!Support(true)) Reject(); });
         yield return Button("战场回收",P.reclaimIcon,$"指定 {P.reclaimRadius} 格内一具未占用的敌方机械遗骸。引导结束后永久消耗残骸，组装临时铸卫。受伤会中断。",P.reclaimCost,reclaimAt,
             () => Find.Targeter.BeginTargeting(new TargetingParameters {canTargetPawns=false,canTargetBuildings=false,canTargetItems=true,
