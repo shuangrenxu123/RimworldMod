@@ -73,14 +73,21 @@ internal static class Works
     }
     internal static Pawn Worker(Thing at,ThingDef race) => at.Map.listerThings.ThingsOfDef(race).OfType<Pawn>().FirstOrDefault(p=>Adult(p) && !p.Drafted && !p.IsFighting() && p.CurJob?.playerForced!=true && p.GetComp<VexBody>().Available && p.carryTracker.CarriedThing==null && p.CanReserveAndReach(at,PathEndMode.Touch,Danger.Some));
     internal static bool Boost(Thing at) => at.Map.listerThings.ThingsOfDef(VexDefs.NullIE_Vex_Fabricator).OfType<Pawn>().Any(p=>Adult(p) && Local(at,p,10));
-    internal static bool Fuel(Map map,int price,bool spend=true)
+    internal static bool Fuel(Map map,int price,bool spend=true)=>DrawFuel(map,price,spend,false)==price;
+    // Maintenance alone permits installments. A zero bill checks for a usable reserve without consuming it.
+    internal static int MaintenanceFuel(Map map,int due)=>DrawFuel(map,Math.Max(1,due),due>0,true);
+    private static int DrawFuel(Map map,int price,bool spend,bool partial)
     {
         var hives=map.listerThings.ThingsOfDef(VexDefs.NullIE_Vex_ColonyHive);
         int available=0;
-        foreach(var hive in hives) if(Owned(hive)) available+=(int)hive.TryGetComp<CompRefuelable>().Fuel;
-        if(available<price)return false;
-        if(spend)foreach(var hive in hives){if(!Owned(hive))continue;var store=hive.TryGetComp<CompRefuelable>();int use=Math.Min(price,(int)store.Fuel);if(use>0)store.ConsumeFuel(use);if((price-=use)==0)break;}
-        return true;
+        foreach(var hive in hives) if(Owned(hive)){
+            available+=(int)hive.TryGetComp<CompRefuelable>().Fuel;
+            if(available>=price)break;
+        }
+        if(available<price && !partial)return 0;
+        int amount=price=Math.Min(price,available);
+        if(spend && price>0)foreach(var hive in hives){if(!Owned(hive))continue;var store=hive.TryGetComp<CompRefuelable>();int use=Math.Min(price,(int)store.Fuel);if(use>0)store.ConsumeFuel(use);if((price-=use)==0)break;}
+        return amount;
     }
     // Loose, visible materials staged within eight cells. Never remove from a container or another job.
     internal static bool Pay(Thing at,int bio,int industrial,int advanced,bool core,bool spend)

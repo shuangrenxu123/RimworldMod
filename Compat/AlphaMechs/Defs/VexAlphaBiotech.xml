@@ -5,15 +5,15 @@
     <label>闪锥共生体</label>
     <description>自爆机构已拆除，改为高速冲刺近战。</description>
     <statBases>
-      <MoveSpeed>5.8</MoveSpeed>
+      <MoveSpeed>5.6</MoveSpeed>
       <MarketValue>600</MarketValue>
-      <ArmorRating_Sharp>0.5</ArmorRating_Sharp>
+      <ArmorRating_Sharp>0.32</ArmorRating_Sharp>
       <ArmorRating_Blunt>0.24</ArmorRating_Blunt>
       <ArmorRating_Heat>0.35</ArmorRating_Heat>
     </statBases>
     <race>
       <baseBodySize>1.3</baseBodySize>
-      <baseHealthScale>1.5</baseHealthScale>
+      <baseHealthScale>1.15</baseHealthScale>
       <baseHungerRate>0.104</baseHungerRate>
     </race>
     <comps>
@@ -105,7 +105,7 @@
     <label>督铸共生体</label>
     <description>重炮支援并消耗生质部署限时铸卫，不复制复活或指挥权限。</description>
     <statBases>
-      <MoveSpeed>3.2</MoveSpeed>
+      <MoveSpeed>2.9</MoveSpeed>
       <MarketValue>3250</MarketValue>
       <ArmorRating_Sharp>0.9</ArmorRating_Sharp>
       <ArmorRating_Blunt>0.6</ArmorRating_Blunt>
@@ -113,7 +113,7 @@
     </statBases>
     <race>
       <baseBodySize>3</baseBodySize>
-      <baseHealthScale>4</baseHealthScale>
+      <baseHealthScale>5.5</baseHealthScale>
       <baseHungerRate>0.24</baseHungerRate>
     </race>
     <comps>
@@ -142,6 +142,10 @@
         <verbClass>Verb_Shoot</verbClass>
         <label>督铸共生体射击</label>
         <hasStandardCommand>true</hasStandardCommand>
+        <accuracyTouch>0.38</accuracyTouch>
+        <accuracyShort>0.56</accuracyShort>
+        <accuracyMedium>0.54</accuracyMedium>
+        <accuracyLong>0.38</accuracyLong>
         <range>28</range>
         <warmupTime>2.4</warmupTime>
         <defaultCooldownTime>4.5</defaultCooldownTime>

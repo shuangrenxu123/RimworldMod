@@ -120,7 +120,7 @@
     </statBases>
     <race>
       <baseBodySize>1.2</baseBodySize>
-      <baseHealthScale>1.4</baseHealthScale>
+      <baseHealthScale>1.15</baseHealthScale>
       <baseHungerRate>0.12</baseHungerRate>
     </race>
     <comps>
@@ -149,9 +149,13 @@
         <verbClass>Verb_Shoot</verbClass>
         <label>蚀矛共生体射击</label>
         <hasStandardCommand>true</hasStandardCommand>
+        <accuracyTouch>0.72</accuracyTouch>
+        <accuracyShort>0.94</accuracyShort>
+        <accuracyMedium>0.96</accuracyMedium>
+        <accuracyLong>0.82</accuracyLong>
         <range>31</range>
-        <warmupTime>2.5</warmupTime>
-        <defaultCooldownTime>4</defaultCooldownTime>
+        <warmupTime>2.1</warmupTime>
+        <defaultCooldownTime>3.3</defaultCooldownTime>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>12</ticksBetweenBurstShots>
         <defaultProjectile>NullIE_Vex_LanceShot</defaultProjectile>
@@ -233,7 +237,7 @@
     <label>蚀针共生体</label>
     <description>蚀针共生体，由永久蚀机幼虫重构。需要共生网络负载及机械生质维护。</description>
     <statBases>
-      <MoveSpeed>3.6</MoveSpeed>
+      <MoveSpeed>3.1</MoveSpeed>
       <MarketValue>475</MarketValue>
       <ArmorRating_Sharp>0.42</ArmorRating_Sharp>
       <ArmorRating_Blunt>0.22</ArmorRating_Blunt>
@@ -241,7 +245,7 @@
     </statBases>
     <race>
       <baseBodySize>1.1</baseBodySize>
-      <baseHealthScale>1.3</baseHealthScale>
+      <baseHealthScale>1.2</baseHealthScale>
       <baseHungerRate>0.11</baseHungerRate>
     </race>
     <comps>
@@ -270,9 +274,13 @@
         <verbClass>Verb_Shoot</verbClass>
         <label>蚀针共生体射击</label>
         <hasStandardCommand>true</hasStandardCommand>
+        <accuracyTouch>0.6</accuracyTouch>
+        <accuracyShort>0.82</accuracyShort>
+        <accuracyMedium>0.93</accuracyMedium>
+        <accuracyLong>0.86</accuracyLong>
         <range>42</range>
         <warmupTime>2</warmupTime>
-        <defaultCooldownTime>3.6</defaultCooldownTime>
+        <defaultCooldownTime>3.2</defaultCooldownTime>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>12</ticksBetweenBurstShots>
         <defaultProjectile>NullIE_Vex_PikeShot</defaultProjectile>
@@ -362,7 +370,7 @@
     </statBases>
     <race>
       <baseBodySize>3</baseBodySize>
-      <baseHealthScale>4</baseHealthScale>
+      <baseHealthScale>4.5</baseHealthScale>
       <baseHungerRate>0.24</baseHungerRate>
     </race>
     <comps>
@@ -390,11 +398,15 @@
         <verbClass>Verb_Shoot</verbClass>
         <label>蚀甲共生体·重炮射击</label>
         <hasStandardCommand>true</hasStandardCommand>
+        <accuracyTouch>0.3</accuracyTouch>
+        <accuracyShort>0.43</accuracyShort>
+        <accuracyMedium>0.42</accuracyMedium>
+        <accuracyLong>0.3</accuracyLong>
         <range>27</range>
         <warmupTime>2.4</warmupTime>
         <defaultCooldownTime>4.5</defaultCooldownTime>
-        <burstShotCount>5</burstShotCount>
-        <ticksBetweenBurstShots>12</ticksBetweenBurstShots>
+        <burstShotCount>8</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
         <defaultProjectile>NullIE_Vex_BlasterShot</defaultProjectile>
         <soundCast>Hive_Spawn</soundCast>
       </li>
@@ -480,6 +492,23 @@
       <armorPenetrationBase>0.1</armorPenetrationBase>
     </projectile>
   </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>NullIE_Vex_IncendiaryShell</defName>
+    <label>蚀甲共生体·燃烧榴弹</label>
+    <graphicData>
+      <texPath>NullIE/Vexara/Projectile/Burner</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <thingClass>Projectile_Explosive</thingClass>
+    <projectile>
+      <explosionRadius>1.5</explosionRadius>
+      <ai_IsIncendiary>true</ai_IsIncendiary>
+      <speed>55</speed>
+      <damageDef>Flame</damageDef>
+      <damageAmountBase>14</damageAmountBase>
+      <armorPenetrationBase>0.1</armorPenetrationBase>
+    </projectile>
+  </ThingDef>
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Burner</defName>
     <label>蚀甲共生体·燃烧</label>
@@ -493,7 +522,7 @@
     </statBases>
     <race>
       <baseBodySize>3</baseBodySize>
-      <baseHealthScale>4</baseHealthScale>
+      <baseHealthScale>4.5</baseHealthScale>
       <baseHungerRate>0.24</baseHungerRate>
     </race>
     <comps>
@@ -522,11 +551,12 @@
         <label>蚀甲共生体·燃烧射击</label>
         <hasStandardCommand>true</hasStandardCommand>
         <range>24</range>
-        <warmupTime>2</warmupTime>
-        <defaultCooldownTime>5</defaultCooldownTime>
-        <burstShotCount>3</burstShotCount>
-        <ticksBetweenBurstShots>12</ticksBetweenBurstShots>
-        <defaultProjectile>NullIE_Vex_BurnerShot</defaultProjectile>
+        <warmupTime>2.4</warmupTime>
+        <defaultCooldownTime>5.5</defaultCooldownTime>
+        <burstShotCount>1</burstShotCount>
+        <forcedMissRadius>1.9</forcedMissRadius>
+        <ai_AvoidFriendlyFireRadius>1.5</ai_AvoidFriendlyFireRadius>
+        <defaultProjectile>NullIE_Vex_IncendiaryShell</defaultProjectile>
         <soundCast>Hive_Spawn</soundCast>
       </li>
     </verbs>
@@ -624,7 +654,7 @@
     </statBases>
     <race>
       <baseBodySize>3</baseBodySize>
-      <baseHealthScale>4</baseHealthScale>
+      <baseHealthScale>4.5</baseHealthScale>
       <baseHungerRate>0.24</baseHungerRate>
     </race>
     <comps>
@@ -652,11 +682,15 @@
         <verbClass>Verb_Shoot</verbClass>
         <label>蚀甲共生体·机枪射击</label>
         <hasStandardCommand>true</hasStandardCommand>
+        <accuracyTouch>0.34</accuracyTouch>
+        <accuracyShort>0.43</accuracyShort>
+        <accuracyMedium>0.42</accuracyMedium>
+        <accuracyLong>0.3</accuracyLong>
         <range>26</range>
         <warmupTime>2.2</warmupTime>
         <defaultCooldownTime>4</defaultCooldownTime>
-        <burstShotCount>12</burstShotCount>
-        <ticksBetweenBurstShots>12</ticksBetweenBurstShots>
+        <burstShotCount>18</burstShotCount>
+        <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
         <defaultProjectile>NullIE_Vex_GunnerShot</defaultProjectile>
         <soundCast>Hive_Spawn</soundCast>
       </li>
@@ -733,15 +767,15 @@
     <label>万械母虫</label>
     <description>万械母虫，由永久蚀机幼虫重构。需要共生网络负载及机械生质维护。</description>
     <statBases>
-      <MoveSpeed>3.2</MoveSpeed>
+      <MoveSpeed>2.6</MoveSpeed>
       <MarketValue>2000</MarketValue>
       <ArmorRating_Sharp>0.7</ArmorRating_Sharp>
       <ArmorRating_Blunt>0.4</ArmorRating_Blunt>
       <ArmorRating_Heat>0.35</ArmorRating_Heat>
     </statBases>
     <race>
-      <baseBodySize>2</baseBodySize>
-      <baseHealthScale>3</baseHealthScale>
+      <baseBodySize>2.8</baseBodySize>
+      <baseHealthScale>3.6</baseHealthScale>
       <baseHungerRate>0.28</baseHungerRate>
     </race>
     <comps>
@@ -759,7 +793,7 @@
         <capacities>
           <li>Blunt</li>
         </capacities>
-        <power>14</power>
+        <power>12</power>
         <armorPenetration>0.22</armorPenetration>
         <cooldownTime>3</cooldownTime>
         <linkedBodyPartsGroup>HeadClaw</linkedBodyPartsGroup>

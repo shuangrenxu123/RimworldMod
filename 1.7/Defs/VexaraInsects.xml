@@ -199,7 +199,7 @@
     </statBases>
     <race>
       <baseBodySize>0.55</baseBodySize>
-      <baseHealthScale>0.8</baseHealthScale>
+      <baseHealthScale>1.15</baseHealthScale>
       <baseHungerRate>0.176</baseHungerRate>
     </race>
     <comps>
@@ -277,7 +277,7 @@
     </statBases>
     <race>
       <baseBodySize>0.65</baseBodySize>
-      <baseHealthScale>0.9</baseHealthScale>
+      <baseHealthScale>1.3</baseHealthScale>
       <baseHungerRate>0.169</baseHungerRate>
     </race>
     <comps>
@@ -355,7 +355,7 @@
     </statBases>
     <race>
       <baseBodySize>1</baseBodySize>
-      <baseHealthScale>1.2</baseHealthScale>
+      <baseHealthScale>1.9</baseHealthScale>
       <baseHungerRate>0.24</baseHungerRate>
     </race>
     <comps>
@@ -441,7 +441,7 @@
     </statBases>
     <race>
       <baseBodySize>1.1</baseBodySize>
-      <baseHealthScale>1.3</baseHealthScale>
+      <baseHealthScale>1.75</baseHealthScale>
       <baseHungerRate>0.22</baseHungerRate>
     </race>
     <comps>
@@ -527,13 +527,13 @@
     <statBases>
       <MoveSpeed>3</MoveSpeed>
       <MarketValue>900</MarketValue>
-      <ArmorRating_Sharp>0.95</ArmorRating_Sharp>
-      <ArmorRating_Blunt>0.5</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.9</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.6</ArmorRating_Blunt>
       <ArmorRating_Heat>0.35</ArmorRating_Heat>
     </statBases>
     <race>
       <baseBodySize>2</baseBodySize>
-      <baseHealthScale>2.8</baseHealthScale>
+      <baseHealthScale>3.1</baseHealthScale>
       <baseHungerRate>0.28</baseHungerRate>
     </race>
     <comps>
@@ -552,7 +552,7 @@
           <li>Blunt</li>
         </capacities>
         <power>16</power>
-        <armorPenetration>0.22</armorPenetration>
+        <armorPenetration>0.34</armorPenetration>
         <cooldownTime>2.8</cooldownTime>
         <linkedBodyPartsGroup>HeadClaw</linkedBodyPartsGroup>
       </li>
@@ -611,7 +611,7 @@
     </statBases>
     <race>
       <baseBodySize>2.3</baseBodySize>
-      <baseHealthScale>3.2</baseHealthScale>
+      <baseHealthScale>3.8</baseHealthScale>
       <baseHungerRate>0.276</baseHungerRate>
     </race>
     <comps>
@@ -766,7 +766,7 @@
     </statBases>
     <race>
       <baseBodySize>0.9</baseBodySize>
-      <baseHealthScale>1</baseHealthScale>
+      <baseHealthScale>1.2</baseHealthScale>
       <baseHungerRate>0.216</baseHungerRate>
     </race>
     <comps>

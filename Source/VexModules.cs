@@ -72,7 +72,7 @@ public sealed partial class VexBody
     private BodyPartRecord Part(VexModule m)=>Anchor(m) is {} fixedPart && !Owner.health.hediffSet.PartIsMissing(fixedPart) && !Owner.health.hediffSet.PartOrAnyAncestorHasDirectlyAddedParts(fixedPart) ? fixedPart : null;
     internal void Change(VexModule m,bool remove){
         if(remove){modules.Remove(m);Toggle(m.effect,false);}else modules.Add(m);
-        if(m.shield>0)barrier=remove?0:m.shield;
+        if(m.shield>0)barrier=remove?0:ShieldCapacity(m);
         if(Load>0)Works.Net.Track(Owner);else{Works.Net.Forget(Owner);missed=0;Supply();Toggle(NullIE_Vex_Strain,false);Toggle(NullIE_Vex_Critical,false);}
         UpdateModules(Works.Net.Stress);Owner.Drawer.renderer.SetAllGraphicsDirty();
     }
@@ -81,6 +81,12 @@ public sealed partial class VexBody
             if(!active)Toggle(m.effect,false);else if(Get(Owner,m.effect)==null)Owner.health.AddHediff(m.effect,part);}
     }
     private bool Enabled(VexModule m)=>Get(Owner,m.effect)!=null && !Offline;
+    internal static void ApplyOrganPenetration(Verb verb,Pawn attacker,ref float penetration){
+        if(verb is not Verb_MeleeAttackDamage || attacker?.TryGetComp<VexBody>() is not {HasModules:true} body || body.Offline)return;
+        foreach(var m in body.modules)if(Get(attacker,m.effect)?.CurStage?.statOffsets is { } offsets)
+            foreach(var stat in offsets)if(stat.stat==body.Profile.rules.penetrationStat)penetration+=stat.value;
+    }
+    private float ShieldCapacity(VexModule m)=>m.shield*Math.Min(1f,Owner.BodySize/Profile.rules.fullShieldSize);
     private float EmpFactor {get{float f=1;foreach(var m in modules)if(m.emp!=1 && Enabled(m))f*=m.emp;return f;}}
     internal bool Industrial=>modules.Any(m=>m.industrial && Enabled(m));
     private bool Intercept(ref DamageInfo hit){
@@ -88,7 +94,7 @@ public sealed partial class VexBody
         foreach(var m in modules)if(m.shield>0 && Enabled(m)){
             if(hit.Def==DamageDefOf.EMP){barrier=0;shieldUntil=Now+1800;return false;}
             if(!hit.Def.isRanged || hit.Amount<=0)return false;
-            if(barrier<=0)barrier=m.shield;float remaining=hit.Amount-barrier;barrier=Math.Max(0,-remaining);
+            float capacity=ShieldCapacity(m);barrier=barrier<=0?capacity:Math.Min(barrier,capacity);float remaining=hit.Amount-barrier;barrier=Math.Max(0,-remaining);
             if(barrier<=0)shieldUntil=Now+1800;
             hit.SetAmount(Math.Max(0,remaining));return remaining<=0;
         }return false;
@@ -129,7 +135,7 @@ public sealed partial class VexBody
     private IEnumerable<Gizmo> Orders(){
         if(!Works.Owned(Owner) || Owner.Dead)yield break;
         if(Load>0 && missed>0 && Now>=awakeUntil){
-            var state=missed switch { >=48=>("休眠","Dormant"), >=24=>("停摆","Stalled"), >=12=>("迟缓","Sluggish"), _=>("供给不足","SupplyLow") };
+            var state=SupplyTier switch { 4=>("休眠","Dormant"), 3=>("停摆","Stalled"), 2=>("迟缓","Sluggish"), _=>("供给不足","SupplyLow") };
             var status=Works.Button(state.Item1,"机械生质供给状态",null,state.Item2);
             status.Disable($"供给不足累计 {missed} 小时，请向共生巢补充机械生质。");
             yield return status;

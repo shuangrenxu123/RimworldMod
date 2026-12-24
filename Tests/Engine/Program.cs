@@ -14,6 +14,23 @@ Type Find(string n) => assemblies.SelectMany(a=>new[]{"","Verse.","RimWorld.","V
 const BindingFlags all=BindingFlags.Public|BindingFlags.NonPublic|BindingFlags.Instance|BindingFlags.Static;
 object Blank(string n)=>RuntimeHelpers.GetUninitializedObject(Find(n));
 FieldInfo Field(Type t,string name) => t.GetField(name,all) ?? throw new Exception("找不到字段 "+t.Name+"."+name);
+if(args.Contains("--inspect-vex")){
+    foreach(var n in new[]{"VerbProperties","Verb_MeleeAttackDamage","DamageInfo","ThingWithComps"}){
+        foreach(var m in Find(n).GetMethods(all).Where(m=>m.Name.Contains("Penetration")||m.Name.Contains("DamageInfos")))Console.WriteLine($"{n} {m} {string.Join(',',m.GetParameters().Select(p=>p.Name))}");
+        foreach(var f in Find(n).GetFields(all).Where(f=>f.Name.Contains("comps")))Console.WriteLine(f);
+    }
+    var vp=Find("VerbProperties");
+    var testVerb=Activator.CreateInstance(vp);
+    foreach(var f in vp.GetFields(all).Where(f=>f.Name.Contains("accura",StringComparison.OrdinalIgnoreCase)))Console.WriteLine(f+" = "+f.GetValue(testVerb));
+    foreach(var category in Enum.GetValues(Find("RangeCategory")))Console.WriteLine($"无装备 {category}: {vp.GetMethod("AdjustedAccuracy",all).Invoke(testVerb,[category,null])}");
+    foreach(var t in new[]{vp,Find("Verb_MeleeAttackDamage"),Find("ShotReport")}.Concat(Find("Verb_MeleeAttackDamage").GetNestedTypes(all)))
+    foreach(var m in t.GetMethods(all|BindingFlags.DeclaredOnly)){
+        var il=m.GetMethodBody()?.GetILAsByteArray()??[];
+        for(int i=0;i+4<il.Length;i++)if(il[i]==40||il[i]==111){
+            try{var x=m.Module.ResolveMethod(BitConverter.ToInt32(il,i+1));if(x.Name.Contains("ArmorPenetration")||x.Name.Contains("Accuracy")||m.Name.Contains("HitChanceFactor"))Console.WriteLine($"{t.Name}.{m} -> {x}");}catch(ArgumentException){}
+        }
+    }return;
+}
 var raceType=Find("RaceProperties");
 var flesh=Field(raceType,"fleshType");
 var mech=Blank("FleshTypeDef");Field(Find("FleshTypeDefOf"),"Mechanoid").SetValue(null,mech);
@@ -34,7 +51,12 @@ foreach(float baseHit in new[]{8f,12f}){
 Console.WriteLine("实际 1.7 DamageInfo 验证通过，机械体、非机械体和建筑两组输入共六例。");
 var docs=Directory.GetFiles(Path.Combine(root,"1.7/Defs"),"*.xml").Select(XDocument.Load).ToArray();
 var strictTags=new HashSet<string>{"workerClass","compClass","verbClass","thingClass","graphicClass","placeWorker","lordJob"};
-var optional=Directory.GetFiles(Path.Combine(root,"Compat"),"Vex*.xml",SearchOption.AllDirectories).Select(XDocument.Load);
+var optional=Directory.GetFiles(Path.Combine(root,"Compat"),"Vex*.xml",SearchOption.AllDirectories).Where(path=>{
+    if(args.Contains("--without-achievements") && Path.GetFileName(Path.GetDirectoryName(Path.GetDirectoryName(path)))=="Achievements"){
+        Console.WriteLine("本次不加载可选成就："+Path.GetFileName(path));return false;
+    }
+    return true;
+}).Select(XDocument.Load).ToArray();
 var refs=Find("NullIE.VexBody").Assembly.GetReferencedAssemblies().Select(a=>a.Name).ToArray();
 Console.WriteLine("NullIE 引用："+string.Join(", ",refs));
 if(refs.Any(n=>!n.StartsWith("System.") && n is not ("Assembly-CSharp" or "UnityStubs" or "0Harmony" or "netstandard"))) throw new Exception("检查额外程序集依赖");
@@ -70,6 +92,35 @@ foreach(var (start,combat,sleep,expected) in new[]{(0f,false,false,3f),(0f,false
     if(!Equals(charge.Invoke(power,[start,2500,combat,sleep]),expected))throw new Exception("蓄能结算异常");
 var config=systems["NullIE.VexRules"].Single();
 var rules=Blank("NullIE.VexRules");
+foreach(var key in new[]{"slowHours","haltHours","sleepHours","recoveryHours"})Field(rules.GetType(),key).SetValue(rules,(int)config.Element(key));
+var supply=rules.GetType().GetMethod("SupplyTier",all);
+foreach(var (hours,expected) in new[]{(0,0),(1,1),(11,1),(12,2),(47,2),(48,3),(71,3),(72,4),(2880,4)})
+    if(!Equals(supply.Invoke(rules,[hours]),expected))throw new Exception("断供分档异常");
+var settle=Find("NullIE.VexBody").GetMethod("Settle",all);
+foreach(var (debt,missed,due,available,expected) in new[]{(.5f,0,0,0,(.5f,1)),(.5f,12,0,1,(.5f,6)),(144.25f,2880,144,100,(44.25f,72)),(44.25f,72,44,44,(.25f,66)),(1f,1,1,1,(0f,0))})
+    if(!Equals(settle.Invoke(null,[debt,missed,due,available,rules]),expected))throw new Exception("分批偿还异常");
+foreach(float ratio in new[]{.2f,.4f,.8f,1f}){
+    var target=PawnWith(Blank("FleshTypeDef"));var comp=Activator.CreateInstance(Find("NullIE.VexBody"));var props=Blank("NullIE.VexPhysiology");
+    Field(props.GetType(),"mechanization").SetValue(props,ratio);Field(Find("ThingComp"),"props").SetValue(comp,props);
+    var comps=Field(Find("ThingWithComps"),"comps");var list=(System.Collections.IList)Activator.CreateInstance(comps.FieldType);list.Add(comp);comps.SetValue(target,list);
+    var hit=Activator.CreateInstance(di);di.GetMethod("SetAmount").Invoke(hit,[10f]);
+    if(!Equals(amount.GetValue(rule.Invoke(null,[hit,target])),10f*(1+ratio*.5f)))throw new Exception("机械化电棘倍率异常");
+}
+Console.WriteLine("供给档位 9、清偿 5、机械化电棘 4 例通过。");
+{
+    void Put(object obj,string name,object value)=>Field(obj.GetType(),name).SetValue(obj,value);
+    void ListOf(object obj,string name,params object[] values){var f=Field(name=="comps"?Find("ThingWithComps"):obj.GetType(),name);var l=(System.Collections.IList)Activator.CreateInstance(f.FieldType);foreach(var v in values)l.Add(v);f.SetValue(obj,l);}
+    var p=PawnWith(Blank("FleshTypeDef"));var health=Blank("Pawn_HealthTracker");var set=Blank("HediffSet");Put(p,"health",health);Put(health,"hediffSet",set);Put(set,"pawn",p);
+    var body=Activator.CreateInstance(Find("NullIE.VexBody"));var props=Blank("NullIE.VexPhysiology");Put(props,"rules",rules);Put(body,"props",props);Put(body,"parent",p);ListOf(p,"comps",body);
+    var stat=Blank("StatDef");Put(rules,"penetrationStat",stat);var mod=Blank("StatModifier");Put(mod,"stat",stat);
+    Put(mod,"value",(float)systems["HediffDef"].Single(x=>(string)x.Element("defName")=="NullIE_Vex_ModuleBlade").Descendants(config.Element("penetrationStat").Value).Single());
+    var stage=Blank("HediffStage");ListOf(stage,"statOffsets",mod);var def=Blank("HediffDef");ListOf(def,"stages",stage);var hediff=Blank("Hediff");Put(hediff,"def",def);ListOf(set,"hediffs",hediff);
+    var organ=Blank("NullIE.VexModule");Put(organ,"effect",def);ListOf(body,"modules",organ);
+    var hook=body.GetType().GetMethod("ApplyOrganPenetration",all);var melee=Blank("Verb_MeleeAttackDamage");
+    void Check(object verb,float expected){object[] call=[verb,p,.24f];hook.Invoke(null,call);if(Math.Abs((float)call[2]-expected)>.00001f)throw new Exception("近战器官穿甲异常");}
+    Check(melee,.32f);Check(Blank("Verb_Shoot"),.24f);ListOf(set,"hediffs");Check(melee,.24f);ListOf(body,"modules");Check(melee,.24f);
+    Console.WriteLine("穿甲处理函数：启用、远程、器官失效、卸载 4 例通过，未启动游戏注入。");
+}
 Field(rules.GetType(),"appearanceThresholds").SetValue(rules,config.Element("appearanceThresholds").Elements().Select(e=>(float)e).ToList());
 var bands=Field(rules.GetType(),"bands");
 var levels=(System.Collections.IList)Activator.CreateInstance(bands.FieldType);

@@ -24,6 +24,12 @@
     <defName>NullIE_Vex_Physiology</defName>
     <appearanceThresholds><li>0</li><li>0.3</li><li>0.55</li><li>0.8</li></appearanceThresholds>
     <empCooldown>600</empCooldown>
+    <slowHours>12</slowHours>
+    <haltHours>48</haltHours>
+    <sleepHours>72</sleepHours>
+    <recoveryHours>6</recoveryHours>
+    <fullShieldSize>1.6</fullShieldSize>
+    <penetrationStat>MeleeArmorPenetration</penetrationStat>
     <bands>
       <li><threshold>0</threshold><effect>NullIE_Vex_EmpLight</effect></li>
       <li><threshold>0.4</threshold><effect>NullIE_Vex_EmpMedium</effect></li>

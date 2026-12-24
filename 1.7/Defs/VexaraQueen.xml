@@ -62,7 +62,7 @@
         <reclaimRadius>12</reclaimRadius>
         <reclaimCooldown>2700</reclaimCooldown>
         <channelTicks>300</channelTicks>
-        <droneLife>5400</droneLife>
+        <droneLife>10800</droneLife>
         <maxActive>6</maxActive>
         <reclaimBudget>12</reclaimBudget>
         <repairBudget>6</repairBudget>

@@ -35,6 +35,9 @@ internal static class VexGuard
 
     static VexGuard()
     {
+        // Patch only the outer overload used by melee DamageInfosToApply, not its delegates.
+        Hook(typeof(VerbProperties).FullName, nameof(VerbProperties.AdjustedArmorPenetration),
+            [typeof(Verb), typeof(Pawn)], typeof(float), nameof(OrganPenetration));
         bool surgery = false;
         foreach (var rule in DefDatabase<VexIntegration>.AllDefsListForReading)
         {
@@ -64,6 +67,9 @@ internal static class VexGuard
                 Hook(type.FullName, nameof(RecipeWorker.GetPartsToApplyOn), [typeof(Pawn), typeof(RecipeDef)], typeof(IEnumerable<BodyPartRecord>), nameof(Parts));
         }
     }
+
+    private static void OrganPenetration(Verb __0, Pawn __1, ref float __result) =>
+        VexBody.ApplyOrganPenetration(__0,__1,ref __result);
 
     private static void Parts(Pawn __0, ref IEnumerable<BodyPartRecord> __result)
     {

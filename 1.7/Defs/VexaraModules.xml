@@ -218,7 +218,7 @@
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_ModuleShield</defName>
     <label>重型护盾器官</label>
-    <description>维克萨改造器官。部位损毁后停用，结构记录保留。</description>
+    <description>拦截远程伤害。体型达到 1.6 时容量为 100，较小个体按体型比例降低。护盾耗尽或遭受 EMP 后需要 30 秒重启。</description>
     <stages>
       <li>
         <statFactors>

@@ -123,11 +123,18 @@ public sealed partial class VexBody
     internal void Maintain(int tier){
         debt+=((route?.upkeep??0)+ExtraLoad*.05f)/24;
         int due=(int)Math.Floor(debt+.00001f);
-        if(due==0 || Works.Fuel(Owner.Map,due)){debt=Math.Max(0,debt-due);missed=Math.Max(0,missed-6);}else missed++;
+        int fuel=Works.MaintenanceFuel(Owner.Map,due);
+        (debt,missed)=Settle(debt,missed,due,fuel,Profile.rules);
         Toggle(NullIE_Vex_Strain,tier==2);Toggle(NullIE_Vex_Critical,tier>=3);Supply();UpdateModules(tier);
     }
-    private void Supply(){int hours=Now<awakeUntil?0:missed;Toggle(NullIE_Vex_Starved,hours is >0 and <12);Toggle(NullIE_Vex_Slow,hours is >=12 and <24);Toggle(NullIE_Vex_Halt,hours is >=24 and <48);Toggle(NullIE_Vex_Sleep,hours>=48);}
-    private bool Offline=>missed>=24 && Now>=awakeUntil;
+    internal static (float balance,int hours) Settle(float balance,int hours,int due,int fuel,VexRules rules){
+        balance=Math.Max(0,balance-Math.Min(due,fuel));
+        int capped=Math.Min(hours,rules.sleepHours);
+        return (balance,fuel>=Math.Max(1,due)?Math.Max(0,capped-rules.recoveryHours):Math.Min(rules.sleepHours,capped+1));
+    }
+    private int SupplyTier=>Now<awakeUntil?0:Profile.rules.SupplyTier(missed);
+    private void Supply(){int tier=SupplyTier;Toggle(NullIE_Vex_Starved,tier==1);Toggle(NullIE_Vex_Slow,tier==2);Toggle(NullIE_Vex_Halt,tier==3);Toggle(NullIE_Vex_Sleep,tier==4);}
+    private bool Offline=>missed>=Profile.rules.haltHours && Now>=awakeUntil;
     private Gizmo Catalyst(){var cmd=Works.Button("孵化催化","接触寄生茧，消耗 50 储能，推进总进度 10%。每茧最多三次，冷却 12 游戏小时。",()=>{
         bool Valid(VexCocoon c)=>Active && Power.pulse.research.IsFinished && energy>=50 && Now>=catalystReady && c is {CanBoost:true} && Works.Local(Owner,c,1.5f);
         Find.Targeter.BeginTargeting(new TargetingParameters{canTargetBuildings=true,validator=t=>Valid(t.Thing as VexCocoon)},t=>{if(t.Thing is VexCocoon c && Valid(c)){c.Boost();energy-=50;catalystReady=Now+30000;}});},"TransferPower");

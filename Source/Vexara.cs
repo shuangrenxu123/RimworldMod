@@ -48,12 +48,18 @@ public sealed class EmpBand
 
 public sealed class VexRules : Def
 {
-    public int empCooldown;
+    public int empCooldown, slowHours, haltHours, sleepHours, recoveryHours;
+    public float fullShieldSize;
+    public StatDef penetrationStat;
+    internal int SupplyTier(int hours)=>hours>=sleepHours?4:hours>=haltHours?3:hours>=slowHours?2:hours>0?1:0;
     public List<EmpBand> bands;
     public List<float> appearanceThresholds;
     public override IEnumerable<string> ConfigErrors()
     {
         foreach (var error in base.ConfigErrors()) yield return error;
+        if (penetrationStat==null) yield return "Missing melee penetration stat";
+        if (slowHours<=0 || haltHours<=slowHours || sleepHours<=haltHours || recoveryHours<=0 || fullShieldSize<=0)
+            yield return "Invalid supply thresholds or shield scaling";
         if (empCooldown <= 0 || bands == null || bands.Count == 0 || bands[0].threshold != 0 ||
             appearanceThresholds == null || appearanceThresholds.Count == 0 || appearanceThresholds[0] != 0)
         {
