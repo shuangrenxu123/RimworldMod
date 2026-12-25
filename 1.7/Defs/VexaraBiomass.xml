@@ -4,12 +4,12 @@
     <defName>NullIE_Vex_Research</defName>
     <label>维克萨</label>
     <generalTitle>维克萨共生技术</generalTitle>
-    <generalDescription>研究虫群如何利用工业材料维持机械组织。</generalDescription>
+    <generalDescription>从精炼机械生质开始，研究维克萨如何在废弃机体内筑巢、培育共生体，并把前代的战斗记忆传给新宿主。</generalDescription>
   </ResearchTabDef>
   <ResearchProjectDef>
     <defName>NullIE_Vex_Symbiosis</defName>
     <label>维克萨共生学</label>
-    <description>在生物燃料精炼厂将钢铁或塑钢加工成机械生质。维克萨用这种富含金属微粒的胶质连接甲壳与机械结构。</description>
+    <description>维克萨的甲壳与金属关节之间总有一层黏稠的胶质。模仿这种组织，在生物燃料精炼厂用 10 份钢铁精炼 2 份机械生质，或用 10 份塑钢精炼 8 份。即使没有机械残骸，也能为第一座巢备料。</description>
     <tab>NullIE_Vex_Research</tab>
     <baseCost>800</baseCost>
     <techLevel>Industrial</techLevel>
@@ -23,7 +23,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_IndustrialConversion</defName>
     <label>工业生质转化</label>
-    <description>在生物燃料精炼厂拆散工业零部件或高级零部件，将其中的精密结构转化为机械生质。此过程不可逆。</description>
+    <description>将零部件中的细密金属结构分散到胶质里。生物燃料精炼厂可把 1 个工业零部件转化为 5 份机械生质，或把 1 个高级零部件转化为 20 份。转化不可逆，请为寄生和改造留足零件。</description>
     <tab>NullIE_Vex_Research</tab>
     <baseCost>600</baseCost>
     <techLevel>Industrial</techLevel>
@@ -35,7 +35,7 @@
   <ThingDef ParentName="ResourceBase">
     <defName>NullIE_Vex_Biomass</defName>
     <label>机械生质</label>
-    <description>裹着金属微粒的暗红胶质。维克萨用它填补机械关节与活组织之间的空隙。不能食用。</description>
+    <description>包裹着金属微粒的黏稠胶质。维克萨用它把神经末梢接到机械关节上。可由生物燃料精炼厂精炼，也可在机械分解巢消化残骸取得。不可食用。\n\n补给和维修要把生质装入同一地图的共生巢。寄生和器官移植则要把散装生质放在对应设施八格内。磁轨棘塔另有自己的弹仓。</description>
     <graphicData>
       <texPath>NullIE/Vexara/Item/Biomass</texPath>
       <graphicClass>Graphic_Single</graphicClass>

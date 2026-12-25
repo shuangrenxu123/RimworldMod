@@ -2,7 +2,7 @@
 <Defs>
   <ResearchProjectDef>
     <defName>NullIE_Vex_FirstSymbiosis</defName><label>原初共生技术</label>
-    <description>分析原初机巢毁灭时留下的唯一核心，解读组装臂、神经束与宿主的共同信号。</description>
+    <description>在研究台分析原初共生核心后，解读那座古老厂房至今仍在发送的指令。解锁原初神经中枢。分析不会损坏核心，建造中枢才会消耗它。</description>
     <tab>NullIE_Vex_Research</tab><techLevel>Industrial</techLevel><baseCost>2200</baseCost>
     <researchViewX>12</researchViewX><researchViewY>5</researchViewY><prerequisites><li>NullIE_Vex_AdvancedSymbiosis</li></prerequisites>
     <requiredAnalyzed><li>NullIE_Vex_FirstCore</li></requiredAnalyzed>
@@ -11,11 +11,11 @@
 
   <SitePartDef>
     <defName>NullIE_Vex_FactorySite</defName><label>失控的组装工厂</label>
-    <description>在十二天内派远行队前往旧厂房。清除守卫后，可派人操作生产线，在拆解、解析、限量重启和摧毁中选择一次。</description>
+    <description>一座废弃厂房又传出了冲压机的轰鸣声。装配臂还在工作，控制它们的却是穿过墙体的活神经。\n\n地点保留 12 天。派远行队清除守卫，再由殖民者处置组装线。拆解、解析、限量重启和摧毁只能选一项。</description>
     <workerClass>SitePartWorker</workerClass><siteTexture>World/WorldObjects/Sites/GenericSite</siteTexture>
     <expandingIconTexture>World/WorldObjects/Expanding/Sites/Outpost</expandingIconTexture>
     <approachOrderString>探索{0}</approachOrderString><approachingReportString>正前往{0}。</approachingReportString>
-    <arrivedLetter>在十二天内派远行队前往旧厂房。清除守卫后，可派人操作生产线，在拆解、解析、限量重启和摧毁中选择一次。</arrivedLetter><arrivedLetterDef>NeutralEvent</arrivedLetterDef><considerEnteringAsAttack>true</considerEnteringAsAttack>
+    <arrivedLetter>寄生组装线就在厂房中央。先清除厂区威胁，再派一名殖民者操作。若想回收材料，请避开生产线射击，并在附近留出堆放产物的空地。</arrivedLetter><arrivedLetterDef>NeutralEvent</arrivedLetterDef><considerEnteringAsAttack>true</considerEnteringAsAttack>
   </SitePartDef>
 
 
@@ -24,11 +24,11 @@
 
   <SitePartDef>
     <defName>NullIE_Vex_FirstSite</defName><label>原初机巢</label>
-    <description>坐标指向地下厂区。两翼分别供能和传导维修指令；摧毁两处器官后，中央主核心才会失去保护。</description>
+    <description>信号的源头是一座被维克萨组织贯穿的古老工厂。供能器官和维修神经节点分别占据厂房两翼。必须先摧毁这两处器官，才能伤到中央主核心。击破主核心只有一次取得原初共生核心的机会。</description>
     <workerClass>SitePartWorker</workerClass><siteTexture>World/WorldObjects/Sites/GenericSite</siteTexture>
     <expandingIconTexture>World/WorldObjects/Expanding/Sites/Outpost</expandingIconTexture>
     <approachOrderString>探索{0}</approachOrderString><approachingReportString>正前往{0}。</approachingReportString>
-    <arrivedLetter>坐标指向地下厂区。两翼分别供能和传导维修指令；摧毁两处器官后，中央主核心才会失去保护。</arrivedLetter><arrivedLetterDef>NeutralEvent</arrivedLetterDef><considerEnteringAsAttack>true</considerEnteringAsAttack>
+    <arrivedLetter>西侧供能器官会唤来增援，东侧神经节点会修补供能器官。只要其中一处还在运作，中央主核心就不会受伤。摧毁两翼后击破主核心，撤离前记得带走原初共生核心。</arrivedLetter><arrivedLetterDef>NeutralEvent</arrivedLetterDef><considerEnteringAsAttack>true</considerEnteringAsAttack>
   </SitePartDef>
 
 
@@ -37,11 +37,11 @@
 
   <SitePartDef>
     <defName>NullIE_Vex_GraveSite</defName><label>机械墓场</label>
-    <description>残骸正被虫群拆解。地点保留十二天；首次抵达每推迟两天，现场少一批废料，多一只重装守卫，最多三档。</description>
+    <description>扫描仪上，一批报废的机械体正缓缓向同一个方向移动。拾械工虫已经开始拆运残骸。\n\n地点保留 12 天。首次抵达前每过两天，虫群就会带走一批材料，留下另一只熔甲卫虫，最多变化三次。</description>
     <workerClass>SitePartWorker</workerClass><siteTexture>World/WorldObjects/Sites/GenericSite</siteTexture>
     <expandingIconTexture>World/WorldObjects/Expanding/Sites/Outpost</expandingIconTexture>
     <approachOrderString>探索{0}</approachOrderString><approachingReportString>正前往{0}。</approachingReportString>
-    <arrivedLetter>残骸正被虫群拆解。地点保留十二天；首次抵达每推迟两天，现场少一批废料，多一只重装守卫，最多三档。</arrivedLetter><arrivedLetterDef>NeutralEvent</arrivedLetterDef><considerEnteringAsAttack>true</considerEnteringAsAttack>
+    <arrivedLetter>地上到处是新鲜的拖痕，拾械工虫还在残骸间活动。留意守卫，带走尚未被虫群运走的材料。</arrivedLetter><arrivedLetterDef>NeutralEvent</arrivedLetterDef><considerEnteringAsAttack>true</considerEnteringAsAttack>
   </SitePartDef>
 
 
@@ -55,28 +55,28 @@
 
   <ThingDef ParentName="NullIE_Vex_FactoryPartBase">
     <defName>NullIE_Vex_Line</defName><label>寄生组装线</label>
-    <description>清场后派一名殖民者操作，选择如何处置这条生产线。</description>
+    <description>装配臂的控制线已经腐烂，缠在线缆上的神经束却还会对触碰作出反应。清场后派一名殖民者操作，只能选择一次。\n\n拆解可得 60 份钢铁；解析可得 4 个工业零部件和 12 份机械生质；重启后每小时生产 12 份机械生质，共三批。直接摧毁则没有回收物。</description>
     <graphicData><texPath>NullIE/Vexara/Building/Line</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(2.8,2.8)</drawSize></graphicData><size>(3,3)</size><statBases><MaxHitPoints>500</MaxHitPoints><Flammability>0</Flammability></statBases><thingClass>NullIE.VexFactoryMachine</thingClass><tickerType>Rare</tickerType><comps><li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>处置组装线</useLabel><useDuration>180</useDuration></li><li Class="CompProperties"><compClass>NullIE.VexOperateFactory</compClass></li></comps>
   </ThingDef>
 
 
   <ThingDef ParentName="NullIE_Vex_FactoryPartBase">
     <defName>NullIE_Vex_FirstBody</defName><label>原初机巢主核心</label>
-    <description>固定在厂房地基中的搏动核心。供能器官或神经节点仍在线时，主核心无法被击破。</description>
+    <description>整座厂房都随这团组织的搏动而震颤。两翼的供能器官和维修神经节点只要有一个仍在运作，主核心就能吸收全部伤害。摧毁两翼后再攻击这里，击破它可取得唯一的原初共生核心。</description>
     <graphicData><texPath>NullIE/Vexara/Building/FirstConfluence</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(3.4,3.4)</drawSize></graphicData><size>(3,3)</size><statBases><MaxHitPoints>1600</MaxHitPoints><Flammability>0</Flammability></statBases><thingClass>NullIE.VexFactoryMachine</thingClass><tickerType>Rare</tickerType>
   </ThingDef>
 
 
   <ThingDef ParentName="NullIE_Vex_FactoryPartBase">
     <defName>NullIE_Vex_Generator</defName><label>增援供能器官</label>
-    <description>它驱动侧翼孵化架。摧毁可永久切断本次交战的增援。</description>
+    <description>孵化架从这里抽取能量。只要它还在运作，每隔一小时就会放出两只锯刃猎虫，最多三批。摧毁它可切断后续增援，但还要摧毁维修神经节点才能攻击主核心。</description>
     <graphicData><texPath>NullIE/Vexara/Building/Generator</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(2,2)</drawSize></graphicData><size>(2,2)</size><statBases><MaxHitPoints>540</MaxHitPoints><Flammability>0</Flammability></statBases>
   </ThingDef>
 
 
   <ThingDef ParentName="NullIE_Vex_FactoryPartBase">
     <defName>NullIE_Vex_Link</defName><label>维修神经节点</label>
-    <description>每隔一段时间修补受损的供能器官，无法复活被毁器官。</description>
+    <description>一束神经越过厂房，反复向受损的供能器官发送修复指令。它能修补损伤，却无法重建已经摧毁的器官。即使增援已停，也要摧毁这个节点才能解除主核心的保护。</description>
     <graphicData><texPath>NullIE/Vexara/Building/FirstLink</texPath><graphicClass>Graphic_Single</graphicClass><drawSize>(2,2)</drawSize></graphicData><size>(2,2)</size><statBases><MaxHitPoints>360</MaxHitPoints><Flammability>0</Flammability></statBases>
   </ThingDef>
 
@@ -88,7 +88,7 @@
 
   <ThingDef ParentName="NullIE_Vex_FactoryItemBase">
     <defName>NullIE_Vex_FirstCore</defName><label>原初共生核心</label>
-    <description>整座厂房熄灭后留下的唯一活体核心。可由殖民者分析以开放原初共生技术；分析保留核心，不可用作普通女王信息核。</description>
+    <description>整座厂房沉寂后，这枚核心仍在重复发送同一组信号。派殖民者在研究台分析它，即可开展原初共生技术研究。分析耗时一小时，保留核心。\n\n它是建造原初神经中枢的唯一材料来源，不能代替女王的信息核。建造后拆除中枢也无法取回。</description>
     <graphicData><texPath>NullIE/Vexara/Item/FirstHeart</texPath><graphicClass>Graphic_Single</graphicClass></graphicData><comps>
       <li Class="CompProperties_CompAnalyzableUnlockResearch">
         <analysisID>1847210573</analysisID><requiresMechanitor>false</requiresMechanitor><analysisDurationHours>1</analysisDurationHours><destroyedOnAnalyzed>false</destroyedOnAnalyzed>
@@ -102,14 +102,14 @@
 
   <ThingDef ParentName="NullIE_Vex_FactoryItemBase">
     <defName>NullIE_Vex_FactoryLocator</defName><label>原初坐标译码器</label>
-    <description>从普通维克萨女王信息核中提取的坐标。由殖民者启用，成功建立原初机巢地点后消耗。</description>
+    <description>一枚从维克萨信息核中分离出来的译码器。不同女王的信号最终都指向同一座工厂。完成高级共生研究后，让殖民者启用它；只有成功定位原初机巢时才会消耗。无法重复定位已经摧毁的机巢。</description>
     <graphicData><texPath>NullIE/Vexara/Item/FactoryLocator</texPath><graphicClass>Graphic_Single</graphicClass></graphicData><comps><li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>追踪原初坐标</useLabel><useDuration>180</useDuration></li><li Class="CompProperties"><compClass>NullIE.VexFactoryLocator</compClass></li></comps>
   </ThingDef>
 
 
   <RecipeDef>
     <defName>NullIE_Vex_DecodeFactory</defName><label>译出零号工厂坐标</label>
-    <description>在机械加工台解读一枚普通维克萨信息核，制成坐标译码器。</description>
+    <description>在机械加工台消耗一枚维克萨信息核，制成原初坐标译码器。制作完成后还需由殖民者启用，才能在世界地图上定位原初机巢。</description>
     <jobString>正在解读零号工厂坐标。</jobString><workAmount>1200</workAmount><researchPrerequisite>NullIE_Vex_AdvancedSymbiosis</researchPrerequisite>
     <ingredients><li><filter><thingDefs><li>NullIE_Vex_Core</li></thingDefs></filter><count>1</count></li></ingredients><fixedIngredientFilter><thingDefs><li>NullIE_Vex_Core</li></thingDefs></fixedIngredientFilter>
     <products><NullIE_Vex_FactoryLocator>1</NullIE_Vex_FactoryLocator></products><recipeUsers><li>TableMachining</li></recipeUsers>

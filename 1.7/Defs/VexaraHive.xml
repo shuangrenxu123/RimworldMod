@@ -3,7 +3,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Summoning</defName>
     <label>铸巢召唤</label>
-    <description>模拟地下装配厂的震动频率，引来铸巢女王及护卫。挑战无需信息核。</description>
+    <description>复现古老装配线上冲压机的震动节律。建造并启动一次性铸巢召唤器，引来女王和护卫。无需预先持有信息核，适合取得第一枚核。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>900</baseCost>
@@ -17,7 +17,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_HiveTech</defName>
     <label>维克萨共生巢</label>
-    <description>以信息核建立共生巢、储备机械生质。可另用一枚信息核经致死手术孕育铸巢女王。</description>
+    <description>解读女王信息核里的育幼指令，建立能培育六种常规虫、储存机械生质的共生巢。另可消耗一枚信息核，在人体内孕育己方铸巢女王。孵化会杀死宿主。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>1400</baseCost>
@@ -31,7 +31,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Nursing</defName>
     <label>蚀机幼虫培育</label>
-    <description>消耗巢内储备单独培育永久蚀机幼虫。幼虫不随整巢换种，寄生用途将在后续开放。</description>
+    <description>在共生巢中单独培育蚀机幼虫，每只消耗 10 份巢内机械生质，耗时半天。它不会随整巢换种或自动补员。研究对应的寄生技术后，可在机械分解巢消耗一只幼虫重构宿主。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>600</baseCost>
@@ -44,7 +44,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_RailTech</defName>
     <label>磁轨棘塔</label>
-    <description>以固定电源驱动发射器，用机械生质压制高穿甲骨刺。</description>
+    <description>将信息核接入固定炮座，用机械生质压制致密骨刺。解锁需要供电和独立装填的磁轨棘塔，适合守卫开阔射界。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>1200</baseCost>
@@ -58,7 +58,7 @@
   <ThingDef ParentName="VFEI2_BuildingInsectoidBase">
     <defName>NullIE_Vex_WildHive</defName>
     <label>野生维克萨巢</label>
-    <description>层叠钢片下传来齿轮啮合声。惊动巢体会招来机械化虫群。</description>
+    <description>钢片之间渗出的虫胶还带着余温。每当巢壁收缩，深处就传来齿轮啮合声。惊动这座野巢会招来维克萨虫群。</description>
     <thingClass>Hive</thingClass>
     <graphicData>
       <texPath>NullIE/Vexara/Building/WildHive</texPath>
@@ -135,7 +135,7 @@
   <ThingDef ParentName="VFEI2_BuildingInsectoidBase">
     <defName>NullIE_Vex_ColonyHive</defName>
     <label>维克萨共生巢</label>
-    <description>每座巢一次养殖一种常规虫。切换会使原有巢虫结茧换种。机械生质用于独立培育及女王支援，特殊培育不参与补员。</description>
+    <description>巢内的神经束把育幼室连成一体。每座巢同时只养一种常规虫；换种时，在册巢虫会一同结茧转化。蚀机幼虫和蓄能虫另行培育，不随巢换种或补员。\n\n基础负载容量为 8，可用维克萨信息核扩巢。巢内最多储存 100 份机械生质，供独立培育、同图维护、维修和女王支援使用。</description>
     <thingClass>VFEInsectoids.ArtificialHive</thingClass>
     <graphicData>
       <texPath>NullIE/Vexara/Building/ColonyHive</texPath>
@@ -289,7 +289,7 @@
   <ThingDef ParentName="VFEI2_PherocoreBase">
     <defName>NullIE_Vex_Core</defName>
     <label>维克萨信息核</label>
-    <description>击败铸巢女王获得。每枚只能用于建巢、扩巢、建塔或致死孕育中的一项。</description>
+    <description>铸巢女王体内的气味腺包住了一枚仍在发信的存储器。击败召唤来的女王可以取得信息核，己方培育的女王死亡时不会返还。\n\n每枚只能用一次：建立或扩建共生巢、建造磁轨棘塔、用机械蜈蚣残骸重构女王、植入人体孕育女王，或制成原初坐标译码器。人体孕育会在孵化时杀死宿主。</description>
     <graphicData>
       <texPath>NullIE/Vexara/Item/Core</texPath>
     </graphicData>
@@ -310,7 +310,7 @@
   <ThingDef ParentName="VFEI2_ThumperBase">
     <defName>NullIE_Vex_Caller</defName>
     <label>铸巢召唤器</label>
-    <description>一次性震动装置，召来一只铸巢女王及护卫。后续挑战将出现更强的护卫。</description>
+    <description>沉重的撞锤向地下传出装配厂开工的信号。启动后会引来一只铸巢女王和她的护卫，击败女王可取得维克萨信息核。召唤器只能使用一次，重复挑战时护卫会更强。</description>
     <graphicData>
       <texPath>NullIE/Vexara/Building/CallerBase</texPath>
     </graphicData>
@@ -416,6 +416,7 @@
   <VFEInsectoids.InsectGenelineDef>
     <defName>NullIE_Vex_Geneline</defName>
     <label>维克萨种系</label>
+    <description>维克萨把战场上的机械残骸当作育幼室。工虫搬回废甲，幼虫则钻进失去动力的机壳，让原本的武器重新活动。共生体由虫巢供养，依靠共生网络维持联系，机械化越深，越要提防电磁脉冲。</description>
     <hive>NullIE_Vex_WildHive</hive>
     <spawnWeight>0.025</spawnWeight>
     <boss>NullIE_Vex_Challenger</boss>
@@ -438,7 +439,7 @@
   <RecipeDef ParentName="SurgeryFlesh">
     <defName>NullIE_Vex_ImplantCore</defName>
     <label>植入维克萨信息核（宿主将死亡）</label>
-    <description>植入一枚维克萨信息核，孕育玩家所属的铸巢女王。成熟会杀死宿主，养殖女王死亡不返还信息核。</description>
+    <description>消耗一枚维克萨信息核，在人体内孕育一只归属殖民地的铸巢女王。胚胎越接近成熟，宿主越痛苦，消耗的食物也越多。孵化必定杀死宿主；这只女王死后不会留下信息核。</description>
     <workerClass>Recipe_AddHediff</workerClass>
     <addsHediff>NullIE_Vex_Brood</addsHediff>
     <recipeUsers>
@@ -470,7 +471,7 @@
   <HediffDef ParentName="InfectionBase">
     <defName>NullIE_Vex_Brood</defName>
     <label>铸巢女王胚胎</label>
-    <description>信息核正在宿主体内发育。最终孵化将杀死宿主，诞生一只归属于玩家的维克萨女王。</description>
+    <description>信息核已在宿主体内扎根。幼体正从宿主摄取营养，为化蛹积蓄能量。随着胚胎长大，疼痛和饥饿感会加重。孵化时宿主会死亡，破蛹的铸巢女王将归属殖民地。</description>
     <initialSeverity>0.01</initialSeverity>
     <makesSickThought>true</makesSickThought>
     <lethalSeverity>1</lethalSeverity>

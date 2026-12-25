@@ -122,11 +122,11 @@ public sealed class VexProcessor : Building
     {
         foreach(var g in base.GetGizmos())yield return g;
         if(!Works.Owned(this))yield break;
-        yield return Works.Button("处理机械遗骸","指定已解禁的机械尸体，由拾械工虫搬回。寄生需附近有永久幼虫和材料。",()=>Find.Targeter.BeginTargeting(new TargetingParameters{canTargetPawns=false,canTargetCorpses=true,onlyTargetCorpses=true,canTargetMechs=true,canTargetItems=true,mapObjectTargetsMustBeAutoAttackable=false,validator=t=>t.Thing is Corpse},t=>Choose(t.Thing as Corpse)),"Digest");
+        yield return Works.Button("处理机械遗骸","指定已解禁、未被占用的机械遗骸，由成年拾械工虫搬回。消化、提取或寄生都会永久消耗遗骸。\n提取和寄生要求完整度至少 30%。寄生还需八格内的永久蚀机幼虫、散装材料、可用负载和巢旁空位。",()=>Find.Targeter.BeginTargeting(new TargetingParameters{canTargetPawns=false,canTargetCorpses=true,onlyTargetCorpses=true,canTargetMechs=true,canTargetItems=true,mapObjectTargetsMustBeAutoAttackable=false,validator=t=>t.Thing is Corpse},t=>Choose(t.Thing as Corpse)),"Digest");
         foreach(var r in VexRoute.All.Where(r=>r.host==null && r.research.IsFinished))
-            yield return Works.Button("培育"+r.output.label,Describe(r,.7f,false),()=>Start(null,r,VexMode.Incubate,false),"Infest");
+            yield return Works.Button("培育"+r.output.label,Describe(r,.7f,false)+"\n无需遗骸。由成年拾械工虫操作，在分解巢八格内备好永久蚀机幼虫和散装材料。",()=>Start(null,r,VexMode.Incubate,false),"Infest");
     }
-    static string Describe(VexRoute r,float integrity,bool marked){var q=VexRoute.Quote(r.biomass,r.days,integrity,marked);return $"{r.output.label}：{q.price} 生质，{r.components} 工业件，{r.advanced} 高级件，{(r.requiresCore?"1 信息核，":"")}1 幼虫，负载 {r.load}，{q.time/60000f:0.##} 天";}
+    static string Describe(VexRoute r,float integrity,bool marked){var q=VexRoute.Quote(r.biomass,r.days,integrity,marked);return $"{r.output.label}：{q.price} 生质，{r.components} 工业件，{r.advanced} 高级件，{(r.requiresCore?"1 信息核，":"")}1 蚀机幼虫，负载 {r.load}，{q.time/60000f:0.##} 天";}
     void Choose(Corpse c)
     {
         bool mine=c?.InnerPawn?.Faction==Faction.OfPlayer;
@@ -139,7 +139,10 @@ public sealed class VexProcessor : Building
             if(r.standard){Add($"消化（完整度 {hp:P0}，{Yield(r,hp)} 生质）",VexMode.Digest);if(hp>=.3f && VexDefs.NullIE_Vex_Analysis.IsFinished)Add("精密提取结构样本（无生质）",VexMode.Extract);}
             if(hp>=.3f && r.research.IsFinished)Add(Describe(r,hp,c.InnerPawn.health.hediffSet.HasHediff(VexDefs.NullIE_Vex_Marked)),VexMode.Incubate);
         }
-        if(options.Count>0)Find.WindowStack.Add(new FloatMenu(options));else Works.Warn("未登记此宿主。");
+        if(options.Count>0)Find.WindowStack.Add(new FloatMenu(options));
+        else if(!VexRoute.All.Any(x=>x.host==c.InnerPawn.def))Works.Warn("没有适用于这种机械体的处理方式，遗骸已保留。");
+        else if(hp<.3f)Works.Warn("遗骸完整度不足 30%，无法提取样本或寄生。");
+        else Works.Warn("尚未解锁该型号的寄生研究，遗骸已保留。");
     }
     int Yield(VexRoute r,float hp)=>r.low+(int)((r.high-r.low)*hp)+(Works.Boost(this)?1:0);
     void Start(Corpse c,VexRoute r,VexMode mode,bool mine)
@@ -150,7 +153,15 @@ public sealed class VexProcessor : Building
         Pawn larva=null;
         if(mode==VexMode.Incubate){
             larva=Map.listerThings.ThingsOfDef(VexDefs.NullIE_Vex_Larva).OfType<Pawn>().FirstOrDefault(p=>ValidLarva(p,null));
-            if(larva==null || !Ready(r,c,false)){Works.Warn("检查八格内的永久幼虫、解禁散装材料、负载与巢旁空位。");return;}
+            if(larva==null){Works.Warn("分解巢八格内需要一只成年、未征召的永久蚀机幼虫。请确认它清醒、可达且未被占用。");return;}
+            if(!Ready(r,c,false)){
+                if(!r.research.IsFinished)Works.Warn("需要研究："+r.research.LabelCap);
+                else if(!Works.Net.Allows(r.load))Works.Warn($"共生负载不足：已用 {Works.Net.Load}/{Works.Net.Capacity}，本次还需 {r.load}。请先扩容。");
+                else if(!Works.Spot(this).IsValid)Works.Warn("请在机械分解巢旁清出一格可见、可站立且未被预留的空地供结茧。");
+                else if(c!=null && Works.Integrity(c)<.3f)Works.Warn("遗骸完整度不足 30%，无法寄生。");
+                else Works.Warn("请将材料放在分解巢八格内可见、可达的地面上，解除禁用和预留。巢内储备不能代替散装材料。\n"+Describe(r,c==null?.7f:Works.Integrity(c),c!=null && c.InnerPawn.health.hediffSet.HasHediff(VexDefs.NullIE_Vex_Marked)));
+                return;
+            }
         }
         var j=JobMaker.MakeJob(VexDefs.NullIE_Vex_Deliver,this,c,larva);j.count=1;
         j.thingDefToCarry=r.output.race;

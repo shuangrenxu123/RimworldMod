@@ -104,8 +104,13 @@ public sealed class VexCocoon : Building
     public override IEnumerable<Gizmo> GetGizmos(){foreach(var g in base.GetGizmos())yield return g;
         if(!Works.Owned(this))yield break;
         yield return Works.Button(paused?"恢复孵化":"暂停孵化","暂停仍占用负载。",()=>paused=!paused,paused?"Restart":"Stalled");
-        if(!Bound)yield return Works.Button("重新连接","连接十二格内的机械分解巢。",()=>Find.Targeter.BeginTargeting(new TargetingParameters{canTargetBuildings=true,validator=t=>t.Thing is VexProcessor s && Works.Owned(s) && Works.Local(this,s,12)},t=>nest=t.Thing as VexProcessor),"Load");}
-    public override string GetInspectString(){var f=progress/(float)Math.Max(1,total);var state=!Bound?"等待连接":paused?"暂停":f>=1?"等待空位":f>=.8f?"复苏":f>=.6f?"重构":f>=.4f?"连接":f>=.2f?"侵蚀":"植入";return (base.GetInspectString()+$"\n{route?.output.label}：{state} {f:P1}　催化 {catalysts}/3　负载 {Load}").Trim();}
+        if(!Bound)yield return Works.Button("重新连接","选择十二格内可见的己方机械分解巢。保留原有进度，已暂停的茧仍需手动恢复。",()=>Find.Targeter.BeginTargeting(new TargetingParameters{canTargetBuildings=true,validator=t=>t.Thing is VexProcessor s && Works.Owned(s) && Works.Local(this,s,12)},t=>nest=t.Thing as VexProcessor),"Load");}
+    public override string GetInspectString(){
+        var f=progress/(float)Math.Max(1,total);
+        var state=!Bound?"等待连接":paused?"暂停":f>=1?"等待空位":f>=.8f?"复苏":f>=.6f?"重构":f>=.4f?"连接":f>=.2f?"侵蚀":"植入";
+        var hint=!Bound?"请重新连接十二格内可见的机械分解巢。":paused?"已暂停，仍占用负载。":f>=1?"请清出相邻、可见且无火的落脚点。":"剩余时间："+(total-progress).ToStringTicksToPeriod();
+        return (base.GetInspectString()+$"\n{route?.output.label}：{state} {f:P1}\n护理 {nursed}/3　催化 {catalysts}/3　负载 {Load}\n{hint}").Trim();
+    }
 }
 
 public sealed partial class VexBody

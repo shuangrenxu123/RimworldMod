@@ -3,7 +3,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Blade</defName>
     <label>蚀刃共生体</label>
-    <description>蚀刃共生体，由永久蚀机幼虫重构。需要共生网络负载及机械生质维护。</description>
+    <description>机械飞螳的双镰还在，肩窝里却塞满了绷紧的虫筋。蚀机幼虫沿着断裂的传动轴长入两臂，如今只要肌束收缩，镰刃就会猛地合拢。\n\n蚀刃共生体能迅速贴近射手，用双镰切开护甲。它占用 2 点共生负载，需由共生巢供应机械生质。</description>
     <statBases>
       <MoveSpeed>5.1</MoveSpeed>
       <MarketValue>625</MarketValue>
@@ -96,6 +96,7 @@
   <ThingDef ParentName="BaseBullet">
     <defName>NullIE_Vex_LanceShot</defName>
     <label>蚀矛共生体弹丸</label>
+    <description>蚀矛共生体的线圈射出的高能弹丸。狭窄的弹头能把冲击集中在装甲的一点上。</description>
     <graphicData>
       <texPath>NullIE/Vexara/Projectile/Lance</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -110,7 +111,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Lance</defName>
     <label>蚀矛共生体</label>
-    <description>蚀矛共生体，由永久蚀机幼虫重构。需要共生网络负载及机械生质维护。</description>
+    <description>蚀机幼虫把机械静螳残留的电荷线圈接入体内的循环系统。每次开火，背后的冷却囊都会随滚热的体液涌入而鼓起。\n\n它的单发射击足以威胁重甲目标，但瞄准和散热都要花时间，最好有同伴拦住近敌。维持它需要 3 点共生负载和持续的机械生质供应。</description>
     <statBases>
       <MoveSpeed>4.2</MoveSpeed>
       <MarketValue>800</MarketValue>
@@ -221,6 +222,7 @@
   <ThingDef ParentName="BaseBullet">
     <defName>NullIE_Vex_PikeShot</defName>
     <label>蚀针共生体弹丸</label>
+    <description>蚀针共生体从细长的针管中射出的硬质长针。针身纤细，能飞出很远。</description>
     <graphicData>
       <texPath>NullIE/Vexara/Projectile/Pike</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -235,7 +237,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Pike</defName>
     <label>蚀针共生体</label>
-    <description>蚀针共生体，由永久蚀机幼虫重构。需要共生网络负载及机械生质维护。</description>
+    <description>蚀机幼虫占据机械蝎蝽的残骸后，会在针枪两侧长出两束肌腱。两束肌腱轮流收紧，细长的枪管便能稳稳指向远处的目标。\n\n它的射程很远，但每次只能射出一枚长针，近战时几乎无力自保。它占用 2 点共生负载，靠机械生质维持枪架和关节。</description>
     <statBases>
       <MoveSpeed>3.1</MoveSpeed>
       <MarketValue>475</MarketValue>
@@ -346,6 +348,7 @@
   <ThingDef ParentName="BaseBullet">
     <defName>NullIE_Vex_BlasterShot</defName>
     <label>蚀甲共生体·重炮弹丸</label>
+    <description>蚀甲共生体用电荷冲击炮发射的重弹。厚实的弹芯适合击穿装甲。</description>
     <graphicData>
       <texPath>NullIE/Vexara/Projectile/Blaster</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -360,7 +363,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Blaster</defName>
     <label>蚀甲共生体·重炮</label>
-    <description>蚀甲共生体·重炮，由永久蚀机幼虫重构。需要共生网络负载及机械生质维护。</description>
+    <description>蚀机幼虫在机械冲击蜈蚣的环甲间扎根，粗大的神经束把头端的电荷冲击炮和尾部的储能囊连在一起。\n\n重炮每轮连射八发，能穿透厚甲。沉重的身躯转移起来很慢，应事先为它留好射界。它占用 7 点共生负载，需要机械生质维护。</description>
     <statBases>
       <MoveSpeed>2.2</MoveSpeed>
       <MarketValue>1700</MarketValue>
@@ -481,6 +484,7 @@
   <ThingDef ParentName="BaseBullet">
     <defName>NullIE_Vex_BurnerShot</defName>
     <label>蚀甲共生体·燃烧弹丸</label>
+    <description>一团由蚀甲共生体喷出的炽热分泌物，命中时造成火焰伤害。</description>
     <graphicData>
       <texPath>NullIE/Vexara/Projectile/Burner</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -495,6 +499,7 @@
   <ThingDef ParentName="BaseBullet">
     <defName>NullIE_Vex_IncendiaryShell</defName>
     <label>蚀甲共生体·燃烧榴弹</label>
+    <description>落地后炸开，向周围喷洒燃烧的分泌物。</description>
     <graphicData>
       <texPath>NullIE/Vexara/Projectile/Burner</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -512,7 +517,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Burner</defName>
     <label>蚀甲共生体·燃烧</label>
-    <description>蚀甲共生体·燃烧，由永久蚀机幼虫重构。需要共生网络负载及机械生质维护。</description>
+    <description>机械狱火蜈蚣的隔热板下垂着一只硕大的软囊。寄生的蚀机幼虫在囊中积存易燃分泌物，再靠肌肉收缩把它们挤进宿主的点火装置。\n\n这种共生体每轮发射一枚燃烧榴弹，射程比重炮型短。开火前要让友军避开弹道和落点附近 1.5 格的爆炸范围。它占用 7 点共生负载，需定期补充机械生质。</description>
     <statBases>
       <MoveSpeed>2.2</MoveSpeed>
       <MarketValue>1700</MarketValue>
@@ -630,6 +635,7 @@
   <ThingDef ParentName="BaseBullet">
     <defName>NullIE_Vex_GunnerShot</defName>
     <label>蚀甲共生体·机枪弹丸</label>
+    <description>蚀甲共生体的速射机枪抛出的轻弹。单发穿甲能力有限。</description>
     <graphicData>
       <texPath>NullIE/Vexara/Projectile/Gunner</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -644,7 +650,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Gunner</defName>
     <label>蚀甲共生体·机枪</label>
-    <description>蚀甲共生体·机枪，由永久蚀机幼虫重构。需要共生网络负载及机械生质维护。</description>
+    <description>蚀机幼虫沿机械速射蜈蚣的供弹槽长出一排短小的肌束。它们依次收缩，像一条活的传送带，把弹丸不断送进机枪。\n\n一次扫射能打出十八发轻弹，适合对付密集的轻装敌人。它行动迟缓，长期驻守需要 7 点共生负载和机械生质供应。</description>
     <statBases>
       <MoveSpeed>2.2</MoveSpeed>
       <MarketValue>1700</MarketValue>
@@ -765,7 +771,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Fabricator</defName>
     <label>万械母虫</label>
-    <description>万械母虫，由永久蚀机幼虫重构。需要共生网络负载及机械生质维护。</description>
+    <description>万械母虫用下颚的长钳固定零件，背上的装配臂则从两侧夹紧细小的接头。它虽有母虫之名，却不负责产卵。\n\n在机械分解巢用蚀机幼虫和材料单独培育，无需机械遗骸。让它留在设施十格内且视线畅通处，能让分解巢每次消化多产 1 份机械生质，也能加快改造蛹室的作业。多只母虫的效果不叠加。它占用 4 点共生负载，需机械生质维护。</description>
     <statBases>
       <MoveSpeed>2.6</MoveSpeed>
       <MarketValue>2000</MarketValue>
@@ -856,7 +862,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Dreadnought</defName>
     <label>铸骸巨虫</label>
-    <description>铸骸巨虫，由永久蚀机幼虫重构。需要共生网络负载及机械生质维护。</description>
+    <description>铸骸巨虫的骨架随虫体一同长成。共生巢的工虫把重甲一层层铸在骨架上，直到它能承受破城楔锤的反冲。\n\n在机械分解巢用蚀机幼虫和材料单独培育，无需机械遗骸。巨虫擅长摧毁工事，可额外消耗 5 份机械生质发动攻坚过载，短时加快移动与攻击。它占用 8 点共生负载，平时也需机械生质维护。</description>
     <statBases>
       <MoveSpeed>2.6</MoveSpeed>
       <MarketValue>3500</MarketValue>

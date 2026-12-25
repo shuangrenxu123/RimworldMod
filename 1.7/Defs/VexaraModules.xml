@@ -3,7 +3,7 @@
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_ModuleHydraulic</defName>
     <label>液压肌束</label>
-    <description>维克萨改造器官。部位损毁后停用，结构记录保留。</description>
+    <description>肢节内的液压腔随肌肉一起收缩，让每次扑击都更有力。近战伤害提高 15%，移动速度降低 5%。安装部位损毁后停用，结构记录保留。</description>
     <stages>
       <li>
         <statFactors>
@@ -34,7 +34,7 @@
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_ModuleBlade</defName>
     <label>切割肢</label>
-    <description>维克萨改造器官。部位损毁后停用，结构记录保留。</description>
+    <description>一排金属刃片嵌进了头部的钩爪。刃口更容易切开重甲，但抽回爪子需要更久。近战穿甲提高 8 个百分点，近战攻击间隔延长 10%。钩爪损毁后停用，结构记录保留。</description>
     <stages>
       <li>
         <statFactors>
@@ -65,7 +65,7 @@
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_ModulePlate</defName>
     <label>复合装甲</label>
-    <description>维克萨改造器官。部位损毁后停用，结构记录保留。</description>
+    <description>金属薄片与几丁质交错生长，分散落在鞘翅上的冲击。锐器护甲提高 20 个百分点，钝器护甲提高 10 个百分点，移动速度降低 12%。鞘翅损毁后停用，结构记录保留。</description>
     <stages>
       <li>
         <statFactors>
@@ -97,7 +97,7 @@
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_ModuleOptic</defName>
     <label>精密瞄准器</label>
-    <description>维克萨改造器官。部位损毁后停用，结构记录保留。</description>
+    <description>眼部透镜在射击前反复校准距离。射击精度系数提高 10%，瞄准时间延长 15%。适合有远程武器的个体，不能让近战虫获得射击能力。眼部损毁后停用，结构记录保留。</description>
     <stages>
       <li>
         <statFactors>
@@ -128,7 +128,7 @@
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_ModuleDrive</defName>
     <label>高速执行器</label>
-    <description>维克萨改造器官。部位损毁后停用，结构记录保留。</description>
+    <description>轻型传动杆取代了肢节上的一部分护板。移动速度提高 15%，锐器护甲降低 10 个百分点。与液压肌束占用同类部位，不能同时安装。安装部位损毁后停用，结构记录保留。</description>
     <stages>
       <li>
         <statFactors>
@@ -159,7 +159,7 @@
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_ModuleRepairSac</defName>
     <label>自修复微粒囊</label>
-    <description>维克萨改造器官。部位损毁后停用，结构记录保留。</description>
+    <description>胃旁的囊袋会在脱战一分钟后释放修复微粒。每次消耗同一地图共生巢内 1 份机械生质，修补一处非永久性外伤，最多恢复 10 点。不能再生断肢；严重超载或缺料会阻止修复。胃部损毁后停用，结构记录保留。</description>
     <stages>
       <li>
         <statOffsets>
@@ -187,7 +187,7 @@
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_ModuleNerve</defName>
     <label>冗余神经节</label>
-    <description>维克萨改造器官。部位损毁后停用，结构记录保留。</description>
+    <description>触须内多出一条备用神经通路。维克萨自身的电磁迟滞及伴随的眩晕时间缩短 40%，代价是平时移速降低 10%。不能免疫电磁脉冲。安装部位损毁后停用，结构记录保留。</description>
     <stages>
       <li>
         <statFactors>
@@ -218,7 +218,7 @@
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_ModuleShield</defName>
     <label>重型护盾器官</label>
-    <description>拦截远程伤害。体型达到 1.6 时容量为 100，较小个体按体型比例降低。护盾耗尽或遭受 EMP 后需要 30 秒重启。</description>
+    <description>前胸甲下的储能层能吸收远程伤害。体型达到 1.6 时容量为 100 点，较小个体按体型比例降低。超出余量的伤害仍会穿透。护盾耗尽或遭受电磁脉冲后需等待 30 秒才能再次拦截。不能挡住近战攻击，移动速度降低 15%。安装部位损毁后停用，结构记录保留。</description>
     <stages>
       <li>
         <statFactors>
@@ -249,7 +249,7 @@
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_ModuleProcessor</defName>
     <label>工业处理器</label>
-    <description>维克萨改造器官。部位损毁后停用，结构记录保留。</description>
+    <description>处理器接管了搬运交付和缝合时的重复动作。全局工作速度提高 20%，处理残骸与结构护理的操作时间也会缩短，近战伤害降低 10%。与超频处理器互斥。安装部位损毁后停用，结构记录保留。</description>
     <stages>
       <li>
         <statFactors>
@@ -281,7 +281,7 @@
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_ModuleOverclock</defName>
     <label>超频处理器</label>
-    <description>维克萨改造器官。部位损毁后停用，结构记录保留。</description>
+    <description>处理器缩短了两次攻击之间的信号间隔。近战攻击间隔和远程冷却均缩短 15%，但本族电磁迟滞及伴随的眩晕时间延长 50%。与工业处理器互斥。安装部位损毁后停用，结构记录保留。</description>
     <stages>
       <li>
         <statFactors>

@@ -3,7 +3,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Superheavy</defName>
     <label>超重型寄生</label>
-    <description>开放百夫长与战争女皇的寄生。</description>
+    <description>让蚀机幼虫的神经束穿过超重型机体的多层装甲，接通仍可使用的护盾发生器或组装舱。可在机械分解巢用百机长的遗骸培育蚀盾共生体，或用战争女皇的遗骸培育蚀巢共生体。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>2500</baseCost>
@@ -16,7 +16,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Shield</defName>
     <label>蚀盾共生体</label>
-    <description>蚀盾共生体，由永久蚀机幼虫重构。需要共生网络负载及机械生质维护。</description>
+    <description>百机长的炮塔已经沉寂，甲壳下的护盾发生器却还在工作。蚀机幼虫用一层层传导薄膜包住发生器，撑起一道随身移动的屏障。\n\n它能为半径 6 格内的同伴拦截来袭的地面射弹。护盾被击穿后需要重新充能，电磁脉冲也会使其暂时失效。它占用 10 点共生负载，需机械生质维护。</description>
     <statBases>
       <MoveSpeed>2.4</MoveSpeed>
       <MarketValue>2200</MarketValue>
@@ -120,7 +120,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Brood</defName>
     <label>蚀巢共生体</label>
-    <description>蚀巢共生体，由永久蚀机幼虫重构。需要共生网络负载及机械生质维护。</description>
+    <description>蚀机幼虫接管了战争女皇的组装舱。一旦舱壁收缩，舱内的夹臂就会把新生的虫筋压进一副轻型骨架，推出一只临时铸卫。\n\n每次组装额外消耗 8 份机械生质，间隔 45 秒。铸卫只能维持 90 秒，不会成为永久成员。蚀巢共生体本身占用 16 点共生负载，需持续供应机械生质。</description>
     <statBases>
       <MoveSpeed>2.1</MoveSpeed>
       <MarketValue>3000</MarketValue>

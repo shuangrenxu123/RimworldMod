@@ -3,7 +3,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_DroneSignal</defName>
     <label>无人机信标解码</label>
-    <description>通过结构档案囊消耗一枚无人机核心，定位普通组装工厂。</description>
+    <description>从无人机核心残留的信标记录中找出它曾经联系过的组装工厂。在己方定居点的结构档案囊启动追踪，成功定位后消耗一枚独立核心。此方法只能找到普通组装工厂，不能定位原初机巢。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>1100</baseCost>
@@ -18,7 +18,7 @@
     <label>追踪无人机核心</label>
     <research>NullIE_Vex_DroneSignal</research>
     <input>VQE_DroneCore</input>
-    <description>选择八格内可达、已解禁且未预留的对应物品。消耗一份，定位普通组装工厂。</description>
+    <description>在定居点内选择档案囊八格内可见、可达、已解禁且未预留的散放无人机核心。世界地图上已有普通组装工厂时不能再次追踪；成功定位后才消耗一枚核心。</description>
     <site>NullIE_Vex_FactorySite</site>
   </NullIE.VexExchange>
 </Defs>

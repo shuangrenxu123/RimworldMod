@@ -3,7 +3,7 @@
   <ThingDef ParentName="NullIE_Vex_Native" MayRequire="Ludeon.RimWorld.Biotech">
     <defName>NullIE_Vex_Spark</defName>
     <label>闪锥共生体</label>
-    <description>自爆机构已拆除，改为高速冲刺近战。</description>
+    <description>闪击机的自爆机构已经拆除。蚀机幼虫蜷在扁平的底盘内，用两柄短镰代替了炸药。\n\n追击 3 至 12 格外的敌人时，闪锥能自动冲刺，贴身挥镰。冲刺结束后关节会过热，暂时拖慢脚步；受到电磁干扰也会打断冲刺。</description>
     <statBases>
       <MoveSpeed>5.6</MoveSpeed>
       <MarketValue>600</MarketValue>
@@ -103,7 +103,7 @@
   <ThingDef ParentName="NullIE_Vex_Native" MayRequire="Ludeon.RimWorld.Biotech">
     <defName>NullIE_Vex_Marshal</defName>
     <label>督铸共生体</label>
-    <description>重炮支援并消耗生质部署限时铸卫，不复制复活或指挥权限。</description>
+    <description>憎恶骇蜂的四片翼刃下悬着分瓣的组装囊。督铸能以重炮六连射支援虫群，但它既不能复活机械体，也没有原机的指挥权限。\n\n手动消耗共生巢内 8 份机械生质，可在身旁组装一只临时铸卫。铸卫在 90 秒后解体，两次组装至少间隔 45 秒。</description>
     <statBases>
       <MoveSpeed>2.9</MoveSpeed>
       <MarketValue>3250</MarketValue>
@@ -214,7 +214,7 @@
   <ResearchProjectDef MayRequire="Ludeon.RimWorld.Biotech">
     <defName>NullIE_Vex_ExoticCommand</defName>
     <label>异种指挥重构</label>
-    <description>以高阶指挥机为宿主，重构可部署临时铸卫的督铸共生体。</description>
+    <description>将憎恶骇蜂的指挥结构改造成活体组装囊。可在机械分解巢用它的遗骸重构督铸共生体。督铸消耗机械生质部署临时铸卫，不能接管或复活其他机械体。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>2100</baseCost>

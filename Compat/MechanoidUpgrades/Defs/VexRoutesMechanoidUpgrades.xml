@@ -3,7 +3,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Reverse</defName>
     <label>拆离模块解析</label>
-    <description>在结构档案囊解析独立的 A 级维修或近战模块，不处理带件整机。</description>
+    <description>结构档案囊能够从拆下的 A 级维修模块或近战模块中读出工作时的脉冲规律。分别解析后，可在改造蛹室安装自补网膜或扭矩肌腱。\n\n每种样本只需归档一次。请先拆下模块，档案囊不能处理仍装着模块的整机。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>1300</baseCost>
@@ -18,19 +18,19 @@
     <label>解析 A 级维修模块</label>
     <research>NullIE_Vex_Reverse</research>
     <input>MU_Module_Repair_A</input>
-    <description>选择八格内可达、已解禁且未预留的对应物品。消耗一份，永久归档结构样本。</description>
+    <description>消耗一个已拆下的 A 级维修模块，永久归档自补网膜所需的结构样本。请选择档案囊八格内可见、可达、已解禁且未预留的散放模块。</description>
   </NullIE.VexExchange>
   <NullIE.VexExchange>
     <defName>NullIE_Vex_DecodeMelee</defName>
     <label>解析 A 级近战模块</label>
     <research>NullIE_Vex_Reverse</research>
     <input>MU_Module_Melee_A</input>
-    <description>选择八格内可达、已解禁且未预留的对应物品。消耗一份，永久归档结构样本。</description>
+    <description>消耗一个已拆下的 A 级近战模块，永久归档扭矩肌腱所需的结构样本。请选择档案囊八格内可见、可达、已解禁且未预留的散放模块。</description>
   </NullIE.VexExchange>
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_RepairMesh</defName>
     <label>自补网膜</label>
-    <description>脱战后使用共生巢生质修补伤口，热甲提高 10%。</description>
+    <description>一层耐热网膜从胃部向外延伸，将机械生质送到受损的外壳。热能护甲乘以 1.10。\n\n脱战满一分钟后，宿主可自动消耗共生巢内 1 份机械生质，修补一处非永久性外伤，最多恢复 10 点。不能再生缺失部位，网络严重超载时暂停修补。</description>
     <stages>
       <li>
         <statFactors>
@@ -58,7 +58,7 @@
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_Torque</defName>
     <label>扭矩肌腱</label>
-    <description>近战伤害提高 18%。</description>
+    <description>缠绕在颚部关节上的肌腱会在咬合前绷紧，把传动轴的扭力集中到刃口。近战伤害提高 18%，不增强远程武器。</description>
     <stages>
       <li>
         <statFactors>

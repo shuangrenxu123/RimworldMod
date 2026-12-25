@@ -3,7 +3,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Salvage</defName>
     <label>外派机械识别</label>
-    <description>仅处理登记的敌对外乡人和海盗机械遗骸，不开放中立或任务单位。</description>
+    <description>辨认敌对外乡人和海盗使用的机械体。机械分解巢可处理已识别派系自有的机械飞螳和机械蝎蝽遗骸，也能处理部分海盗派系的机械速射蜈蚣。\n\n中立或受任务保护的单位仍不能处理。若要寄生，还须研究相应型号的寄生技术。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>650</baseCost>

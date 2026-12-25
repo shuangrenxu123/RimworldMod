@@ -3,7 +3,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Exotic</defName>
     <label>异种机械寄生</label>
-    <description>开放短刃和浮棘两种异种共生体。</description>
+    <description>让蚀机幼虫识别机械剐蛛的镰刃关节和机械圣环的棘座。可在机械分解巢将两种遗骸分别重构为擅长贴身切割的短刃共生体和提供中距离火力的浮棘共生体。\n\n新虫由共生巢供养。宿主原有的装备、控制关系和死亡效果不会随之恢复。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>1200</baseCost>
@@ -17,7 +17,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_ExoticHeavy</defName>
     <label>异种重型机械寄生</label>
-    <description>重构重炮、燃烧与攻坚类异种机械。</description>
+    <description>在重型机架的承力处培育肌束，让虫体能承受重炮的后坐力和破墙时的冲击。\n\n开放五种重构：机械巨灵变为巨铳，机械蟹蛛变为穴锤，机械霜甲变为垒甲，机械灼螨变为灼喉，机械破城重甲变为裂阵。每具遗骸只保留对应的战斗结构，不继承原机的装备、控制关系或死亡效果。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>1800</baseCost>
@@ -31,7 +31,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_ExoticOrgan</defName>
     <label>异种机械器官解析</label>
-    <description>用精密提取的异种结构安装浮棘瞄准簇和层叠甲壳。</description>
+    <description>研究如何把机械圣环的瞄准结构接入虫眼，并让机械霜甲的叠层护板随鞘翅开合。\n\n在机械分解巢对相应遗骸进行精密提取，取得样本后可在改造蛹室安装浮棘瞄准簇或层叠甲壳。提取会耗尽遗骸，不产机械生质。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>1300</baseCost>
@@ -45,7 +45,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Fang</defName>
     <label>短刃共生体</label>
-    <description>快速接敌的轻型近战虫。 只继承重构后的结构，不继承原机装备、控制关系或死亡效果。</description>
+    <description>机械剐蛛的机架被维克萨压得很低，两柄短镰贴着头颊向前探出。它只要一扭头，就能让两道刃口从猎物身侧擦过。\n\n短刃跑得快，适合绕过前排，缠住落单的射手。轻薄的腹甲经不起持续打击，最好别让它独自守住缺口。</description>
     <statBases>
       <MoveSpeed>5.3</MoveSpeed>
       <MarketValue>550</MarketValue>
@@ -137,7 +137,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Spindle</defName>
     <label>浮棘共生体</label>
-    <description>三连发骨针，中距离支援。 只继承重构后的结构，不继承原机装备、控制关系或死亡效果。</description>
+    <description>从机械圣环的残骸里长出的共生虫。身体两侧各悬着三根由细索牵连的长棘。瞄准时，六根棘会一同偏向目标。\n\n浮棘一次连射三枚骨针，能在中距离支援前排。敌人一旦贴近，它就只能用短颚自卫。</description>
     <statBases>
       <MoveSpeed>4.3</MoveSpeed>
       <MarketValue>1000</MarketValue>
@@ -247,6 +247,7 @@
   <ThingDef ParentName="BaseBullet">
     <defName>NullIE_Vex_ColossusSlug</defName>
     <label>电荷骨弹</label>
+    <description>巨铳共生体的肘腺压制出的致密骨弹。发射腔里的电荷只负责把骨弹加速，命中时靠弹体穿透装甲，不产生电磁脉冲。</description>
     <graphicData>
       <!-- VX326 验收前复用现有骨刺贴图。 -->
       <texPath>NullIE/Vexara/Projectile/ColossusSlug</texPath>
@@ -262,7 +263,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Colossus</defName>
     <label>巨铳共生体</label>
-    <description>蚀机幼虫将宿主的一侧前臂重构成单腔生物电荷铳。肘部腺体生成致密的骨弹，储能囊从宿主的供能系统汲取能量，驱动同一发射腔连续射出六枚骨弹。它不继承原机的装备、控制关系或死亡效果。</description>
+    <description>蚀机幼虫撑开机械巨灵的胸甲，把右前臂重构成一门单腔生物电荷铳。肘部腺体压制骨弹，储能囊则为发射腔供能。\n\n巨铳每轮从同一发射腔连射六枚电荷骨弹，靠实弹穿甲，不会造成电磁脉冲。它没有继承原机的装备、控制关系或死亡效果。</description>
     <statBases>
       <MoveSpeed>2.8</MoveSpeed>
       <MarketValue>2000</MarketValue>
@@ -372,7 +373,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Borer</defName>
     <label>穴锤共生体</label>
-    <description>近战拆墙，可发动攻坚过载。 只继承重构后的结构，不继承原机装备、控制关系或死亡效果。</description>
+    <description>机械蟹蛛的上下颚被改成了一对开岩楔。穴锤先将楔尖抵住墙缝，再用收缩的肌束把两颚撑开。\n\n它必须贴近建筑才能拆墙。抵达墙根后可手动发动攻坚过载，消耗 5 份机械生质，在 15 秒内加快移动和出击。再次发动需等 120 秒。</description>
     <statBases>
       <MoveSpeed>2.6</MoveSpeed>
       <MarketValue>2200</MarketValue>
@@ -465,7 +466,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Bastion</defName>
     <label>垒甲共生体</label>
-    <description>厚甲前排，舍弃原机的死亡爆炸。 只继承重构后的结构，不继承原机装备、控制关系或死亡效果。</description>
+    <description>机械霜甲的护板之间长出了层层虫壳。垒甲伏低身体，露出一枚向上挑起的短角，后面的同伴几乎能贴着它的背甲前进。\n\n它行动缓慢，适合在狭窄通道承受攻击，也能用楔锤拆墙。宿主的爆炸机构已经失效，垒甲死后不会引发原机的低温爆炸。</description>
     <statBases>
       <MoveSpeed>2.4</MoveSpeed>
       <MarketValue>1750</MarketValue>
@@ -557,7 +558,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Cinder</defName>
     <label>灼喉共生体</label>
-    <description>短距四连发火焰，注意友军。 只继承重构后的结构，不继承原机装备、控制关系或死亡效果。</description>
+    <description>机械灼螨的右侧甲片被一只四瓣分泌囊顶开。每当囊瓣依次收紧，灼喉就会从喉口接连喷出四发火焰。\n\n射程只有 14 格，适合守住近处的开阔地。开火前让同伴让出射线，尤其别朝正在混战的虫群喷射。灼喉死亡时不会像原机那样爆炸。</description>
     <statBases>
       <MoveSpeed>2.65</MoveSpeed>
       <MarketValue>1650</MarketValue>
@@ -667,7 +668,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Breaker</defName>
     <label>裂阵共生体</label>
-    <description>远距双发穿甲，可发动攻坚过载。 只继承重构后的结构，不继承原机装备、控制关系或死亡效果。</description>
+    <description>维克萨用两束肌腱拉住机械破城重甲背上的炮座。上下叠放的两根发射棘能接连向远处射出两发穿甲弹，近身时却很难施展。\n\n可手动消耗 5 份机械生质发动攻坚过载。接下来 15 秒内移动加快，射击冷却缩短 30%。过载冷却 120 秒。</description>
     <statBases>
       <MoveSpeed>2.2</MoveSpeed>
       <MarketValue>2000</MarketValue>
@@ -778,7 +779,7 @@
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_SpindleEye</defName>
     <label>浮棘瞄准簇</label>
-    <description>远程武器冷却缩短 12%。</description>
+    <description>一簇接入虫眼的细小感受器，仿照机械圣环的瞄准结构生长。前一轮射击刚结束，虫体便能更快地重新对准目标。\n\n远程武器冷却时间缩短 12%，不改变每轮的发数。眼部损毁时失效，保留改造记录。</description>
     <stages>
       <li>
         <statFactors>
@@ -805,7 +806,7 @@
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_ShellWeave</defName>
     <label>层叠甲壳</label>
-    <description>锐器护甲乘以 1.18。</description>
+    <description>仿照机械霜甲的护板，细薄的甲片在鞘翅上交错压叠。刀尖穿过第一道接缝，往往正好撞上下一片甲壳。\n\n锐器护甲乘以 1.18。鞘翅损毁时失效，保留改造记录。</description>
     <stages>
       <li>
         <statFactors>

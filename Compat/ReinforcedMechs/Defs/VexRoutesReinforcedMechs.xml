@@ -3,7 +3,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Remnant</defName>
     <label>遗军机械重构</label>
-    <description>重构游击和辅助机体。</description>
+    <description>辨认敌对遗军留下的机体，找出能让蚀机幼虫接入的关节。机械游骑的遗骸可重构为游针共生体，机械独角仙的遗骸可重构为护育共生体。\n\n两者都由虫群供养，不继承原机的装备、控制关系或死亡效果。更重的机体还需研究遗军重装共生。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>1300</baseCost>
@@ -17,7 +17,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_RemnantHeavy</defName>
     <label>遗军重装共生</label>
-    <description>重构重装、潜行和远射机体。</description>
+    <description>让不同的虫体组织接替遗军重型机架上的传动与瞄准装置。可将机械战鬼、机械巨兽、机械冥魂和机械湮蝗的遗骸分别重构为哨铳、震地、远矛和影跃共生体。\n\n这些共生体只保留重构出的战斗结构，不继承原机的装备、控制关系或死亡效果。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>1900</baseCost>
@@ -31,7 +31,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Skirmisher</defName>
     <label>游针共生体</label>
-    <description>轻装游击，二连发骨针。 只继承重构后的结构，不继承原机装备、控制关系或死亡效果。</description>
+    <description>机械游骑的轻巧关节仍能灵活转动。寄居其中的虫体用左爪稳住身子，再将右臂上的两枚骨针接连射出。\n\n游针能迅速换位，适合沿侧翼寻找射界。它的装甲很薄，一旦被缠住，就只剩一副短颚可用。</description>
     <statBases>
       <MoveSpeed>4.9</MoveSpeed>
       <MarketValue>675</MarketValue>
@@ -141,7 +141,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Tender</defName>
     <label>护育共生体</label>
-    <description>手动护理同族、茧、建筑与适配的受控机械体。 只继承重构后的结构，不继承原机装备、控制关系或死亡效果。</description>
+    <description>机械独角仙的拱甲被两枚分泌腺撑开。护育低下头，用一只钳子夹紧破口，另一只钳子把机械生质压入缝隙。\n\n用“结构护理”手动指定己方受伤的维克萨、寄生茧、可维修建筑或受支持的受控机械体。每次消耗 1 份机械生质。伤员需先脱战；维修机械体时须解除征召，并消耗它自身的能量。</description>
     <statBases>
       <MoveSpeed>2.7</MoveSpeed>
       <MarketValue>1750</MarketValue>
@@ -234,7 +234,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Ward</defName>
     <label>哨铳共生体</label>
-    <description>重甲近距机枪压制。 只继承重构后的结构，不继承原机装备、控制关系或死亡效果。</description>
+    <description>机械战鬼右肩的三根枪管由一束粗大的虫筋带动。每次开火，哨铳都会把沉重的甲壳压向地面，直到一轮十四发子弹全部射出。\n\n这副重甲适合在前排掩护同伴。机枪射程为 22 格，留出一条干净的射线，以免扫中冲上去的近战虫。</description>
     <statBases>
       <MoveSpeed>2.85</MoveSpeed>
       <MarketValue>1950</MarketValue>
@@ -344,7 +344,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Ram</defName>
     <label>震地共生体</label>
-    <description>重型攻城撞锤，能发动攻坚过载。 只继承重构后的结构，不继承原机装备、控制关系或死亡效果。</description>
+    <description>机械巨兽左臂的护板被虫胶和碎钢填成一面实心盾锤。震地用右爪抵住墙体，再把整副机架的重量压进下一击。\n\n它走得慢，必须贴身才能破墙。可消耗 5 份机械生质发动攻坚过载，在 15 秒内加快移动并缩短两击间隔。过载冷却 120 秒。</description>
     <statBases>
       <MoveSpeed>2.25</MoveSpeed>
       <MarketValue>2600</MarketValue>
@@ -437,7 +437,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Mortar</defName>
     <label>远矛共生体</label>
-    <description>远程双发直射，不能隔墙炮击。 只继承重构后的结构，不继承原机装备、控制关系或死亡效果。</description>
+    <description>机械冥魂原本宽大的侧甲成了两根长矛的支架。远矛压低头部，沿背上并排的发射器先后打出两发穿甲弹。\n\n它能打到 43 格外的目标，但弹道是直的，不能越过墙壁炮击。应当在敌人接近之前，把它安置在视野开阔的阵地上。</description>
     <statBases>
       <MoveSpeed>1.85</MoveSpeed>
       <MarketValue>2150</MarketValue>
@@ -547,7 +547,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Veilwing</defName>
     <label>影跃共生体</label>
-    <description>近战侧袭，可手动折光潜行。 只继承重构后的结构，不继承原机装备、控制关系或死亡效果。</description>
+    <description>维克萨沿机械湮蝗的翼架长出了两片薄膜。翼膜展开时，影跃的轮廓会融进身后的景物，直到双颊的短镰逼近目标。\n\n可手动消耗 4 份机械生质发动折光潜行，隐蔽 10 秒，冷却 90 秒。它必须贴身攻击，适合趁这段时间绕到射手侧面。</description>
     <statBases>
       <MoveSpeed>5.2</MoveSpeed>
       <MarketValue>1500</MarketValue>
@@ -655,7 +655,7 @@
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_Veil</defName>
     <label>折光潜行</label>
-    <description>甲壳折射光线，短暂干扰敌人的索敌。</description>
+    <description>翼膜折射周围的光线，使敌人难以锁定这只影跃共生体。隐蔽持续 10 秒，己方仍能看见它；折光无法挡住伤害。</description>
     <comps>
       <li Class="HediffCompProperties_Disappears">
         <disappearsAfterTicks>600</disappearsAfterTicks>

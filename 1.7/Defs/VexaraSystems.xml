@@ -3,7 +3,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_LivingStorage</defName>
     <label>活体储能</label>
-    <description>在共生巢独立培育蓄能虫。让成年蓄能虫主动向同族过载供能，或通过紧急重启清除维克萨的电磁迟滞。储能来自自身代谢，无须接入电网。</description>
+    <description>在共生巢单独培育蓄能虫，每只消耗 25 份巢内机械生质，耗时一天。它靠代谢储能，不接电网。成年后可为同伴过载供能，或紧急重启受电磁干扰及因断供停摆的同伴。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>800</baseCost>
@@ -13,7 +13,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_EnergyControl</defName>
     <label>生物能量调控</label>
-    <description>蓄能虫可主动释放一次圆形能源脉冲，同时强化附近至多六名维克萨同伴，并解锁接触式孵化催化。</description>
+    <description>蓄能虫可以释放能源脉冲，短时强化附近至多六名可见的维克萨同伴。也可接触已连接且正在孵化的寄生茧，每次推进总进度的 10%，每茧最多三次。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>1000</baseCost>
@@ -71,37 +71,40 @@
   </HediffDef>
   <HediffDef ParentName="NullIE_Vex_Interference">
     <defName>NullIE_Vex_EmpLight</defName><label>轻度电磁迟滞</label>
+    <description>电磁脉冲短暂干扰了几处机械关节，移速降低 15%。信号会自行恢复，也可由蓄能虫紧急重启，无需补充机械生质。</description>
     <stages><li><statFactors><MoveSpeed>0.85</MoveSpeed></statFactors></li></stages>
   </HediffDef>
   <HediffDef ParentName="NullIE_Vex_Interference">
     <defName>NullIE_Vex_EmpMedium</defName><label>电磁迟滞</label>
+    <description>电磁脉冲打乱了肌束和传动器的配合，移速降低 35%。等待干扰消退或让蓄能虫紧急重启。补充巢内生质不能解除电磁干扰。</description>
     <stages><li><statFactors><MoveSpeed>0.65</MoveSpeed></statFactors></li></stages>
   </HediffDef>
   <HediffDef ParentName="NullIE_Vex_Interference">
     <defName>NullIE_Vex_EmpHeavy</defName><label>重度电磁迟滞</label>
+    <description>高度机械化的传动系统受到电磁脉冲冲击，短暂眩晕，移速减半。蓄能虫可清除迟滞，但不能一并清除眩晕。干扰时间受神经节和处理器改造影响。</description>
     <stages><li><statFactors><MoveSpeed>0.5</MoveSpeed></statFactors></li></stages>
   </HediffDef>
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_Rush</defName><label>锯刃冲刺</label>
-    <description>锯镰关节全速运转，短暂加速追击。</description>
+    <description>锯镰关节全速运转，移速提高 60%，最多持续 2 秒。冲刺结束或被电磁干扰打断后，关节会暂时过热。</description>
     <comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>120</disappearsAfterTicks></li></comps>
     <stages><li><statFactors><MoveSpeed>1.6</MoveSpeed></statFactors></li></stages>
   </HediffDef>
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_Heat</defName><label>关节过热</label>
-    <description>冲刺后传动关节需要散热。</description><isBad>true</isBad>
+    <description>冲刺时积下的热量正从关节缝隙散出。移速降低 25%，3 秒后自行恢复，不需要维修。</description><isBad>true</isBad>
     <comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>180</disappearsAfterTicks></li></comps>
     <stages><li><statFactors><MoveSpeed>0.75</MoveSpeed></statFactors></li></stages>
   </HediffDef>
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_Overdrive</defName><label>过载供能</label>
-    <description>来自蓄能虫的强力电流使传动器短时超负荷运转。</description>
+    <description>蓄能虫把储能集中送入这只虫的传动器。15 秒内移速提高 25%，近战间隔缩短 20%，远程冷却缩短 15%。会取代能源脉冲，不与之叠加。</description>
     <comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>900</disappearsAfterTicks></li></comps>
     <stages><li><statFactors><MoveSpeed>1.25</MoveSpeed><MeleeCooldownFactor>0.8</MeleeCooldownFactor><RangedCooldownFactor>0.85</RangedCooldownFactor></statFactors></li></stages>
   </HediffDef>
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_Pulse</defName><label>能源脉冲</label>
-    <description>来自蓄能虫的脉冲提高了行动和攻击速度。</description>
+    <description>蓄能虫的脉冲同步了附近同伴的动作。12 秒内移速提高 15%，近战间隔和远程冷却缩短 10%。接受更强的过载供能后，此效果会被替换。</description>
     <comps><li Class="HediffCompProperties_Disappears"><disappearsAfterTicks>720</disappearsAfterTicks></li></comps>
     <stages><li><statFactors><MoveSpeed>1.15</MoveSpeed><MeleeCooldownFactor>0.9</MeleeCooldownFactor><RangedCooldownFactor>0.9</RangedCooldownFactor></statFactors></li></stages>
   </HediffDef>

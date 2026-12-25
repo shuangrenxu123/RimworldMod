@@ -3,6 +3,7 @@
   <ThingDef ParentName="BaseBullet">
     <defName>NullIE_Vex_RoyalSpine</defName>
     <label>女王铸棘</label>
+    <description>铸巢女王射出的致密金属棘。粗厚的棘根嵌在发射槽内，尖端则一直露在甲外。</description>
     <graphicData>
       <texPath>NullIE/Vexara/Projectile/Cast</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -17,7 +18,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Queen</defName>
     <label>铸巢女王</label>
-    <description>铸巢女王以脉冲指挥同族，能回收敌方机械残骸、维修虫群，并在濒死时过载。养殖女王死亡不会留下信息核。</description>
+    <description>铸巢女王的腹腔里，一排排孵化室紧挨着装配臂。贯穿腹甲的神经束既能驱动这些工具，也能发出指挥附近同族的脉冲。\n\n女王能维修虫群，或拆用敌方机械遗骸组装临时铸卫。回收时受伤会中断工作。己方女王的支援行动要消耗同一地图上共生巢内的机械生质。濒死时，她会过载一次。\n\n击败召唤器引来的女王可取得维克萨信息核。己方养殖的女王死亡时不会留下信息核。</description>
     <statBases>
       <MoveSpeed>2.1</MoveSpeed>
       <MarketValue>3500</MarketValue>
@@ -197,7 +198,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Drone</defName>
     <label>临时铸卫</label>
-    <description>由机械残骸紧急组装的战斗构装体，结构不稳定，限时解体，不留下尸体。</description>
+    <description>几束临时接合的虫筋牵动着一副轻薄的金属骨架。这种小型战斗构装体能迅速扑向敌人，用剪钳缠住对手。\n\n女王用战场残骸组装的铸卫可维持 180 秒，共生体部署的铸卫可维持 90 秒，到期便会解体，即使提前被击毁也不会留下尸体。</description>
     <statBases>
       <MoveSpeed>4.6</MoveSpeed>
       <MarketValue>0</MarketValue>
@@ -273,7 +274,7 @@
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_Signal</defName>
     <label>集群指挥</label>
-    <description>铸巢女王的神经脉冲短时增强了机械传动。</description>
+    <description>铸巢女王的神经脉冲使这只虫的传动关节同步运转。移动速度提高 20%，持续 5 秒。多位女王的指挥效果不会叠加。</description>
     <comps>
       <li Class="HediffCompProperties_Disappears">
         <disappearsAfterTicks>300</disappearsAfterTicks>
@@ -290,7 +291,7 @@
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_Frenzy</defName>
     <label>濒死过载</label>
-    <description>铸巢女王的神经脉冲短时增强了机械传动。</description>
+    <description>传动关节正在超负荷运转。移动速度提高 50%，近战攻击间隔和远程攻击冷却时间缩短 30%，持续 15 秒。女王濒死时会进入这一状态，攻坚过载也能触发同样的效果。</description>
     <comps>
       <li Class="HediffCompProperties_Disappears">
         <disappearsAfterTicks>900</disappearsAfterTicks>

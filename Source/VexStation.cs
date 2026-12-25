@@ -20,7 +20,22 @@ public sealed class VexStation : Building
     private bool Local(Pawn p)=>Works.Owned(this) && Works.Owned(p) && !p.Dead && !p.InMentalState && !p.Drafted && Works.Local(this,p) && p.TryGetComp<VexBody>() is {Candidate:true} && !Works.Protected(p);
     private bool Busy(Pawn p)=>new[]{NullIE_Vex_Clinic,NullIE_Vex_Chamber}.Any(d=>Map.listerThings.ThingsOfDef(d).Any(t=>t is VexStation s && s.patient==p));
     public override void ExposeData(){base.ExposeData();Scribe_References.Look(ref patient,"patient");Scribe_Defs.Look(ref organ,"organ");Scribe_BodyParts.Look(ref limb,"limb",null);Scribe_Values.Look(ref remaining,"remaining");Scribe_Values.Look(ref remove,"remove");}
-    public override string GetInspectString(){string info=Archive?"已解析："+Works.Net.Archive:patient==null?"等待指定八格内同族":$"{patient.LabelShort} · {organ?.label??limb?.Label??"结构维修"} · 剩余 {remaining/2500f:0.0} 小时\n离开八格、战斗、缺料或超载时暂停。";return (base.GetInspectString()+"\n"+info).Trim();}
+    public override string GetInspectString(){
+        string info;
+        if(Archive){
+            var known=Works.Net.Archive;
+            info=string.IsNullOrEmpty(known)?"暂无记录。可在机械分解巢精密提取结构样本。":"已解析："+known;
+        }else if(patient==null)info="等待指定八格内可见、未征召的成年维克萨。";
+        else{
+            var task=organ!=null?(remove?"拆除并销毁":"安装")+organ.label:limb!=null?"重建"+limb.Label:"修补外壳";
+            info=$"{patient.LabelShort} · {task} · 剩余 {remaining/2500f:0.0} 小时";
+            if(!Local(patient))info+="\n暂停：解除征召，让目标恢复正常并回到八格内的视线范围。";
+            else if(!VexMend.Quiet(patient))info+="\n暂停：请让目标脱离战斗，停止攻击并避免受伤满一分钟。";
+            else if(!remove && Works.Net.Stress>=(Clinic?3:1))info+="\n暂停：请恢复神经节点供电或增加共生负载容量。";
+            else if(remaining==0 && !remove)info+=Clinic?"\n等待结算：请检查目标伤势和同图共生巢的生质储备。":"\n等待结算：请检查蛹室八格内可见、可达、解禁且未被预留的散装材料。";
+        }
+        return (base.GetInspectString()+"\n"+info).Trim();
+    }
     public override IEnumerable<Gizmo> GetGizmos(){
         foreach(var g in base.GetGizmos())yield return g;
         if(!Works.Owned(this))yield break;
@@ -29,8 +44,9 @@ public sealed class VexStation : Building
                 foreach(var action in exchange.Actions(this))yield return action;
             yield break;
         }
-        if(patient!=null){yield return Works.Button("取消处理","仅在完成时扣料。",Reset);yield break;}
-        yield return Works.Button(Clinic?"指定维修":"指定改造","指定八格内的成年虫。请用活动区让它留在设施附近。",()=>Find.Targeter.BeginTargeting(new TargetingParameters{canTargetAnimals=true,canTargetPawns=true,validator=t=>t.Thing is Pawn p && Local(p)},t=>Select(t.Pawn)),Clinic?"Repair":"Upgrade");
+        if(patient!=null){yield return Works.Button("取消处理","放弃当前进度。只有完成时才扣料或销毁拆下的器官。",Reset);yield break;}
+        var help=Clinic?"维修消耗同一地图共生巢内的机械生质。只能修补非永久性外伤或重建缺失的外部部位。":"安装所需的散装材料放在蛹室八格内。悬停查看器官效果，拆除会销毁器官。";
+        yield return Works.Button(Clinic?"指定维修":"指定改造","指定八格内可见、未征召的成年维克萨。可用活动区让它留在附近。"+help,()=>Find.Targeter.BeginTargeting(new TargetingParameters{canTargetAnimals=true,canTargetPawns=true,validator=t=>t.Thing is Pawn p && Local(p)},t=>Select(t.Pawn)),Clinic?"Repair":"Upgrade");
     }
     private void Reset(){patient=null;organ=null;limb=null;remaining=0;remove=false;}
     private void Select(Pawn p){
@@ -43,14 +59,22 @@ public sealed class VexStation : Building
                 var part=missing.Part;list.Add(new FloatMenuOption("重建"+part.Label+"（20 生质，8 小时）",()=>Begin(20000,part:part)));}
         }else{
             foreach(var m in DefDatabase<VexModule>.AllDefsListForReading){
-                if(b.Installed(m)){list.Add(new FloatMenuOption("拆除并销毁："+m.label,()=>Begin(2500,m,true),Works.Icon(m.icon),UnityEngine.Color.white));continue;}
+                var help=$"{m.effect.description}\n\n安装部位：{m.part.label}　机械化：+{m.ratio*100:0.#} 个百分点\n研究：{m.research.label}　结构样本：{m.sample.label}";
+                if(b.Installed(m)){
+                    list.Add(new FloatMenuOption("拆除并销毁："+m.label,()=>Begin(2500,m,true),Works.Icon(m.icon),UnityEngine.Color.white)
+                        {tooltip=help+"\n拆除耗时 1 小时，不返还器官或材料。"});
+                    continue;
+                }
                 string title=$"{m.label} · {m.slots} 槽 / {m.cost} 生质 / {m.components} 工业件 / {m.days} 天 / +{m.load} 负载";
                 if(!Works.Net.Knows(m.sample))title+="（需解析"+m.sample.label+"）";
-                list.Add(new FloatMenuOption(title,b.CanFit(m)?()=>Begin(m.days*60000,m):null,Works.Icon(m.icon),UnityEngine.Color.white));
+                if(!m.research.IsFinished)title+="（需研究"+m.research.label+"）";
+                list.Add(new FloatMenuOption(title,b.CanFit(m)?()=>Begin(m.days*60000,m):null,Works.Icon(m.icon),UnityEngine.Color.white)
+                    {tooltip=help+"\n同类部位只能装一件。请确认部位完好、槽位与共生负载充足。"});
             }
             if(NullIE_Vex_Memory.IsFinished && b.MemoryFree){
                 foreach(var core in Map.listerThings.ThingsOfDef(NullIE_Vex_MemoryCore).OfType<VexMemory>().Where(x=>x.Readable && Works.Free(x) && Works.Local(this,x)))
-                    list.Add(new FloatMenuOption("继承："+core.data.Summary,()=>{if(Local(p) && !Busy(p) && b.MemoryFree && core.Readable && Works.Free(core) && Works.Local(this,core))b.Inherit(core);},Works.Icon("TransferMemory"),UnityEngine.Color.white));
+                    list.Add(new FloatMenuOption("继承："+core.data.Summary,()=>{if(Local(p) && !Busy(p) && b.MemoryFree && core.Readable && Works.Free(core) && Works.Local(this,core))b.Inherit(core);},Works.Icon("TransferMemory"),UnityEngine.Color.white)
+                        {tooltip="立即消耗这枚核心，继承服役记录和战斗经验。每只共生体只能继承一次，不会继承前任的器官。"});
             }
         }
         if(list.Count>0)Find.WindowStack.Add(new FloatMenu(list));else Works.Warn("没有符合条件的维修项目。");
