@@ -1,0 +1,10 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "n": "1",
+  "references": [
+    "docs\\art\\Saika\\Remake01\\Worker\\north01\\raw.png",
+    "docs\\art\\Saika\\Remake01\\LancerDry\\east03\\raw.png",
+    "docs\\art\\Saika\\Remake01\\WorkerDry\\east01\\raw.png"
+  ]
+}

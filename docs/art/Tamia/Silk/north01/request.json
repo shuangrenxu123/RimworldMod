@@ -1,0 +1,11 @@
+{
+  "model": "gpt-image-2.6-flare",
+  "n": "1",
+  "size": "1024x1024",
+  "background": "transparent",
+  "prompt": "One mature RimWorld silk-winding worker pawn. Turn the exact creature from reference 1 (east master) in depth. Reference 2 only guides target direction and slight overhead vanilla camera. NORTH straight away from viewer. Back of lowered head at far top, no face eyes or jaws. Three back segments descend toward foreground. Two short blunt spinnerets at bottom center separated by a notch, pointing down, not dark eye dots. Rear loops outside spinnerets in foreground; shorter front loops recede above. Match ref 1 head proportions, line weights, colors and stance. Compact silkworm, exactly three connected warm grey-white soft segments down middle of back, narrow front, widest middle and tapering rear. One narrow moss green fold on each flank. FOUR flat folded ivory silk hanks total, two per side held by tiny hooks beneath green folds, one short front and one longer rear on each side, cool grey return crease. Leave all three central segments exposed. No eggs, wings, fur, spider legs or loose thread. Feet tucked away. One complete centered sprite with transparent margins. Sparse matte flat shapes readable at 48px, no gradients, ground, cast shadow, text, extra views or backdrop. Transparent PNG.",
+  "refs": [
+    "docs\\art\\Tamia\\Silk\\east01\\raw.png",
+    "E:\\SteamLibrary\\steamapps\\common\\RimWorld\\Assets.zip!Resources/Textures/Things/Pawn/Animal/Spelopede/Spelopede_north.png.dds.split"
+  ]
+}

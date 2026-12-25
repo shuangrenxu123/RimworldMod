@@ -1,0 +1,11 @@
+{
+  "model": "gpt-image-2.6-flare",
+  "size": "1024x1536",
+  "n": "1",
+  "background": "transparent",
+  "prompt": "Redraw this same adult insect immediately after removing silk. Ref 1 sets camera angle, head size, exact stance, length, eye pattern, green folds and muted colors.  Ref 2 determines the unloaded anatomy only. Keep ref 1 camera.Front view head at bottom, two separated eye areas. Narrow shoulders, tail behind at top. Remove ALL white bundles from both sides. Bare abdomen is moderately slender and gently tapered, three low softly squared sections with shallow seams, not three round balls. Narrow green side folds with short folded hooks underneath. Adult healthy silkworm with substance, not a worm thread. Preserve simple vanilla RimWorld flat fills, dark outline and hidden feet. Only one centered animal, true transparent margins, no ground, text or shadows.",
+  "refs": [
+    "docs\\art\\Tamia\\Silk\\south01\\raw.png",
+    "docs\\art\\Tamia\\Silk\\emptyeast04\\raw.png"
+  ]
+}

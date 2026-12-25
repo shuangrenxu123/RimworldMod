@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- 保留原版需求、虫巢防卫、维护、徘徊；只对塔米亚分流劳动节点。 -->
+  <Operation Class="PatchOperationInsert">
+    <xpath>Defs/DutyDef[defName="VFEI_Worker"]/thinkNode/subNodes/li[@Class="VFEInsectoids.JobGiver_HarvestTendrilmoss"]</xpath>
+    <value>
+      <li Class="NullIE.TamiaTasks"/>
+      <li Class="NullIE.TamiaBeeWork"><subNodes><li Class="VFEInsectoids.JobGiver_DoWork"><workgivers><li>GrowerHarvest</li><li>GrowerSow</li><li>HaulGeneral</li></workgivers></li></subNodes></li>
+      <li Class="NullIE.TamiaSilkWork"><subNodes><li Class="VFEInsectoids.JobGiver_DoWork"><workgivers><li>CleanFilth</li><li>HaulCorpses</li><li>HaulGeneral</li></workgivers></li></subNodes></li>
+      <li Class="NullIE.TamiaSmithWork"><subNodes><li Class="VFEInsectoids.JobGiver_DoWork"><workgivers><li>ConstructDeliverResourcesToFrames</li><li>ConstructDeliverResourcesToBlueprints</li><li>HaulGeneral</li></workgivers></li></subNodes></li>
+    </value>
+  </Operation>
+  <Operation Class="NullIE.TamiaWrap">
+    <xpath>Defs/DutyDef[defName="VFEI_Worker"]/thinkNode/subNodes/li[@Class="VFEInsectoids.JobGiver_HarvestTendrilmoss" or @Class="VFEInsectoids.JobGiver_DoWork"]</xpath>
+  </Operation>
+</Patch>

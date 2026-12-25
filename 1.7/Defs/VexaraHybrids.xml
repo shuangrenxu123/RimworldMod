@@ -771,7 +771,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Fabricator</defName>
     <label>万械母虫</label>
-    <description>万械母虫用下颚的长钳固定零件，背上的装配臂则从两侧夹紧细小的接头。它虽有母虫之名，却不负责产卵。\n\n在机械分解巢用蚀机幼虫和材料单独培育，无需机械遗骸。让它留在设施十格内且视线畅通处，能让分解巢每次消化多产 1 份机械生质，也能加快改造蛹室的作业。多只母虫的效果不叠加。它占用 4 点共生负载，需机械生质维护。</description>
+    <description>万械母虫虽有母虫之名，却不负责产卵。它用下颚的长钳固定零件，再用背上的装配臂接合细小的接头。分解巢里难以剥离的金属碎屑，经它分拣后也能用来精炼生质。\n\n机械分解巢可用蚀机幼虫和材料直接培育万械母虫，无需机械遗骸。成年母虫在设施十格内且视线畅通时，分解巢每次消化多产 1 份机械生质，改造蛹室的作业也会加快。多只母虫的效果不叠加。每只占用 4 点共生负载，需机械生质维护。</description>
     <statBases>
       <MoveSpeed>2.6</MoveSpeed>
       <MarketValue>2000</MarketValue>
@@ -791,6 +791,14 @@
         <role>Hybrid</role>
         <mechanization>0.65</mechanization>
         <organSlots>3</organSlots>
+      </li>
+      <li Class="NullIE.EliteProps">
+        <traits>
+          <li>NullIE_Elite_Symbiosis</li>
+        </traits>
+        <interval>900</interval>
+        <heal>1</heal>
+        <quiet>1800</quiet>
       </li>
     </comps>
     <tools>
@@ -862,7 +870,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Dreadnought</defName>
     <label>铸骸巨虫</label>
-    <description>铸骸巨虫的骨架随虫体一同长成。共生巢的工虫把重甲一层层铸在骨架上，直到它能承受破城楔锤的反冲。\n\n在机械分解巢用蚀机幼虫和材料单独培育，无需机械遗骸。巨虫擅长摧毁工事，可额外消耗 5 份机械生质发动攻坚过载，短时加快移动与攻击。它占用 8 点共生负载，平时也需机械生质维护。</description>
+    <description>铸骸巨虫的金属骨架随虫体一同长成。工虫在骨架上逐层加铸重甲，直到它能承受破城楔锤的反冲。成年巨虫能轻易砸开坚固的工事，必要时还会让沉重的关节超负荷运转，短时间内加快移动和攻击。\n\n机械分解巢可用蚀机幼虫和材料直接培育铸骸巨虫，无需机械遗骸。每只占用 8 点共生负载，需机械生质维护。发动攻坚过载另消耗 5 份机械生质。</description>
     <statBases>
       <MoveSpeed>2.6</MoveSpeed>
       <MarketValue>3500</MarketValue>
@@ -883,12 +891,23 @@
         <mechanization>0.85</mechanization>
         <organSlots>3</organSlots>
       </li>
+      <li Class="NullIE.EliteProps">
+        <traits>
+          <li>NullIE_Elite_Stamp</li>
+          <li>NullIE_Elite_Composite</li>
+          <li>NullIE_Elite_Siege</li>
+        </traits>
+        <armor>NullIE_Elite_Composite</armor>
+        <threshold>0.7</threshold>
+        <siege>NullIE_Elite_Siege</siege>
+        <buildingBonus>0.5</buildingBonus>
+      </li>
     </comps>
     <tools>
       <li>
         <label>破城楔锤</label>
         <capacities>
-          <li>Demolish</li>
+          <li>NullIE_SiegeHammer</li>
         </capacities>
         <power>36</power>
         <armorPenetration>0.32</armorPenetration>

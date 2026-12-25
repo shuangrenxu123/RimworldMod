@@ -3,7 +3,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_LivingStorage</defName>
     <label>活体储能</label>
-    <description>在共生巢单独培育蓄能虫，每只消耗 25 份巢内机械生质，耗时一天。它靠代谢储能，不接电网。成年后可为同伴过载供能，或紧急重启受电磁干扰及因断供停摆的同伴。</description>
+    <description>蓄能虫靠自身代谢为腹内的电极充电，无需接入电网。成年后，它能为同伴过载供能，也能紧急重启受电磁干扰或因断供而停摆的同伴。\n\n在共生巢单独培育一只蓄能虫需要一天，消耗巢内 25 份机械生质。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>800</baseCost>
@@ -13,7 +13,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_EnergyControl</defName>
     <label>生物能量调控</label>
-    <description>蓄能虫可以释放能源脉冲，短时强化附近至多六名可见的维克萨同伴。也可接触已连接且正在孵化的寄生茧，每次推进总进度的 10%，每茧最多三次。</description>
+    <description>蓄能虫能将腹部储存的电能分给附近的同族，也能在接触寄生茧时刺激茧内的肌肉和神经生长。\n\n能源脉冲可短时间强化视线内至多六只维克萨同伴。催化需要接触已连接且正在孵化的寄生茧，每次推进总进度的 10%，每茧最多三次。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>1000</baseCost>
@@ -49,7 +49,7 @@
     </overdrive>
     <restart>
       <label>紧急重启</label><icon>NullIE/Vexara/UI/Restart</icon>
-      <description>清除一名可见同伴的维克萨电磁迟滞。可临时唤醒断供同伴六游戏小时，不清除其他眩晕或伤势。</description>
+      <description>解除视线内一只同伴的电磁迟滞，或将因断供而停摆的同伴暂时唤醒六个游戏小时。无法解除其他眩晕或治疗伤势。</description>
       <research>NullIE_Vex_LivingStorage</research>
       <radius>5</radius><cost>40</cost><cooldown>3600</cooldown>
     </restart>

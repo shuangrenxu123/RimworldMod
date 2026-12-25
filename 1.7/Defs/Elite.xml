@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef Name="NullIE_EliteBase" Abstract="True">
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <tendable>false</tendable>
+  </HediffDef>
+  <HediffDef ParentName="NullIE_EliteBase">
+    <defName>NullIE_Elite_Regrowth</defName>
+    <label>虫王再生</label>
+    <description>作为整个虫巢中最重要的成员，萨伊卡女王有着远超普通虫族的再生能力。她那膨大的腹部储存着大量富含营养的虫胶。受伤时，女王能迅速消耗这些储备，修补伤口周围的组织。即使在激烈的搏斗中，伤口也会逐渐愈合。\n\n女王每10秒恢复最多1点可自然愈合的伤势，交战时也不例外。断肢、旧疤和疾病不会因此消失。</description>
+  </HediffDef>
+  <HediffDef ParentName="NullIE_EliteBase">
+    <defName>NullIE_Elite_RoyalWill</defName>
+    <label>王族意志</label>
+    <description>萨伊卡女王受伤时，双冠仍能有节律地向虫群传递信号。她的神经对疼痛并不敏感，即使身上有多处创伤，也能继续指挥巢中的工虫和护卫。\n\n疼痛感受降低50%。严重失血或器官受损仍会使女王倒地或死亡。</description>
+    <stages><li><painFactor>0.5</painFactor></li></stages>
+  </HediffDef>
+  <HediffDef ParentName="NullIE_EliteBase">
+    <defName>NullIE_Elite_Crown</defName>
+    <label>雷霆王冠</label>
+    <description>女王平常只用微弱的电脉冲与同族联络，双冠根部却储存着足以干扰机械体的电荷。女王突然受伤时，两支长冠有时会同时放电，使附近的敌对机械体和机械化虫族短暂失去行动能力。\n\n受到外来攻击并受伤时，有20%的概率向4.9格内视线可及的敌对机械体和机械化虫族释放12点电磁脉冲。两次放电至少相隔20秒。</description>
+  </HediffDef>
+  <HediffDef ParentName="NullIE_EliteBase">
+    <defName>NullIE_Elite_Trample</defName>
+    <label>碾压</label>
+    <description>萨伊卡女王的腹部十分沉重，平时要靠几对粗壮的步足轮流支撑。扑咬时，她会将身体前倾，前足随之重重踏下。挤在猎物身旁的小型敌人很容易被踩伤。\n\n近战击伤目标时，对目标周围1.5格内的其他敌人造成8点钝伤。只影响体型不足攻击者八成的敌人。每4秒至多一次。</description>
+    <hediffClass>NullIE.EliteStrike</hediffClass>
+    <modExtensions><li Class="NullIE.EliteImpact"><radius>1.5</radius><damage>8</damage><cooldown>240</cooldown><damageDef>Blunt</damageDef></li></modExtensions>
+  </HediffDef>
+  <HediffDef ParentName="NullIE_EliteBase">
+    <defName>NullIE_Elite_Counter</defName>
+    <label>雷囊反击</label>
+    <description>断路卫虫肩部的雷囊与前螯相连。近身搏斗时，猛烈的撞击会挤压雷囊，积蓄的电流便可能沿着接触的甲壳和武器传回攻击者体内，干扰它的机械关节。\n\n被敌对机械体或机械化虫族近战击伤时，有30%的机会向对方释放8点电磁脉冲。两次反击至少相隔8秒。</description>
+  </HediffDef>
+  <HediffDef ParentName="NullIE_EliteBase">
+    <defName>NullIE_Elite_Insulation</defName>
+    <label>绝缘甲壳</label>
+    <description>断路卫虫的雷囊和肌肉之间隔着一层厚实的角质，能阻隔放电时产生的热量。这层组织一直延伸到甲壳内侧，里面几乎没有感受疼痛的神经末梢。\n\n热能护甲增加20个百分点，疼痛感受降低20%。</description>
+    <stages><li><painFactor>0.8</painFactor><statOffsets><ArmorRating_Heat>0.2</ArmorRating_Heat></statOffsets></li></stages>
+  </HediffDef>
+  <HediffDef ParentName="NullIE_EliteBase">
+    <defName>NullIE_Elite_Foundry</defName>
+    <label>活体铸炉</label>
+    <description>铸巢女王腹中的铸钳平日负责装配幼虫所需的机械部件。战斗平息后，这些细小的钳子会沿着腹甲内侧的缝隙伸向伤口，接合断裂的金属丝，把撕开的组织重新缝在一起。\n\n脱战15秒后，女王每10秒修复最多2点可愈合的伤势。受伤会打断修复，电磁干扰或系统停摆时暂停。不会重造损毁的器官。</description>
+  </HediffDef>
+  <HediffDef ParentName="NullIE_EliteBase">
+    <defName>NullIE_Elite_Nerves</defName>
+    <label>机械神经中枢</label>
+    <description>铸巢女王胸腔里的机械中枢分担了大脑的部分工作。来自各处肢节的信号先在这里汇集，许多细小的损伤只会引起局部肌肉收缩，传到大脑的痛觉也就减弱了。\n\n疼痛感受降低30%。机械中枢仍会受到电磁脉冲干扰。</description>
+    <stages><li><painFactor>0.7</painFactor></li></stages>
+  </HediffDef>
+  <HediffDef ParentName="NullIE_EliteBase">
+    <defName>NullIE_Elite_Hydraulics</defName>
+    <label>液压碾压</label>
+    <description>铸巢女王的足节里充满了黏稠的液体。平时，足节内的液压装置托着沉重的腹甲，行走起来相当平稳。近身搏斗时，骤然升高的压力能让她一脚踩碎小型敌人的甲壳。\n\n近战击伤目标时，对目标周围1.9格内的其他敌人造成10点钝伤，穿甲25%。只影响体型不足攻击者八成的敌人。每4秒至多一次。</description>
+    <hediffClass>NullIE.EliteStrike</hediffClass>
+    <modExtensions><li Class="NullIE.EliteImpact"><radius>1.9</radius><damage>10</damage><penetration>0.25</penetration><cooldown>240</cooldown><damageDef>Blunt</damageDef></li></modExtensions>
+  </HediffDef>
+  <HediffDef ParentName="NullIE_EliteBase">
+    <defName>NullIE_Elite_Stamp</defName>
+    <label>毁灭性碾压</label>
+    <description>铸骸巨虫每次挥动楔锤，都得先把几条粗壮的支撑足踏进地里，才能稳住沉重的身躯。足底宽厚的金属甲板会把附近躲闪不及的小型敌人一起压在下面。\n\n近战击伤目标时，对目标周围1.9格内的其他敌人造成14点钝伤，穿甲30%。只影响体型不足攻击者八成的敌人。每3秒至多一次。</description>
+    <hediffClass>NullIE.EliteStrike</hediffClass>
+    <modExtensions><li Class="NullIE.EliteImpact"><radius>1.9</radius><damage>14</damage><penetration>0.3</penetration><cooldown>180</cooldown><damageDef>Blunt</damageDef></li></modExtensions>
+  </HediffDef>
+  <HediffDef ParentName="NullIE_EliteBase">
+    <defName>NullIE_Elite_Composite</defName>
+    <label>复合重甲</label>
+    <description>铸骸巨虫身上的厚甲由许多相互咬合的金属板组成。甲板下绷紧的纤维能把一处受到的冲击分散到整片背甲上。伤势严重时，断裂的纤维再也拉不住甲板，接缝便会逐渐张开。\n\n健康度高于70%时，锐器和钝器护甲各增加15个百分点。伤势恢复后，甲片会重新咬合。</description>
+    <stages><li><label>松脱</label></li><li><minSeverity>0.5</minSeverity><label>咬合</label><statOffsets><ArmorRating_Sharp>0.15</ArmorRating_Sharp><ArmorRating_Blunt>0.15</ArmorRating_Blunt></statOffsets></li></stages>
+  </HediffDef>
+  <HediffDef ParentName="NullIE_EliteBase">
+    <defName>NullIE_Elite_Siege</defName>
+    <label>攻城巨兽</label>
+    <description>铸骸巨虫的楔锤原本用来拆开大型机械残骸。狭长的锤头能深入装甲接缝，靠巨虫全身的重量把两块甲板撑开。同样的办法用在砖墙和闸门上也很有效。\n\n铸骸巨虫的楔锤对建筑额外造成50%伤害。击中人或机械体时没有这份加成。</description>
+  </HediffDef>
+  <HediffDef ParentName="NullIE_EliteBase">
+    <defName>NullIE_Elite_Symbiosis</defName>
+    <label>共生修复</label>
+    <description>万械母虫的甲壳下寄居着许多细小的共生虫，平日靠分拣机械残骸时留下的碎屑为食。母虫受伤后，它们会聚集到伤口附近，用细丝缝合破裂的组织，封住通往巢室的裂口。\n\n脱战30秒后，每15秒修复最多1点可愈合的伤势。受伤会打断修复，电磁干扰或系统停摆时暂停。无法修复损毁的移植物。</description>
+  </HediffDef>
+  <HediffDef ParentName="NullIE_EliteBase">
+    <defName>NullIE_Elite_Fused</defName>
+    <label>熔铸甲壳</label>
+    <description>熔甲卫虫会将摄入的金属熔融后填进甲壳的夹层。随着一次次蜕皮，这些金属逐渐与新生的甲壳融为一体。受到严重损伤后，层层叠叠的甲片很容易剥落，直到伤口愈合，新的甲层才能填补这些缺口。\n\n健康度高于80%时，锐器和钝器护甲各增加10个百分点。伤势恢复后，松动的甲层会重新贴合。</description>
+    <stages><li><label>松脱</label></li><li><minSeverity>0.5</minSeverity><label>贴合</label><statOffsets><ArmorRating_Sharp>0.1</ArmorRating_Sharp><ArmorRating_Blunt>0.1</ArmorRating_Blunt></statOffsets></li></stages>
+  </HediffDef>
+  <HediffDef ParentName="NullIE_EliteBase">
+    <defName>NullIE_Elite_Breach</defName>
+    <label>破城冲击</label>
+    <description>破城卫虫常沿着石块之间的缝隙开凿巢道。它把楔锤打进岩缝，借撞击的力量震松周围的岩石。用这种方式撞击墙体时，紧挨着的几段墙也会跟着开裂。\n\n近战击伤建筑时，对目标周围1.5格内的其他敌对建筑各造成8点钝伤。每5秒至多一次，不会波及人员或友方建筑。</description>
+    <hediffClass>NullIE.EliteStrike</hediffClass>
+    <modExtensions><li Class="NullIE.EliteImpact"><buildings>true</buildings><radius>1.5</radius><damage>8</damage><cooldown>300</cooldown><damageDef>NullIE_BreachShock</damageDef></li></modExtensions>
+  </HediffDef>
+  <DamageDef ParentName="BluntBase">
+    <defName>NullIE_BreachShock</defName>
+    <buildingDamageFactor>1</buildingDamageFactor>
+  </DamageDef>
+  <DamageDef ParentName="BluntBase">
+    <defName>NullIE_SiegeHammer</defName>
+    <workerClass>NullIE.EliteSiege</workerClass>
+    <buildingDamageFactor>10</buildingDamageFactor>
+    <buildingDamageFactorImpassable>0.75</buildingDamageFactorImpassable>
+  </DamageDef>
+  <ToolCapacityDef><defName>NullIE_SiegeHammer</defName><label>破城重击</label></ToolCapacityDef>
+  <ManeuverDef ParentName="Demolish">
+    <defName>NullIE_SiegeHammer</defName>
+    <requiredCapacity>NullIE_SiegeHammer</requiredCapacity>
+    <verb><meleeDamageDef>NullIE_SiegeHammer</meleeDamageDef></verb>
+  </ManeuverDef>
+</Defs>

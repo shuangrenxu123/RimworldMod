@@ -229,14 +229,14 @@ public sealed class VexQueen : ThingComp
         if (phase == 3 && repairs < P.repairBudget && Now >= repairAt && !Support(true)) repairAt = Now + P.retry;
     }
 
-    private static void Reject() => Messages.Message("未消耗生质。请检查目标是否符合条件，并确认同一地图上至少有一座共生巢能单独支付本次费用。", MessageTypeDefOf.RejectInput, false);
+    private static void Reject() => Messages.Message("未消耗机械生质。请检查目标是否合适。本次所需的生质必须由本地图上的一座共生巢单独供应。", MessageTypeDefOf.RejectInput, false);
     public override IEnumerable<Gizmo> CompGetGizmosExtra()
     {
         if (!Queen.Spawned || !Player || Queen.Dead) yield break;
         Command_Action Button(string name, string icon, string desc, int price, int ready, Action action)
         {
             var cmd = new Command_Action {defaultLabel=name, icon=ContentFinder<Texture2D>.Get(icon),
-                defaultDesc=$"{desc} 消耗同地图共生巢内 {price} 机械生质。", action=() => { if (Player && Active && phase != 4) action(); }};
+                defaultDesc=$"{desc} 消耗本地图共生巢内 {price} 份机械生质。", action=() => { if (Player && Active && phase != 4) action(); }};
             if (!Active || phase == 4 || target != null) cmd.Disable("女王无法行动、正在回收或濒死过载。");
             else if (Now < ready) cmd.Disable("冷却：" + (ready - Now).ToStringTicksToPeriod());
             return cmd;

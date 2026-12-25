@@ -1,0 +1,11 @@
+{
+  "model": "gpt-image-2.6-flare",
+  "size": "1024x1024",
+  "n": "1",
+  "background": "transparent",
+  "prompt": "Draw ONE desiccated RimWorld pawn texture of exactly the insect in reference 1, SAME camera and direction. Ref 2 only guides vanilla corpse simplicity. SOUTH front view facing viewer. Head at lower center, both lateral sockets dull and separated by forehead, jaws slack. Shrunken folded empty abdomen barely rises behind two pairs of drooping shoulder plates, one broken rim. Keep recognizable small head, short jaws, two pairs of overlapping rounded chitin plates with near-side occlusion. Empty honey membrane visibly collapsed, not a full grey ball. Tilt broken plates inward with a missing edge, tiny feet curled underneath. Neutral grayscale ONLY, ash grey shell, charcoal creases, no living colors, no blood, no glow. Change silhouette, not a grayscale filter. Match the dark line weight and sparse flat painted shapes of reference 1 at 48 pixels. No gradients, shine, extra texture, shadows on ground, text, border or backdrop. One centered complete pawn with clear margins, true transparent PNG.",
+  "refs": [
+    "docs/art/Tamia/Bee/south01/raw.png",
+    "E:\\SteamLibrary\\steamapps\\common\\RimWorld\\Assets.zip!Resources/Textures/Things/Pawn/Animal/Megascarab/Dessicated_Megascarab_south.png.dds.split"
+  ]
+}

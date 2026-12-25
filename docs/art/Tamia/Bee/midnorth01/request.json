@@ -1,0 +1,12 @@
+{
+  "model": "gpt-image-2.6-flare",
+  "size": "1024x1024",
+  "n": "1",
+  "background": "transparent",
+  "prompt": "Draw ONE complete RimWorld animal pawn texture: this exact adult insect at HALF honey capacity. Ref 1 empty, ref 2 full, both approved for direction and anatomy. Reference 3 sets the half-full sac color and fullness ONLY; follow 1 and 2 for direction. NORTH facing away. Head recedes at top, no eyes, mouth or face. The pale honey sac forms a moderately rounded foreground at bottom center, partially overlapping broad rear plates, not yet hiding their side edges. Keep exact head size, stance, cream thorax, hidden feet, dark contour weight and two overlapping pairs of rounded green shoulder plates, smaller front pair and wider rear pair. Change only the single storage sac. Shape and volume distinctly intermediate: softly plump pear, almost smooth, not taut. Uniform light warm honey yellow, between pale green and rich amber, one ochre underside shade. No liquid level, gloss, transparency inside body, gradients, added limbs, wings or decorations. Sparse flat painted shapes readable at 48px. Center one complete sprite on true transparent PNG with margins. No ground, text, comparison sheet or shadows.",
+  "refs": [
+    "docs\\art\\Tamia\\Bee\\emptynorth01\\raw.png",
+    "docs\\art\\Tamia\\Bee\\north01\\raw.png",
+    "docs\\art\\Tamia\\Bee\\mideast01\\raw.png"
+  ]
+}

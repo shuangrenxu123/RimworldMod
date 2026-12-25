@@ -1,0 +1,10 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "n": "1",
+  "refs": [
+    "docs\\art\\Saika\\Remake01\\Worker\\east01\\raw.png",
+    "Macrofly_south.png",
+    "Textures\\NullIE\\Vexara\\Pawn\\Scrapper_south.png"
+  ]
+}

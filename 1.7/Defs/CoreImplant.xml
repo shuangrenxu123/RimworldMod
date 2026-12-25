@@ -3,7 +3,7 @@
   <RecipeDef ParentName="SurgeryFlesh">
     <defName>NullIE_ImplantCore</defName>
     <label>植入萨伊卡信息核</label>
-    <description>将萨伊卡信息核植入宿主以孕育女王。成熟时宿主将死亡。</description>
+    <description>萨伊卡女王的信息核离开母体后仍能发育，却很难在体外得到足够的养分。将它植入人体，发育中的幼虫便能借宿主的血液获得生长所需的营养，直至化蛹。\n\n女王孵化时，宿主必定死亡。新生的女王将归属殖民地。</description>
     <workerClass>Recipe_AddHediff</workerClass>
     <addsHediff>NullIE_Brood</addsHediff>
     <recipeUsers>
@@ -34,7 +34,7 @@
   <HediffDef ParentName="InfectionBase">
     <defName>NullIE_Brood</defName>
     <label>萨伊卡女王胚胎</label>
-    <description>信息核正在宿主体内发育。最终孵化将杀死宿主，诞生一只归属于玩家的萨伊卡女王。</description>
+    <description>萨伊卡女王的幼虫已经在宿主体内扎根。随着幼虫长大，宿主越来越难吃饱。即使到了蛹期，幼虫不再频繁活动，宿主的饥饿和疼痛仍会加重。\n\n女王孵化时，宿主会死亡。新生的女王将归属殖民地。</description>
     <initialSeverity>0.01</initialSeverity>
     <makesSickThought>true</makesSickThought>
     <lethalSeverity>1</lethalSeverity>

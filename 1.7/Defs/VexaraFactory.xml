@@ -2,7 +2,7 @@
 <Defs>
   <ResearchProjectDef>
     <defName>NullIE_Vex_FirstSymbiosis</defName><label>原初共生技术</label>
-    <description>在研究台分析原初共生核心后，解读那座古老厂房至今仍在发送的指令。解锁原初神经中枢。分析不会损坏核心，建造中枢才会消耗它。</description>
+    <description>原初共生核心仍在重复发送古老工厂的指令。弄清这些信号的含义，就能用它协调远比普通虫巢庞大的共生网络。\n\n先在研究台分析核心，再研究原初神经中枢。分析不会损坏核心，建造中枢时才会消耗它。</description>
     <tab>NullIE_Vex_Research</tab><techLevel>Industrial</techLevel><baseCost>2200</baseCost>
     <researchViewX>12</researchViewX><researchViewY>5</researchViewY><prerequisites><li>NullIE_Vex_AdvancedSymbiosis</li></prerequisites>
     <requiredAnalyzed><li>NullIE_Vex_FirstCore</li></requiredAnalyzed>
@@ -15,7 +15,7 @@
     <workerClass>SitePartWorker</workerClass><siteTexture>World/WorldObjects/Sites/GenericSite</siteTexture>
     <expandingIconTexture>World/WorldObjects/Expanding/Sites/Outpost</expandingIconTexture>
     <approachOrderString>探索{0}</approachOrderString><approachingReportString>正前往{0}。</approachingReportString>
-    <arrivedLetter>寄生组装线就在厂房中央。先清除厂区威胁，再派一名殖民者操作。若想回收材料，请避开生产线射击，并在附近留出堆放产物的空地。</arrivedLetter><arrivedLetterDef>NeutralEvent</arrivedLetterDef><considerEnteringAsAttack>true</considerEnteringAsAttack>
+    <arrivedLetter>厂房中央的寄生组装线仍在运转。清除守卫后，殖民者就能接管它。炮火一旦摧毁生产线，就没有东西可回收了。请在附近留些空地堆放回收物。</arrivedLetter><arrivedLetterDef>NeutralEvent</arrivedLetterDef><considerEnteringAsAttack>true</considerEnteringAsAttack>
   </SitePartDef>
 
 
@@ -24,7 +24,7 @@
 
   <SitePartDef>
     <defName>NullIE_Vex_FirstSite</defName><label>原初机巢</label>
-    <description>信号的源头是一座被维克萨组织贯穿的古老工厂。供能器官和维修神经节点分别占据厂房两翼。必须先摧毁这两处器官，才能伤到中央主核心。击破主核心只有一次取得原初共生核心的机会。</description>
+    <description>追踪到的信号来自一座古老的工厂。维克萨的神经束沿厂房两翼一直伸到中央，将供能器官和维修神经节点连在主核心上。\n\n必须先摧毁两翼的器官，才能伤到主核心。击破主核心是取得原初共生核心的唯一机会。</description>
     <workerClass>SitePartWorker</workerClass><siteTexture>World/WorldObjects/Sites/GenericSite</siteTexture>
     <expandingIconTexture>World/WorldObjects/Expanding/Sites/Outpost</expandingIconTexture>
     <approachOrderString>探索{0}</approachOrderString><approachingReportString>正前往{0}。</approachingReportString>
@@ -88,7 +88,7 @@
 
   <ThingDef ParentName="NullIE_Vex_FactoryItemBase">
     <defName>NullIE_Vex_FirstCore</defName><label>原初共生核心</label>
-    <description>整座厂房沉寂后，这枚核心仍在重复发送同一组信号。派殖民者在研究台分析它，即可开展原初共生技术研究。分析耗时一小时，保留核心。\n\n它是建造原初神经中枢的唯一材料来源，不能代替女王的信息核。建造后拆除中枢也无法取回。</description>
+    <description>即使整座厂房都已停工，这枚核心仍在重复发送同一组指令。它保存着原初机巢的神经连接方式，是建造原初神经中枢不可替代的部件。\n\n殖民者在研究台花一小时分析核心后，便能研究原初共生技术。分析不会损坏核心。建造中枢会消耗核心，拆除也无法取回。它不能代替女王的信息核。</description>
     <graphicData><texPath>NullIE/Vexara/Item/FirstHeart</texPath><graphicClass>Graphic_Single</graphicClass></graphicData><comps>
       <li Class="CompProperties_CompAnalyzableUnlockResearch">
         <analysisID>1847210573</analysisID><requiresMechanitor>false</requiresMechanitor><analysisDurationHours>1</analysisDurationHours><destroyedOnAnalyzed>false</destroyedOnAnalyzed>
@@ -102,7 +102,7 @@
 
   <ThingDef ParentName="NullIE_Vex_FactoryItemBase">
     <defName>NullIE_Vex_FactoryLocator</defName><label>原初坐标译码器</label>
-    <description>一枚从维克萨信息核中分离出来的译码器。不同女王的信号最终都指向同一座工厂。完成高级共生研究后，让殖民者启用它；只有成功定位原初机巢时才会消耗。无法重复定位已经摧毁的机巢。</description>
+    <description>用维克萨信息核制成的译码器。不同女王的存储器里都留有一组相同的坐标，指向一座古老的工厂。\n\n完成高级共生研究后，殖民者可启用译码器寻找原初机巢。只有成功定位才会消耗译码器。已摧毁的机巢无法再次定位。</description>
     <graphicData><texPath>NullIE/Vexara/Item/FactoryLocator</texPath><graphicClass>Graphic_Single</graphicClass></graphicData><comps><li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>追踪原初坐标</useLabel><useDuration>180</useDuration></li><li Class="CompProperties"><compClass>NullIE.VexFactoryLocator</compClass></li></comps>
   </ThingDef>
 

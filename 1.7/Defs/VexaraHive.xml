@@ -3,7 +3,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Summoning</defName>
     <label>铸巢召唤</label>
-    <description>复现古老装配线上冲压机的震动节律。建造并启动一次性铸巢召唤器，引来女王和护卫。无需预先持有信息核，适合取得第一枚核。</description>
+    <description>古老装配线上的冲压机一旦开动，附近的维克萨就会循着震动赶来。仿照它的节律制造一次性铸巢召唤器，便能引来铸巢女王和护卫，取得第一枚维克萨信息核。建造召唤器不需要信息核。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>900</baseCost>
@@ -17,7 +17,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_HiveTech</defName>
     <label>维克萨共生巢</label>
-    <description>解读女王信息核里的育幼指令，建立能培育六种常规虫、储存机械生质的共生巢。另可消耗一枚信息核，在人体内孕育己方铸巢女王。孵化会杀死宿主。</description>
+    <description>女王的信息核里保存着整套育幼指令。读懂这些指令，就能建立储存机械生质、培育六种常规虫的共生巢。\n\n也可将一枚信息核植入人体，孕育一只归属殖民地的铸巢女王。女王孵化时会杀死宿主。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>1400</baseCost>
@@ -31,7 +31,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Nursing</defName>
     <label>蚀机幼虫培育</label>
-    <description>在共生巢中单独培育蚀机幼虫，每只消耗 10 份巢内机械生质，耗时半天。它不会随整巢换种或自动补员。研究对应的寄生技术后，可在机械分解巢消耗一只幼虫重构宿主。</description>
+    <description>蚀机幼虫即使长到成年，仍保留着能接入机械关节的柔软触须。掌握它的饲养方法后，便能在共生巢单独培育这种幼虫，供机械分解巢重构宿主。\n\n每只耗时半天，消耗巢内 10 份机械生质。幼虫不随整巢换种，也不会自动补员。每次寄生消耗一只幼虫，另需研究相应的寄生技术。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>600</baseCost>
@@ -44,7 +44,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_RailTech</defName>
     <label>磁轨棘塔</label>
-    <description>将信息核接入固定炮座，用机械生质压制致密骨刺。解锁需要供电和独立装填的磁轨棘塔，适合守卫开阔射界。</description>
+    <description>把女王的信息核接入固定炮座，让它控制机械生质的压制和供弹。制成的磁轨棘塔能将致密的骨刺射向远处，适合守卫开阔地带。炮塔需要供电，弹仓须单独装填。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>1200</baseCost>
@@ -135,7 +135,7 @@
   <ThingDef ParentName="VFEI2_BuildingInsectoidBase">
     <defName>NullIE_Vex_ColonyHive</defName>
     <label>维克萨共生巢</label>
-    <description>巢内的神经束把育幼室连成一体。每座巢同时只养一种常规虫；换种时，在册巢虫会一同结茧转化。蚀机幼虫和蓄能虫另行培育，不随巢换种或补员。\n\n基础负载容量为 8，可用维克萨信息核扩巢。巢内最多储存 100 份机械生质，供独立培育、同图维护、维修和女王支援使用。</description>
+    <description>巢内的神经束把各个育幼室连在一起。每座共生巢同时只培育一种常规虫。更换虫种时，隶属这座巢的常规虫会一起结茧，蜕变成新的虫种。单独培育的蚀机幼虫和蓄能虫不随巢换种，也不会自动补员。\n\n每座巢提供 8 点基础共生负载容量，可用维克萨信息核扩建。巢内最多储存 100 份机械生质，供单独培育幼虫和蓄能虫，以及本地图的日常维护、维修和女王支援使用。</description>
     <thingClass>VFEInsectoids.ArtificialHive</thingClass>
     <graphicData>
       <texPath>NullIE/Vexara/Building/ColonyHive</texPath>
@@ -289,7 +289,7 @@
   <ThingDef ParentName="VFEI2_PherocoreBase">
     <defName>NullIE_Vex_Core</defName>
     <label>维克萨信息核</label>
-    <description>铸巢女王体内的气味腺包住了一枚仍在发信的存储器。击败召唤来的女王可以取得信息核，己方培育的女王死亡时不会返还。\n\n每枚只能用一次：建立或扩建共生巢、建造磁轨棘塔、用机械蜈蚣残骸重构女王、植入人体孕育女王，或制成原初坐标译码器。人体孕育会在孵化时杀死宿主。</description>
+    <description>铸巢女王的气味腺里包着一枚小巧的存储器。女王死后，存储器仍能发出育幼和装配指令。击败召唤器引来的女王可以取得信息核，殖民地培育的女王死后不会留下信息核。\n\n一枚信息核只能使用一次。它可用来建立或扩建共生巢、建造磁轨棘塔、制作原初坐标译码器，也能借机械蜈蚣的遗骸或活人的身体培育铸巢女王。选择人体孕育时，女王孵化会杀死宿主。</description>
     <graphicData>
       <texPath>NullIE/Vexara/Item/Core</texPath>
     </graphicData>
@@ -439,7 +439,7 @@
   <RecipeDef ParentName="SurgeryFlesh">
     <defName>NullIE_Vex_ImplantCore</defName>
     <label>植入维克萨信息核（宿主将死亡）</label>
-    <description>消耗一枚维克萨信息核，在人体内孕育一只归属殖民地的铸巢女王。胚胎越接近成熟，宿主越痛苦，消耗的食物也越多。孵化必定杀死宿主；这只女王死后不会留下信息核。</description>
+    <description>将一枚维克萨信息核植入人体后，腺体会从宿主体内吸取养分，逐渐发育成铸巢女王。胚胎越接近成熟，宿主越容易感到饥饿，疼痛也越剧烈。\n\n孵化必定杀死宿主。新生的铸巢女王归属殖民地，死后不会留下信息核。</description>
     <workerClass>Recipe_AddHediff</workerClass>
     <addsHediff>NullIE_Vex_Brood</addsHediff>
     <recipeUsers>

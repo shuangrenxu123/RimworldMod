@@ -191,7 +191,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Scrapper</defName>
     <label>拾械工虫</label>
-    <description>一只小型维克萨工虫。它用偏在一侧的剪钳剥开废甲，把松脱的金属片塞进紧贴背甲的软囊。\n\n在机械分解巢指定要处理的机械遗骸后，空闲的成年拾械工虫会把它搬回巢中。它也负责为蚀机幼虫备好结茧的场地。</description>
+    <description>拾械工虫用偏向一侧的剪钳剥开废甲，把松脱的金属片塞进背甲下的软囊。遇上整具机壳，它会将残骸拖回机械分解巢，为蚀机幼虫准备结茧的场地。\n\n在机械分解巢指定遗骸后，空闲的成年拾械工虫会前去搬运。</description>
     <statBases>
       <MoveSpeed>4.6</MoveSpeed>
       <MarketValue>190</MarketValue>
@@ -546,6 +546,13 @@
         <mechanization>0.65</mechanization>
         <organSlots>2</organSlots>
       </li>
+      <li Class="NullIE.EliteProps">
+        <traits>
+          <li>NullIE_Elite_Fused</li>
+        </traits>
+        <armor>NullIE_Elite_Fused</armor>
+        <threshold>0.8</threshold>
+      </li>
     </comps>
     <tools>
       <li>
@@ -624,6 +631,11 @@
         <mechanization>0.7</mechanization>
         <organSlots>2</organSlots>
       </li>
+      <li Class="NullIE.EliteProps">
+        <traits>
+          <li>NullIE_Elite_Breach</li>
+        </traits>
+      </li>
     </comps>
     <tools>
       <li>
@@ -681,7 +693,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Larva</defName>
     <label>蚀机幼虫</label>
-    <description>蚀机幼虫终生保留柔软的体节和分叉的接口须。即使长到成体，它也不会蜕变成别的工虫。\n\n这种虫要在共生巢单独培育。每次在机械分解巢结茧，都要消耗一只成年的蚀机幼虫。寄生时，它的接口须会沿宿主断开的线路生长，接管整副机壳。</description>
+    <description>蚀机幼虫得名于它终生保留的柔软体节和分叉触须。即使长到成年，它也不会像其他幼虫那样蜕变成工虫。一旦钻进机械残骸，它的触须就会沿着断裂的线路生长，逐一接管宿主的关节。\n\n蚀机幼虫需在共生巢单独培育。机械分解巢每次结茧都要消耗一只成年的蚀机幼虫。</description>
     <statBases>
       <MoveSpeed>3.8</MoveSpeed>
       <MarketValue>100</MarketValue>

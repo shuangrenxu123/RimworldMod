@@ -1,0 +1,9 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "n": "1",
+  "references": [
+    "Textures\\NullIE\\Building\\CallerBase.png",
+    "Textures\\NullIE\\Building\\CallerTop.png"
+  ]
+}

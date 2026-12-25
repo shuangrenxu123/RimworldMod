@@ -1,0 +1,11 @@
+{
+  "prompt": "Image 1 is the full side-view sprite to revise. Image 2 is the SAME individual seen from the front. Match the large TALL egg-shaped dark eye from the front EXACTLY on her side face. Study the left eye of image 2: a single broad upright oblong matte charcoal-black shape, height 1.4 times width, its lower end leaning slightly to the right, softly rounded, flat fill, without glints, without a pupil. It fills much of the cheek. In image 1 completely erase the five dots on the ivory cheek at the right end and draw that ONE LARGE VERTICAL OVAL, about 70 wide by 97 high centered at (1337,641) on the 1536 by 1024 canvas, upper edge near y=593 lower edge near y=689. Extend it UPWARD into the open ivory space behind the amber gland, keep a thin ivory margin above the jaw seam. NOT a small round dot, NOT a horizontal bean. No other marks or spots. Keep the exact original right-facing profile of image 1, same head angle, same gold gland, jaw, neck shield, dorsal lobes, abdomen, feet, linework, colors, framing. Output one complete RimWorld queen side sprite only, transparent background no shadow or text.",
+  "n": "1",
+  "model": "gpt-image-2.6-flare",
+  "size": "1536x1024",
+  "background": "transparent",
+  "references": [
+    "docs\\art\\Tamia\\Queen\\east01\\raw.png",
+    "docs\\art\\Tamia\\Queen\\south02\\raw.png"
+  ]
+}

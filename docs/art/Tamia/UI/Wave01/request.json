@@ -1,0 +1,12 @@
+{
+  "url": "https://ops.47-252-20-240.sslip.io/v1/images/edits",
+  "model": "gpt-image-2.6-flare",
+  "n": "1",
+  "background": "transparent",
+  "size": "1024x1024",
+  "prompt": "One original RimWorld sprite. \u4e3a\u300a\u73af\u4e16\u754c\u300b1.7 \u7684\u539f\u521b\u5854\u7c73\u4e9a\u79cd\u7cfb\u7ed8\u5236\u4e00\u5f20\u79cd\u7cfb\u56fe\u6807\u8d34\u56fe\u3002\u4e3b\u9898\u4e3a\u300c\u5854\u7c73\u4e9a\u79cd\u7cfb \u00b7 \u6ce2\u6b21\u56fe\u6807\u300d\u3002\u6cbf\u7528\u300a\u866b\u65cf\u6d3e\u7cfb\u6269\u5c55 2\u300b\u7684\u4e8c\u7ef4\u7b80\u6d01\u9020\u578b\u3002\u5c11\u91cf\u5927\u8272\u5757\u548c\u5e72\u51c0\u6697\u8fb9\uff0c\u5de6\u4e0a\u53d7\u5149\uff0c\u538b\u4f4e\u53cd\u5149\uff0c\u7f29\u5c0f\u540e\u526a\u5f71\u5b8c\u6574\u3002\u6b63\u89c6\u5c45\u4e2d\uff0c\u4e00\u679a\u671d\u4e0b\u7684\u7b80\u5316\u4e73\u767d\u866b\u9996\uff0c\u5de6\u53f3\u5404\u4e09\u7247\u539a\u53f6\u5e76\u6210\u5bbd\u51a0\uff0c\u4e2d\u95f4\u4e00\u679a\u7425\u73c0\u5c0f\u83f1\u5f62\u3002\u6cbf\u7528\u672c\u4f53\u6ce2\u6b21\u56fe\u6807\u7684\u6697\u7ea2\u83f1\u5f62\u886c\u5e95\uff0c\u83f1\u5f62\u5916\u5168\u900f\u660e\u3002\u7528\u6210\u5bf9\u53f6\u51a0\u7684\u5916\u7f18\u8868\u8fbe\u79cd\u7cfb\uff0c\u7701\u53bb\u8179\u90e8\u3001\u8db3\u3001\u7eb9\u7406\u548c\u5c0f\u5668\u5b98\u3002\u7f29\u81f3 24 \u50cf\u7d20\u65f6\u4ecd\u770b\u5f97\u51fa\u51a0\u90e8\u5de6\u53f3\u5c55\u5f00\u3002 Ref 1 sets the red diamond framing and flat UI rendering. Ref 2 supplies ONLY head and crown motifs, simplify drastically into a bold glyph with one dark oval per cheek. No body. No extra frame. Broad restrained flat color areas with economical dark outlines, no gradients or tiny detail. One centered complete silhouette with clear margins. Transparent RGBA PNG. No scenery, floor, cast shadow, writing, watermark or checkerboard.",
+  "refs": [
+    "E:\\SteamLibrary\\steamapps\\workshop\\content\\294100\\3309003431\\Textures\\UI\\WaveSurvivalUI\\Wave_Sorne.png",
+    "docs\\art\\Tamia\\Queen\\south02\\raw.png"
+  ]
+}

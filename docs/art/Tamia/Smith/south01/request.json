@@ -1,0 +1,12 @@
+{
+  "url": "https://ops.47-252-20-240.sslip.io/v1/images/edits",
+  "model": "gpt-image-2.6-flare",
+  "n": "1",
+  "background": "transparent",
+  "size": "1024x1024",
+  "prompt": "Rotate the entire mature live adult in reference 1 from side view into the exact orientation and mild overhead camera of reference 2 vanilla pawn. Reference 1 alone defines anatomy, pigmentation, proportions and line style. Wide low heavy woodlouse-like insect. Keep exactly THREE broad transverse continuous mineral scutes with TWO main overlapping seams. Narrow shoulder, thick widest middle, rounded rear. Raised trailing lips exposing pale sand strata and narrow muted green membrane. No longitudinal split. Match the weathered bone wedge head and brown-grey shale planes, subdued feet tucked beneath. No expression, rounded cheeks, shiny eyes, cute face or bubble domes. SOUTH directly facing viewer. Head centered at BOTTOM, flattened wedge angled down under shoulder rim, two tiny separated lateral eye areas with a wide unmarked forehead bridge, two short inward grinding mandibles. Shoulder at bottom, broadest middle wrapping down both flanks, rounded rump at TOP. Single complete RimWorld animal sprite. Match reference 1 austere flat shading and contour weight, simple at 48px. No added decorations, text, shadow, ground or backdrop. Transparent RGBA, centered with 10 percent clear space around every extremity.",
+  "refs": [
+    "docs\\art\\Tamia\\Smith\\east02\\raw.png",
+    "E:/SteamLibrary/steamapps/common/RimWorld/Assets.zip!Resources/Textures/Things/Pawn/Animal/Megascarab/Megascarab_south.psd.dds.split"
+  ]
+}

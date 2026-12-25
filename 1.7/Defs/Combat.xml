@@ -16,6 +16,7 @@
   <ThingDef ParentName="BaseBullet">
     <defName>NullIE_Spine</defName>
     <label>带电甲刺</label>
+    <description>弧棘猎虫背上长出的细长甲刺。刺尖很容易扎进机械关节的缝隙，刺根储存的电荷有时会在撞击时释放，产生一股短促的电磁脉冲。</description>
     <graphicData>
       <texPath>NullIE/Projectile/Spine</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -37,6 +38,7 @@
   <ThingDef ParentName="BaseBullet">
     <defName>NullIE_RoyalSpine</defName>
     <label>带电甲刺</label>
+    <description>萨伊卡女王和棘巢都能长出这种粗壮的电棘。坚硬的刺尖足以刺穿装甲，刺根储存的电荷也比猎虫的多，命中时有可能使机械体暂时停摆。</description>
     <graphicData>
       <texPath>NullIE/Projectile/Spine</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -58,7 +60,7 @@
   <ThingDef ParentName="VFEI2_TurretBase">
     <defName>NullIE_Sentry</defName>
     <label>萨伊卡棘巢</label>
-    <description>工虫以虫胶维护的固定放电器官。能射出带电甲刺，打击逼近巢穴的机械体。</description>
+    <description>萨伊卡在巢穴入口附近培育的一种固着生物。棘巢的下半身深埋在菌毯里，露在外面的棘冠却十分灵活，能追着闯入者转动，射出和女王一样粗大的电棘。它无法自行觅食，即使附近没有敌人，也得靠虫群不断送来的虫胶维持生长。</description>
     <graphicData>
       <texPath>NullIE/Building/SentryBase</texPath>
     </graphicData>
@@ -69,7 +71,7 @@
     </costList>
     <building>
       <turretGunDef>NullIE_SentryGun</turretGunDef>
-      <turretBurstCooldownTime>5.5</turretBurstCooldownTime>
+      <turretBurstCooldownTime>5</turretBurstCooldownTime>
       <destroySound>Hive_Spawn</destroySound>
     </building>
     <researchPrerequisites>
@@ -82,13 +84,13 @@
   <ThingDef ParentName="BaseWeaponTurret">
     <defName>NullIE_SentryGun</defName>
     <label>萨伊卡棘冠</label>
-    <description>萨伊卡棘巢顶部的放电器官。</description>
+    <description>棘巢顶端能自由转动的部分。两侧的短刺护着中央尚在生长的长棘。长棘成熟后，根部一圈厚实的肌肉便能将它弹射出去。棘冠一次只能射出一根电棘。</description>
     <graphicData>
       <texPath>NullIE/Building/SentryTop</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <statBases>
-      <RangedWeapon_Cooldown>5.5</RangedWeapon_Cooldown>
+      <RangedWeapon_Cooldown>5</RangedWeapon_Cooldown>
     </statBases>
     <verbs>
       <li>

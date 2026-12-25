@@ -254,7 +254,7 @@ public sealed class VexFactoryMachine : Building
                 if (!CanResolve(p)) return;
                 if (choice == 0 && !VexSites.Drop(Map, Position, ThingDefOf.Steel, 60) ||
                     choice == 1 && !VexSites.PlaceBatch(Map, Position, (ThingDefOf.ComponentIndustrial, 4), (VexFactoryDefs.NullIE_Vex_Biomass, 12)))
-                { Works.Warn("生产线附近空地不足，尚未结算。请清理八格内的地面再试。"); return; }
+                { Works.Warn("生产线附近没有足够的地方堆放回收物。请在八格内腾出空地后再试。"); return; }
                 Factory.parts[0].parms.randomValue = 1;
                 if (choice == 2) { restarted = true; nextWave = Find.TickManager.TicksGame + GenDate.TicksPerHour; return; }
                 resolved = true;

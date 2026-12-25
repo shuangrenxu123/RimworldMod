@@ -136,8 +136,8 @@ public sealed partial class VexBody
         if(!Works.Owned(Owner) || Owner.Dead)yield break;
         if(Load>0 && missed>0 && Now>=awakeUntil){
             var state=SupplyTier switch { 4=>("休眠","Dormant"), 3=>("停摆","Stalled"), 2=>("迟缓","Sluggish"), _=>("供给不足","SupplyLow") };
-            var status=Works.Button(state.Item1,"机械生质供给状态。生质储备与神经网络容量是两项独立需求。",null,state.Item2);
-            status.Disable($"断供累计 {missed} 小时。请向同一地图的共生巢装填机械生质，结清欠料后逐步恢复。"+(Offline?"蓄能虫的紧急重启可临时唤醒 6 小时。":""));
+            var status=Works.Button(state.Item1,"共生巢供应的机械生质不足。增加共生网络容量无法解决断供。",null,state.Item2);
+            status.Disable($"已累计断供 {missed} 小时。向本地图的共生巢补足机械生质后，虫体会逐渐恢复。"+(Offline?"蓄能虫的紧急重启可临时唤醒 6 小时。":""));
             yield return status;
         }
         if(Available && NullIE_Vex_Rebuild.IsFinished && VexMend.Wound(Owner)!=null)yield return Works.Button("呼叫缝械工虫","脱战一分钟后，修补外部结构。消耗共生巢中 1 生质。",()=>VexMend.Order(Owner),"Repair");
@@ -160,7 +160,7 @@ public sealed partial class VexBody
         }
         if((Owner.def==NullIE_Vex_Stitcher || Profile.nurse) && NullIE_Vex_Rebuild.IsFinished)yield return Works.Button("结构护理","每次消耗巢内 1 份机械生质。可修补同族一处外伤（最多 10 点）、修理建筑（最多 20 点），或推进寄生茧约 2% 的进度（每茧最多三次）。\n伤员须脱战满一分钟。维修已适配的受控机械体还会消耗目标自身的能量。",()=>Find.Targeter.BeginTargeting(new TargetingParameters{canTargetBuildings=true,canTargetPawns=true,canTargetAnimals=true,canTargetMechs=true,validator=t=>VexMend.Target(t.Thing)},t=>VexMend.Order(t.Thing,Owner)),"Repair");
         if(Now<abilityAt)yield break;
-        if(Profile.role==VexRole.PaidLarva && NullIE_Vex_Infestation.IsFinished)yield return Works.Button("蚀机侵染","干扰六格内登记的敌方机械体 15 秒，期间死亡的宿主寄生生质减免 10%。冷却一分钟。",()=>{
+        if(Profile.role==VexRole.PaidLarva && NullIE_Vex_Infestation.IsFinished)yield return Works.Button("蚀机侵染","干扰六格内可寄生的敌方机械体，持续 15 秒。若目标在此期间死亡，寄生其遗骸所需的机械生质减少 10%。冷却一分钟。",()=>{
             bool Valid(Pawn p)=>Active && Now>=abilityAt && p!=null && !p.Dead && !p.Downed && VexOrigin.Enemy(p) && p.HostileTo(Owner) && Works.Local(Owner,p,6) && !Works.Protected(p) && VexRoute.All.Any(x=>x.host==p.def) && Get(p,NullIE_Vex_Marked)==null;
             Find.Targeter.BeginTargeting(new TargetingParameters{canTargetPawns=true,canTargetMechs=true,validator=t=>Valid(t.Thing as Pawn)},t=>{if(Valid(t.Pawn)){t.Pawn.health.AddHediff(NullIE_Vex_Marked);abilityAt=Now+3600;}});},"Infestation");
         if(Profile.cloak!=null)yield return Works.Button("折光潜行","消耗 4 生质，折光隐蔽 10 秒，冷却 90 秒。",()=>{

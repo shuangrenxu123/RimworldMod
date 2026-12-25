@@ -1,0 +1,10 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "n": "1",
+  "references": [
+    "E:\\SteamLibrary\\steamapps\\workshop\\content\\294100\\3309003431\\Textures\\Things\\Pawn\\Animal\\Empress\\Empress_east.png",
+    "docs\\art\\Saika\\Remake01\\Guard\\east04\\raw.png",
+    "docs\\art\\Saika\\Remake01\\Lancer\\east01\\raw.png"
+  ]
+}

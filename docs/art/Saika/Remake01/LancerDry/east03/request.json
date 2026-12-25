@@ -1,0 +1,8 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1536x1024",
+  "n": "1",
+  "references": [
+    "docs\\art\\Saika\\Remake01\\LancerDry\\east02\\raw.png"
+  ]
+}

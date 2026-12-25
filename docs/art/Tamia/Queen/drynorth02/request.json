@@ -1,0 +1,12 @@
+{
+  "url": "https://ops.47-252-20-240.sslip.io/v1/images/edits",
+  "model": "gpt-image-2.6-flare",
+  "n": "1",
+  "background": "transparent",
+  "size": "1024x1024",
+  "prompt": "BLACK AND WHITE GRAYSCALE INK SPRITE. Only neutral values #262626 #777777 #AAAAAA #CCCCCC. Strict monochrome even in the former leaf areas. Draw a visibly desiccated DEAD Tamia queen husk in the EXACT direction of reference 1. Reference 2 vanilla dried insect guides neutral gray palette and collapse only, NOT anatomy. CHANGE the living silhouette decisively: neck shield remains rigid, head drawn under it. All three abdominal segments shrivel inward into deep pinched troughs. Six thick blades in three pairs now fold DOWN and inward at their original roots like a broken closed fan; nearest outer blade has a large missing chunk. Reduce the spread substantially. Feet curl inward. All visible gland sites are empty dark pits. Achromatic grey only, NO color, no green or gold, no gore. Not a simple grayscale live animal. Orientation landmarks before collapse: NORTH directly away from viewer. Rear rim of neck shield at TOP. Absolutely NO face, eyes, jaws or forehead gland visible. Trace three paired roots along central dorsal groove, short pair toward top, widest middle pair lateral, rear pair part around heavy exposed three-section abdomen tapering to blunt tail at BOTTOM. One complete centered RimWorld game pawn with generous clear margins. Keep reference 1 economical warm dark outlines, broad restrained flat tones. No cute expression, literal crown, flowers, additions, lettering, cast shadow or scenery. Transparent RGBA PNG. All former leaf blades completely ash grey, not olive or sepia. Fold each blade sharply downward, break one tip, indent each dried abdominal section.",
+  "refs": [
+    "docs\\art\\Tamia\\Queen\\north02\\raw.png",
+    "E:/SteamLibrary/steamapps/common/RimWorld/Assets.zip!Resources/Textures/Things/Pawn/Animal/Megascarab/Dessicated_Megascarab_north.png.dds.split"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "url": "https://ops.47-252-20-240.sslip.io/v1/images/edits",
+  "model": "gpt-image-2.6-flare",
+  "n": "1",
+  "background": "transparent",
+  "size": "1536x1024",
+  "prompt": "Draw the DESICCATED DEAD husk of reference 1 in its EXACT SAME orientation. Reference 2 vanilla dead sprite guides neutral grayscale and degree of collapse only. Drained soft tissue, flattened silhouette and hollow dark gaps where the green membrane shrank away. Preserve three recognizable hard scutes, middle shield slumped on anatomical left, front shield slid toward head, one blunt notch in rear rim. Remaining feet curled inward, jaws slack if visible. Irregular collapsed shell NOT a recolored living pose. Only achromatic greys, no green or brown, no gore, no rock pile. EAST strict profile, low head at RIGHT and rounded rump at LEFT, near jaw slipped down. Single complete RimWorld animal sprite. Match reference 1 austere flat shading and contour weight, simple at 48px. No added decorations, text, shadow, ground or backdrop. Transparent RGBA, centered with 10 percent clear space around every extremity.",
+  "refs": [
+    "docs\\art\\Tamia\\Smith\\east02\\raw.png",
+    "E:/SteamLibrary/steamapps/common/RimWorld/Assets.zip!Resources/Textures/Things/Pawn/Animal/Megascarab/Dessicated_Megascarab_east.psd.dds.split"
+  ]
+}

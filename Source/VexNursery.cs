@@ -56,7 +56,7 @@ public sealed class VexNursery : ThingComp
             var cmd = new Command_Action
             {
                 defaultLabel = "培育" + o.kind.label,
-                defaultDesc = $"立即消耗 {o.cost} 机械生质，耗时 {o.ticks.ToStringTicksToPeriod()}。不参与普通换种或补员。巢毁不退料。",
+                defaultDesc = $"培育耗时 {o.ticks.ToStringTicksToPeriod()}，开始时就会消耗 {o.cost} 份机械生质。培育出的虫子不随巢换种或自动补员。巢穴被毁后无法取回材料。",
                 icon = o.kind.race.uiIcon,
                 action = () => {
                     if (Block(o) != null) return;

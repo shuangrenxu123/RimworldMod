@@ -14,6 +14,7 @@ Type Find(string n) => assemblies.SelectMany(a=>new[]{"","Verse.","RimWorld.","V
 const BindingFlags all=BindingFlags.Public|BindingFlags.NonPublic|BindingFlags.Instance|BindingFlags.Static;
 object Blank(string n)=>RuntimeHelpers.GetUninitializedObject(Find(n));
 FieldInfo Field(Type t,string name) => t.GetField(name,all) ?? throw new Exception("找不到字段 "+t.Name+"."+name);
+if(args.Contains("--bench-tamia")) TamiaBench.Run(root,workshop,Find);
 if(args.Contains("--inspect-vex")){
     foreach(var n in new[]{"VerbProperties","Verb_MeleeAttackDamage","DamageInfo","ThingWithComps"}){
         foreach(var m in Find(n).GetMethods(all).Where(m=>m.Name.Contains("Penetration")||m.Name.Contains("DamageInfos")))Console.WriteLine($"{n} {m} {string.Join(',',m.GetParameters().Select(p=>p.Name))}");
@@ -51,7 +52,8 @@ foreach(float baseHit in new[]{8f,12f}){
 Console.WriteLine("实际 1.7 DamageInfo 验证通过，机械体、非机械体和建筑两组输入共六例。");
 var docs=Directory.GetFiles(Path.Combine(root,"1.7/Defs"),"*.xml").Select(XDocument.Load).ToArray();
 var strictTags=new HashSet<string>{"workerClass","compClass","verbClass","thingClass","graphicClass","placeWorker","lordJob"};
-var optional=Directory.GetFiles(Path.Combine(root,"Compat"),"Vex*.xml",SearchOption.AllDirectories).Where(path=>{
+var optional=Directory.GetFiles(Path.Combine(root,"Compat"),"*.xml",SearchOption.AllDirectories).Where(path=>{
+    if(Path.GetFileName(Path.GetDirectoryName(path))!="Defs")return false;
     if(args.Contains("--without-achievements") && Path.GetFileName(Path.GetDirectoryName(Path.GetDirectoryName(path)))=="Achievements"){
         Console.WriteLine("本次不加载可选成就："+Path.GetFileName(path));return false;
     }
@@ -66,7 +68,7 @@ foreach(var node in docs.Concat(optional).SelectMany(d=>d.Root.Elements())){
     foreach(var e in node.Descendants()){
         if(e.Attribute("Class") is {} cls) {
             var clsType = Find(cls.Value);
-            if(cls.Value is "NullIE.VexPhysiology" or "HediffCompProperties_Invisibility" or "HediffCompProperties_Disappears" or "NullIE.VexQueenProps" or "NullIE.VexNurseryProps" or "CompProperties_Refuelable" or "CompProperties_Power" or "VFEInsectoids.CompProperties_Hive" or "NullIE.VexNodeProps" or "NullIE.VexSiteEventData" or "CompProperties_ProjectileInterceptor")
+            if(cls.Value is "NullIE.EliteProps" or "NullIE.EliteImpact" or "NullIE.VexPhysiology" or "HediffCompProperties_Invisibility" or "HediffCompProperties_Disappears" or "NullIE.VexQueenProps" or "NullIE.VexNurseryProps" or "CompProperties_Refuelable" or "CompProperties_Power" or "VFEInsectoids.CompProperties_Hive" or "NullIE.VexNodeProps" or "NullIE.VexSiteEventData" or "CompProperties_ProjectileInterceptor")
                 foreach(var prop in e.Elements()) Field(clsType,prop.Name.LocalName);
         }
         if(e.Name.LocalName is "overdrive" or "restart" or "pulse" or "sprint" || e.Parent?.Name=="bands") {
@@ -84,6 +86,41 @@ foreach(var node in docs.Concat(optional).SelectMany(d=>d.Root.Elements())){
 }
 Console.WriteLine("基础 Def 字段、组件类型、种族字段、投射物字段与远程攻击字段核对通过。");
 var systems = docs.SelectMany(d=>d.Root.Elements()).ToLookup(e=>e.Name.LocalName);
+{
+    var eliteType=Find("NullIE.EliteProps");
+    var elite=Blank("NullIE.EliteProps");
+    var ready=eliteType.GetMethod("Ready",all).CreateDelegate<Func<int,int,int,int,bool>>(elite);
+    var armor=eliteType.GetMethod("Armored",all).CreateDelegate<Func<float,bool>>(elite);
+    var siege=eliteType.GetMethod("SiegeAmount",all).CreateDelegate<Func<float,bool,float>>(elite);
+    var impact=Activator.CreateInstance(Find("NullIE.EliteImpact"));
+    var smaller=impact.GetType().GetMethod("Smaller",all).CreateDelegate<Func<float,float,bool>>(impact);
+    var elites=systems["ThingDef"].SelectMany(n=>n.Descendants("li")).Where(e=>(string)e.Attribute("Class")=="NullIE.EliteProps").ToArray();
+    if(elites.Length!=7 || elites.Sum(x=>x.Element("traits").Elements().Count())!=15)throw new Exception("精英配置数量错误");
+    foreach(var entry in elites){
+        int quiet=(int?)entry.Element("quiet")??0;
+        Field(eliteType,"quiet").SetValue(elite,quiet);
+        if(!ready(3000,3000,3000-quiet,3000-quiet) || ready(3000,3001,-1,-1) || ready(3000,0,3000,-1)!=(quiet==0) || ready(3000,0,-1,3000)!=(quiet==0))throw new Exception("修复等待边界");
+        if(entry.Element("threshold") is {} threshold){
+            Field(eliteType,"threshold").SetValue(elite,(float)threshold);
+            if(armor((float)threshold)||!armor((float)threshold+.001f))throw new Exception("重甲边界");
+        }
+        if(entry.Element("buildingBonus") is {} bonus){
+            Field(eliteType,"buildingBonus").SetValue(elite,(float)bonus);
+            if(siege(36,true)!=54 || siege(36,false)!=36)throw new Exception("攻城倍率");
+        }
+    }
+    if(!smaller(4,3.19f)||smaller(4,3.2f)||smaller(4,4))throw new Exception("碾压体型边界");
+    Console.WriteLine("精英：7种15项，双重甲、修复等待、体型与攻城倍率边界通过。");
+    if(args.Contains("--bench-elite")){
+        Field(eliteType,"quiet").SetValue(elite,900);
+        int passed=0;
+        var watch=new System.Diagnostics.Stopwatch();
+        long before=GC.GetAllocatedBytesForCurrentThread();watch.Start();
+        for(int i=0;i<500000;i++) if(ready(3000,0,i%3000,-1)&armor((i%100)*.01f)&smaller(4,i%5))passed++;
+        watch.Stop();long bytes=GC.GetAllocatedBytesForCurrentThread()-before;
+        Console.WriteLine($"精英50万组三项判定：{watch.Elapsed.TotalMilliseconds:F2}ms，{bytes}B，命中{passed}。不含地图或伤害处理。");
+    }
+}
 var power = Blank("NullIE.VexPower");
 foreach(string key in new[]{"capacity","awakeRate","sleepRate"})
     Field(power.GetType(),key).SetValue(power,(float)systems["NullIE.VexPower"].Single().Element(key));
@@ -99,12 +136,31 @@ foreach(var (hours,expected) in new[]{(0,0),(1,1),(11,1),(12,2),(47,2),(48,3),(7
 var settle=Find("NullIE.VexBody").GetMethod("Settle",all);
 foreach(var (debt,missed,due,available,expected) in new[]{(.5f,0,0,0,(.5f,1)),(.5f,12,0,1,(.5f,6)),(144.25f,2880,144,100,(44.25f,72)),(44.25f,72,44,44,(.25f,66)),(1f,1,1,1,(0f,0))})
     if(!Equals(settle.Invoke(null,[debt,missed,due,available,rules]),expected))throw new Exception("分批偿还异常");
+// 在计时区外创建强类型委托，避免反射调用和 DamageInfo 装箱污染结果。
+static void BenchArc<TDamage,TThing>(MethodInfo method,object hit,object[] targets){
+    var apply=method.CreateDelegate<Func<TDamage,TThing,TDamage>>();
+    var victims=targets.Cast<TThing>().ToArray();var input=(TDamage)hit;var result=input;
+    for(int i=0;i<20000;i++) result=apply(input,victims[i%victims.Length]);
+    const int n=500000;
+    long start=System.Diagnostics.Stopwatch.GetTimestamp();
+    long bytes=GC.GetAllocatedBytesForCurrentThread();
+    for(int i=0;i<n;i++) result=apply(input,victims[i%victims.Length]);
+    bytes=GC.GetAllocatedBytesForCurrentThread()-bytes;
+    var elapsed=System.Diagnostics.Stopwatch.GetElapsedTime(start);
+    GC.KeepAlive(result);
+    Console.WriteLine($"电棘 AdjustForTarget 混合 {n} 次：{elapsed.TotalMilliseconds:F2} ms，当前线程分配 {bytes} 字节（不含原版伤害、寻敌与 AI）。");
+}
 foreach(float ratio in new[]{.2f,.4f,.8f,1f}){
     var target=PawnWith(Blank("FleshTypeDef"));var comp=Activator.CreateInstance(Find("NullIE.VexBody"));var props=Blank("NullIE.VexPhysiology");
     Field(props.GetType(),"mechanization").SetValue(props,ratio);Field(Find("ThingComp"),"props").SetValue(comp,props);
     var comps=Field(Find("ThingWithComps"),"comps");var list=(System.Collections.IList)Activator.CreateInstance(comps.FieldType);list.Add(comp);comps.SetValue(target,list);
     var hit=Activator.CreateInstance(di);di.GetMethod("SetAmount").Invoke(hit,[10f]);
     if(!Equals(amount.GetValue(rule.Invoke(null,[hit,target])),10f*(1+ratio*.5f)))throw new Exception("机械化电棘倍率异常");
+    if(ratio==.8f && args.Contains("--bench-saika")){
+        Action<MethodInfo,object,object[]> benchmark=BenchArc<int,object>;
+        benchmark.Method.GetGenericMethodDefinition().MakeGenericMethod(di,Find("Thing")).Invoke(null,
+            [rule,hit,new object[]{PawnWith(mech),PawnWith(Blank("FleshTypeDef")),Blank("Building"),target}]);
+    }
 }
 Console.WriteLine("供给档位 9、清偿 5、机械化电棘 4 例通过。");
 {

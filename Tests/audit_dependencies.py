@@ -52,6 +52,15 @@ for el in own + E.parse(ROOT/'1.7/Defs/VexaraInsects.xml').findall('ThingDef[@Na
             if el.findtext(field):check(kind,el.findtext(field))
     for path,kind in [('races/li','ThingDef'),('requiredAnalyzed/li','ThingDef'),('linkWithSite','SitePartDef'),('modExtensions/li/part','SitePartDef'),('.//eligibleMechs/li','ThingDef'),('race/renderTree','PawnRenderTreeDef')]:
         for field in el.findall(path):check(kind,field.text)
+    for elite in el.findall("comps/li[@Class='NullIE.EliteProps']"):
+        for path in ('traits/li', 'armor', 'siege'):
+            for field in elite.findall(path): check('HediffDef',field.text)
+    if el.tag == 'NullIE.TamiaPlan':
+        for path,kind in [('needs/li/item','ThingDef'),('product','ThingDef'),('armor','HediffDef')]:
+            for field in el.findall(path):check(kind,field.text)
+    if el.tag == 'ManeuverDef':
+        check('ToolCapacityDef', el.findtext('requiredCapacity'))
+        check('DamageDef', el.findtext('verb/meleeDamageDef'))
     if el.tag == 'BodyDef':
         for part in el.findall('.//def'): check('BodyPartDef',part.text)
         for group in el.findall('.//groups/li'): check('BodyPartGroupDef',group.text)
@@ -60,7 +69,9 @@ for el in own + E.parse(ROOT/'1.7/Defs/VexaraInsects.xml').findall('ThingDef[@Na
     for stat in el.findall('.//statFactors/*') + el.findall('statBases/*') + el.findall('.//statOffsets/*'): check('StatDef',stat.tag)
     if el.get("ParentName"):assert el.get("ParentName") in parents,el.get("ParentName")
     for node in el.iter():
-        if node.tag in lookup and len(node)==0:check(lookup[node.tag],node.text)
+        if el.tag=='NullIE.TamiaPlan' and node.tag=='kind':
+            assert node.text in ('Juice','Protein','Rock','Rot','Item')
+        elif node.tag in lookup and len(node)==0:check(lookup[node.tag],node.text)
         if node.tag=="insects":
             for item in node:check("PawnKindDef",item.tag)
         if node.tag in ("costList","killedLeavings"):

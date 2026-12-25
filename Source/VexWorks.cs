@@ -122,9 +122,9 @@ public sealed class VexProcessor : Building
     {
         foreach(var g in base.GetGizmos())yield return g;
         if(!Works.Owned(this))yield break;
-        yield return Works.Button("处理机械遗骸","指定已解禁、未被占用的机械遗骸，由成年拾械工虫搬回。消化、提取或寄生都会永久消耗遗骸。\n提取和寄生要求完整度至少 30%。寄生还需八格内的永久蚀机幼虫、散装材料、可用负载和巢旁空位。",()=>Find.Targeter.BeginTargeting(new TargetingParameters{canTargetPawns=false,canTargetCorpses=true,onlyTargetCorpses=true,canTargetMechs=true,canTargetItems=true,mapObjectTargetsMustBeAutoAttackable=false,validator=t=>t.Thing is Corpse},t=>Choose(t.Thing as Corpse)),"Digest");
+        yield return Works.Button("处理机械遗骸","指定已解禁、未被占用的机械遗骸，由成年拾械工虫搬回。消化、提取或寄生都会永久消耗遗骸。\n提取和寄生要求完整度至少 30%。寄生还需八格内的单独培育的蚀机幼虫、散装材料、可用负载和巢旁空位。",()=>Find.Targeter.BeginTargeting(new TargetingParameters{canTargetPawns=false,canTargetCorpses=true,onlyTargetCorpses=true,canTargetMechs=true,canTargetItems=true,mapObjectTargetsMustBeAutoAttackable=false,validator=t=>t.Thing is Corpse},t=>Choose(t.Thing as Corpse)),"Digest");
         foreach(var r in VexRoute.All.Where(r=>r.host==null && r.research.IsFinished))
-            yield return Works.Button("培育"+r.output.label,Describe(r,.7f,false)+"\n无需遗骸。由成年拾械工虫操作，在分解巢八格内备好永久蚀机幼虫和散装材料。",()=>Start(null,r,VexMode.Incubate,false),"Infest");
+            yield return Works.Button("培育"+r.output.label,Describe(r,.7f,false)+"\n无需遗骸。由成年拾械工虫操作，在分解巢八格内备好单独培育的蚀机幼虫和散装材料。",()=>Start(null,r,VexMode.Incubate,false),"Infest");
     }
     static string Describe(VexRoute r,float integrity,bool marked){var q=VexRoute.Quote(r.biomass,r.days,integrity,marked);return $"{r.output.label}：{q.price} 生质，{r.components} 工业件，{r.advanced} 高级件，{(r.requiresCore?"1 信息核，":"")}1 蚀机幼虫，负载 {r.load}，{q.time/60000f:0.##} 天";}
     void Choose(Corpse c)
@@ -153,7 +153,7 @@ public sealed class VexProcessor : Building
         Pawn larva=null;
         if(mode==VexMode.Incubate){
             larva=Map.listerThings.ThingsOfDef(VexDefs.NullIE_Vex_Larva).OfType<Pawn>().FirstOrDefault(p=>ValidLarva(p,null));
-            if(larva==null){Works.Warn("分解巢八格内需要一只成年、未征召的永久蚀机幼虫。请确认它清醒、可达且未被占用。");return;}
+            if(larva==null){Works.Warn("分解巢八格内需要一只成年、未征召的单独培育的蚀机幼虫。请确认它清醒、可达且未被占用。");return;}
             if(!Ready(r,c,false)){
                 if(!r.research.IsFinished)Works.Warn("需要研究："+r.research.LabelCap);
                 else if(!Works.Net.Allows(r.load))Works.Warn($"共生负载不足：已用 {Works.Net.Load}/{Works.Net.Capacity}，本次还需 {r.load}。请先扩容。");
@@ -218,6 +218,6 @@ public sealed class VexDelivery : JobDriver
         wait.AddPreInitAction(()=> (TargetA.Thing as VexProcessor)?.Processing(true));
         wait.AddFinishAction(()=> (TargetA.Thing as VexProcessor)?.Processing(false));
         yield return wait;
-        yield return Toils_General.Do(()=>{if(!((VexProcessor)TargetA.Thing).Commit(pawn,TargetB.Thing as Corpse,TargetC.Thing as Pawn,route,mode,mine))Works.Warn("交付条件已变化，未扣料。请检查目标、幼虫、材料、负载和空位。");});
+        yield return Toils_General.Do(()=>{if(!((VexProcessor)TargetA.Thing).Commit(pawn,TargetB.Thing as Corpse,TargetC.Thing as Pawn,route,mode,mine))Works.Warn("交付条件有变，未消耗材料。请检查目标、幼虫、材料、负载和空位。");});
     }
 }

@@ -3,7 +3,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Network</defName>
     <label>神经网络</label>
-    <description>用机械神经中继器放大巢群信号。每座通电的中继器增加 6 点共生负载容量，可维持更多寄生茧、共生体和改造器官。它不会增加普通巢虫的数量。</description>
+    <description>将活神经缠绕在中继器的电极上，可以放大虫巢传出的微弱信号，让虫群同时照料更多寄生茧、共生体和改造器官。\n\n每座通电的机械神经中继器增加 6 点共生负载容量，不增加普通巢虫的数量。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>900</baseCost>
@@ -16,7 +16,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Decompose</defName>
     <label>机械分解</label>
-    <description>建造机械分解巢，让拾械工虫搬回指定的机械遗骸。消化能获得机械生质，残骸越完整，通常产量越高。想用来复活、提取样本或寄生的遗骸必须单独留出。</description>
+    <description>维克萨用分解腔消化机壳，从中提取机械生质。残骸保存得越完整，通常能回收的生质就越多。\n\n建造机械分解巢后，可指定机械遗骸让拾械工虫搬回。消化会耗尽遗骸，之后无法复活原机、提取样本或进行寄生。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>800</baseCost>
@@ -30,7 +30,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Light</defName>
     <label>轻型寄生</label>
-    <description>让一只蚀机幼虫接管机械飞螳的双刃，在机械分解巢旁结茧。遗骸完整度须达到 30%。破茧的蚀刃共生体占用 2 点共生负载，不占机械师带宽。</description>
+    <description>机械飞螳的双刃即使失去动力，关节也往往完好。引导蚀机幼虫沿传动轴生长，就能让它在机械分解巢旁结茧，长成挥舞双刃的蚀刃共生体。\n\n遗骸完整度须达到 30%。蚀刃共生体占用 2 点共生负载，不占机械师带宽。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>1000</baseCost>
@@ -71,7 +71,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Royal</defName>
     <label>铸巢女王重构</label>
-    <description>在机械分解巢选择机械蜈蚣遗骸，用一枚维克萨信息核和一只蚀机幼虫培育铸巢女王。无需牺牲人类宿主，但遗骸和信息核都会消耗，养殖女王死亡也不返还信息核。</description>
+    <description>机械蜈蚣宽大的环甲足以容纳铸巢女王的幼体。只要有信息核引导，蚀机幼虫就能在机壳里发育成女王，无需牺牲人类宿主。\n\n在机械分解巢培育一只女王需消耗一具机械蜈蚣遗骸、一枚维克萨信息核和一只蚀机幼虫。培育出的女王死后不会留下信息核。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>2000</baseCost>
@@ -85,7 +85,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Analysis</defName>
     <label>结构解析</label>
-    <description>在机械分解巢精密提取完整度至少 30% 的适配遗骸，记录该型号的结构，供后续器官移植使用。提取会消耗遗骸，不产生机械生质。建造结构档案囊可查阅已有记录。</description>
+    <description>仔细拆开机械关节，就能看清各个部件怎样连接。虫群会记住这些结构，在培育移植器官时仿制它们。\n\n机械分解巢可从完整度至少 30% 的适用遗骸中精密提取结构样本。提取会耗尽遗骸，不产生机械生质。已有记录可在结构档案囊查阅。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>900</baseCost>
@@ -111,7 +111,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Graft</defName>
     <label>机械器官移植</label>
-    <description>建造改造蛹室，为成年维克萨移植基础机械器官。先解析对应的结构样本，再检查宿主的槽位和安装部位。器官会提高机械化程度，也可能让宿主更容易受电磁脉冲干扰。</description>
+    <description>在改造蛹室里，虫体的神经能沿着新植入的机械器官生长，逐渐接管它的活动。机械部件越多，宿主也越容易受到电磁脉冲干扰。\n\n可为成年维克萨移植基础机械器官。移植前需解析相应的结构样本，宿主也要有完好的安装部位和足够的空闲槽位。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>1300</baseCost>
@@ -154,7 +154,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Memory</defName>
     <label>机械记忆</label>
-    <description>让己方共生体在地图上死亡时留下机械记忆核心，记录历代宿主的服役时间与击杀数。在改造蛹室中，一只尚未继承记忆的成年共生体可以接过这段记录。</description>
+    <description>共生体的神经会在记忆核心里留下生前反复练习的动作。即使宿主已经死亡，这些经验仍能传给下一只共生体。\n\n己方共生体在地图上死亡时会留下机械记忆核心，记录历代宿主的服役时间和击杀数。成年共生体可在改造蛹室继承一次记忆。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>1800</baseCost>
@@ -167,7 +167,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Infestation</defName>
     <label>蚀机侵染</label>
-    <description>蚀机幼虫可以干扰六格内已适配的敌方机械体，持续 15 秒。若目标在标记期间死亡，寄生其合格遗骸所需的机械生质减少 10%。不能接管活体，也不会提高消化产量。</description>
+    <description>蚀机幼虫能干扰某些敌方机械体的传动信号。干扰留下的痕迹有助于幼虫辨认机体内的线路，寄生时也就少耗一些机械生质。\n\n作用距离六格，持续 15 秒。若目标在标记期间死亡，寄生其合格遗骸所需的机械生质减少 10%。无法接管仍在运作的机械体，也不会提高消化产量。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>1200</baseCost>
@@ -181,7 +181,7 @@
   <ResearchProjectDef>
     <defName>NullIE_Vex_Fabrication</defName>
     <label>万械生产</label>
-    <description>在机械分解巢用蚀机幼虫直接培育万械母虫，无需机械遗骸。让成年母虫留在设施十格内且视线通畅，可让每次消化多产 1 份机械生质，并使蛹室改造进度加快 20%。多只母虫不能叠加。</description>
+    <description>万械母虫擅长用细小的装配臂剥离金属和接合神经，既能帮分解巢回收残料，也能协助蛹室移植器官。机械分解巢可用蚀机幼虫直接培育母虫，无需机械遗骸。\n\n成年母虫在设施十格内且视线畅通时，每次消化多产 1 份机械生质，蛹室改造速度提高 20%。多只母虫的效果不叠加。</description>
     <tab>NullIE_Vex_Research</tab>
     <techLevel>Industrial</techLevel>
     <baseCost>2000</baseCost>
@@ -219,7 +219,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>NullIE_Vex_Processor</defName>
     <label>机械分解巢</label>
-    <description>一对剪钳将残骸送入不断收缩的分解腔。指定一具解禁、未被占用的机械遗骸，成年拾械工虫会把它搬回来。消化、精密提取和寄生只能选一项，处理后不能复活原机。\n\n提取和寄生要求完整度至少 30%。培育时，把永久蚀机幼虫和解禁的散装材料放在分解巢八格内、可见且可达的位置，巢旁留一格空地供结茧。</description>
+    <description>机械分解巢用一对剪钳将拾械工虫拖回的机壳送进分解腔。虫群可以把机壳消化成机械生质，也可以保留里面的精密结构，供提取样本或寄生。\n\n成年拾械工虫只搬运已解禁、未被占用的遗骸。消化、精密提取和寄生只能选一项，处理后无法复活原机。提取和寄生要求遗骸完整度至少为 30%。\n\n培育时，分解巢八格内须有一只单独培育的成年蚀机幼虫和已解禁的散装材料，两者都须在视线内，且工虫能够到达。巢旁还需留一格空地供结茧。</description>
     <thingClass>NullIE.VexProcessor</thingClass>
     <graphicData>
       <texPath>NullIE/Vexara/Building/Processor</texPath>
@@ -248,7 +248,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>NullIE_Vex_Cocoon</defName>
     <label>机械寄生茧</label>
-    <description>茧膜下的神经丝正逐根接通机械关节。结茧时已消耗幼虫和原料，茧毁后无法取回。暂停仍占用共生负载。\n\n失去连接时，指定十二格内可见的己方机械分解巢。缝械工虫可以护理，蓄能虫可以催化。进度已满却无法破茧时，请清出相邻的安全落脚点。</description>
+    <description>茧膜下的神经丝正逐根接通机械关节。缝械工虫能照料尚未成熟的茧，蓄能虫则能加快孵化。结茧时幼虫和原料就已耗尽，即使茧被毁也无法取回。\n\n暂停孵化仍占用共生负载。连接中断时，可重新指定十二格内看得见的己方机械分解巢。孵化完成后，幼虫需要一处相邻的安全空地才能破茧。</description>
     <thingClass>NullIE.VexCocoon</thingClass>
     <graphicData>
       <texPath>NullIE/Vexara/Building/Cocoon</texPath>
@@ -388,7 +388,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>NullIE_Vex_Archive</defName>
     <label>结构档案囊</label>
-    <description>囊壁上的神经褶皱保存着虫群已经解析的结构。选中后可查看样本清单；若缺少某种结构，可在机械分解巢对相应遗骸进行精密提取。记录由整个虫群共享，不随档案囊被毁而消失。</description>
+    <description>囊壁上的神经褶皱保存着虫群已经解析的结构样本。整群维克萨都能辨认这些结构，即使档案囊被毁，虫群也不会忘记。\n\n可在这里查阅已有样本。缺少的结构可由机械分解巢从相应遗骸中精密提取。</description>
     <thingClass>NullIE.VexStation</thingClass>
     <graphicData>
       <texPath>NullIE/Vexara/Building/Archive</texPath>
@@ -417,7 +417,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>NullIE_Vex_Chamber</defName>
     <label>改造蛹室</label>
-    <description>夹臂沿着甲缝接入神经束，为八格内可见的成年维克萨安装或拆除器官。需要相应研究、样本、空闲部位、槽位和负载容量。安装完成时从八格内扣除散装材料；拆下的器官会被销毁。\n\n完成机械记忆研究后，可让尚未继承记忆的共生体读取附近的机械记忆核心。继承立即消耗核心。</description>
+    <description>蛹室的夹臂沿着甲缝伸入虫体，把新器官接到原有的神经束上。安装或拆除器官时，成年维克萨必须留在蛹室八格内，且与蛹室之间没有遮挡。\n\n安装前需完成相应研究、取得结构样本，并留出安装部位、槽位和共生负载。手术完成时消耗八格内的散装材料。拆除会销毁器官。\n\n完成机械记忆研究后，尚未继承过记忆的共生体还可在这里读取附近的机械记忆核心。继承会立即消耗核心。</description>
     <thingClass>NullIE.VexStation</thingClass>
     <graphicData>
       <texPath>NullIE/Vexara/Building/Graft</texPath>
@@ -513,7 +513,7 @@
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_Starved</defName>
     <label>供给不足</label>
-    <description>同一地图上的共生巢没能付清这只虫的维护费用。关节开始发涩，移动和攻击略微减慢。向共生巢装填机械生质；放在仓库或棘塔弹仓里都不算补给。</description>
+    <description>共生巢供应的机械生质不足，关节开始发涩，移动和攻击都比平时稍慢。\n\n请把机械生质装入本地图的共生巢。存放在仓库或磁轨棘塔弹仓里的生质无法供虫群取用。</description>
     <stages>
       <li>
         <statFactors>
@@ -527,7 +527,7 @@
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_Slow</defName>
     <label>机械迟滞</label>
-    <description>机械生质断供累计已达 12 小时，移速降低 35%，攻击间隔延长。继续断供会导致停摆。向本地图的共生巢补足机械生质，症状会随欠账结清逐步缓解。电磁迟滞则是另一种故障。</description>
+    <description>机械生质断供累计已达 12 小时。关节缺少润滑，移速降低 35%，攻击间隔延长。继续断供会使传动器停转。\n\n向本地图的共生巢补充机械生质后，等缺少的生质补足，关节就会逐渐恢复正常。补给不能解除电磁迟滞。</description>
     <stages>
       <li>
         <statFactors>
@@ -541,7 +541,7 @@
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_Halt</defName>
     <label>系统停摆</label>
-    <description>断供累计已达 48 小时。传动器停转，虫体无法正常行动，改造器官停用。向同一地图的共生巢装填机械生质。蓄能虫可用紧急重启暂时唤醒它 6 小时，但不能抵消欠账。</description>
+    <description>机械生质断供累计已达 48 小时。传动器已经停转，虫体无法正常行动，改造器官也已停用。\n\n需要向本地图的共生巢补充机械生质。蓄能虫可以紧急重启传动器，暂时唤醒同伴 6 小时，但无法代替补给。</description>
     <stages>
       <li>
         <hungerRateFactor>0</hungerRateFactor>
@@ -556,7 +556,7 @@
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_Sleep</defName>
     <label>机械休眠</label>
-    <description>断供累计已达 72 小时。虫体进入深度休眠，不再感到饥饿，仍占用共生负载。向同图共生巢补足机械生质，等待维护逐步恢复。紧急重启只能临时唤醒，无法代替补给。</description>
+    <description>机械生质断供累计已达 72 小时。虫体陷入深度休眠，不再感到饥饿，仍占用共生负载。\n\n向本地图的共生巢补足机械生质后，虫体会逐渐恢复。紧急重启只能暂时唤醒它，无法代替补给。</description>
     <stages>
       <li>
         <hungerRateFactor>0</hungerRateFactor>

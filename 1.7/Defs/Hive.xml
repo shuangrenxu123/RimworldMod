@@ -3,7 +3,7 @@
   <ThingDef ParentName="VFEI2_BuildingInsectoidBase">
     <defName>NullIE_WildHive</defName>
     <label>萨伊卡虫巢</label>
-    <description>甲片间能听到低沉的振鸣。巢体受惊后，群虫会从菌毯下涌出。</description>
+    <description>萨伊卡虫群沿着地下矿脉筑巢。地表露出的几片硬壳只围住了巢口，底下的通道往往一直延伸到岩层深处。即使虫群已经休眠，岩壁里有时仍能听见低沉的嗡鸣，很容易被误认为是远处钻机的声音。惊动巢穴会唤醒里面的虫群。</description>
     <thingClass>Hive</thingClass>
     <graphicData>
       <texPath>NullIE/Building/Hive</texPath>
@@ -80,7 +80,7 @@
   <ThingDef ParentName="VFEI2_BuildingInsectoidBase">
     <defName>NullIE_ColonyHive</defName>
     <label>人造萨伊卡虫巢</label>
-    <description>工虫维护巢室，猎虫负责捕食，卫虫守卫菌毯。需要定期维护；多个虫巢靠得太近会增加维护负担。</description>
+    <description>用女王的信息核引导萨伊卡工虫筑成的巢穴。工虫会用虫胶封住岩壁上的裂隙，在温暖潮湿的巢室里照料幼虫。随着虫群壮大，通往外界的巢道也会逐渐拓宽，足以让成年的卫虫出入。\n\n人造虫巢需要定期维护，可用萨伊卡信息核扩建，培育鸣须工虫、弧棘猎虫和断路卫虫。</description>
     <thingClass>VFEInsectoids.ArtificialHive</thingClass>
     <graphicData>
       <texPath>NullIE/Building/Hive</texPath>
@@ -182,7 +182,7 @@
   <ThingDef ParentName="VFEI2_PherocoreBase">
     <defName>NullIE_Core</defName>
     <label>萨伊卡信息核</label>
-    <description>女王体内的气味腺。可用于建立或扩建萨伊卡虫巢、培育守巢器官，或通过手术孕育一只女王。</description>
+    <description>萨伊卡女王双冠下的一枚气味腺。即使女王已经死去，腺体散发的气味仍能让工虫认出她，甚至继续把虫胶送到存放它的地方。殖民者正是利用这一点，引导虫群筑巢、扩建育虫室和培育棘巢。\n\n每只萨伊卡女王死后都会留下一枚信息核。将它植入人体也能孕育新的女王，但女王孵化时宿主会死亡。</description>
     <graphicData>
       <texPath>NullIE/Item/Core</texPath>
     </graphicData>
@@ -201,7 +201,7 @@
   <ThingDef ParentName="VFEI2_ThumperBase">
     <defName>NullIE_Caller</defName>
     <label>萨伊卡女王召唤器</label>
-    <description>一次性震动装置。启动后会引来萨伊卡女王及其护卫。重复挑战会招来更大的虫群。</description>
+    <description>萨伊卡虫巢遇袭时，守卫会有节律地敲击岩壁，向附近的虫群求援。这台一次性装置用沉重的钢板敲击地面，模仿同样的振动，引来女王和她的护卫。\n\n反复召唤会招来越来越多的虫族，最多会有三只女王同时赶来。</description>
     <graphicData>
       <texPath>NullIE/Building/CallerBase</texPath>
     </graphicData>
@@ -290,6 +290,7 @@
   <VFEInsectoids.InsectGenelineDef>
     <defName>NullIE_Storm</defName>
     <label>萨伊卡种系</label>
+    <description>萨伊卡最早生活在富含金属的地下岩层中。工虫靠微弱的电流辨认矿脉，女王则借助导电的矿石，把信号传到相隔甚远的巢室。过去，一些矿工甚至会跟着外出觅食的工虫寻找矿石。\n\n机械族侵入矿道后，放电能力较强的虫群更容易守住巢穴。如今，萨伊卡的猎虫能隔着一段距离射出带电的甲刺，卫虫则在近身搏斗时用前螯放电。它们的电棘对机械体格外有效，维克萨虫族身上的机械部件越多，受到的伤害也越重。</description>
     <hive>NullIE_WildHive</hive>
     <spawnWeight>0.05</spawnWeight>
     <boss>NullIE_Queen</boss>

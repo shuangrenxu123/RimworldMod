@@ -141,7 +141,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Tender</defName>
     <label>护育共生体</label>
-    <description>机械独角仙的拱甲被两枚分泌腺撑开。护育低下头，用一只钳子夹紧破口，另一只钳子把机械生质压入缝隙。\n\n用“结构护理”手动指定己方受伤的维克萨、寄生茧、可维修建筑或受支持的受控机械体。每次消耗 1 份机械生质。伤员需先脱战；维修机械体时须解除征召，并消耗它自身的能量。</description>
+    <description>机械独角仙的拱甲被两枚分泌腺撑开。护育低下头，用一只钳子夹紧破口，另一只钳子把机械生质压入缝隙。\n\n每次结构护理消耗 1 份机械生质，可照料寄生茧、修理建筑，或为脱战的己方维克萨处理伤口。部分受控机械体也能接受维修，但须先解除征召，维修时还会消耗机械体自身的能量。</description>
     <statBases>
       <MoveSpeed>2.7</MoveSpeed>
       <MarketValue>1750</MarketValue>
@@ -437,7 +437,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Mortar</defName>
     <label>远矛共生体</label>
-    <description>机械冥魂原本宽大的侧甲成了两根长矛的支架。远矛压低头部，沿背上并排的发射器先后打出两发穿甲弹。\n\n它能打到 43 格外的目标，但弹道是直的，不能越过墙壁炮击。应当在敌人接近之前，把它安置在视野开阔的阵地上。</description>
+    <description>机械冥魂宽大的侧甲成了两根长矛的支架。远矛压低头部，沿背上并排的发射器先后打出两发穿甲弹。\n\n远矛的射程可达 43 格，但弹丸无法越过墙壁。开阔的阵地能让它在敌人接近前多打上几轮。</description>
     <statBases>
       <MoveSpeed>1.85</MoveSpeed>
       <MarketValue>2150</MarketValue>

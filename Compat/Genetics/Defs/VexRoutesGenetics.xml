@@ -18,7 +18,7 @@
     <label>解析虫族基因组</label>
     <research>NullIE_Vex_GeneLink</research>
     <input>GR_InsectoidGenetic</input>
-    <description>消耗一份虫族基因组，永久归档复合几丁甲所需的结构样本。请选择档案囊八格内可见、可达、已解禁且未预留的散放基因组。</description>
+    <description>解析虫族基因组后，虫群会永久记住复合几丁甲的结构。\n\n每次解析消耗一份单独存放的基因组。材料须放在档案囊八格内，且可见、可达、已解禁、无人预留。</description>
   </NullIE.VexExchange>
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_Chitin</defName>

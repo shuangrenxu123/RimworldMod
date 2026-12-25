@@ -1,0 +1,12 @@
+{
+  "url": "https://ops.47-252-20-240.sslip.io/v1/images/edits",
+  "model": "gpt-image-2.6-flare",
+  "n": "1",
+  "background": "transparent",
+  "size": "1536x1024",
+  "prompt": "Draw ONE living adult RimWorld Lithophage insect pawn in the precise direction of reference 1 and 2. EAST side view, head RIGHT down, near eye and jaw visible, rear LEFT. Level belly. At unchanged length the back rises halfway between the references, overall width twice height. Reference 1 is thin pale freshly molted; reference 2 is fully armored. Draw the INTERMEDIATE mineral deposition stage between them, neither endpoint.  Keep identical head proportions, stance, adult length and tiny tucked feet. Three transverse solid scutes: narrow shoulder, broad middle wrapping the flanks, rounded rear. Each plate has grown to fit the next, moderate depth visible as a single narrow darker side edge. Trailing rims sit flush, NO raised lips or thick exposed strata. Two distinct seams still show small bands of olive living membrane, narrower than ref 1. Muted warm mineral taupe halfway between light sand and deep brown, matte. Keep restrained dark outlines, flat broad tones, austere non-cute vanilla style, no glossy marks or decorations. Single complete centered sprite with generous margins, transparent RGBA, no shadow, scene or text.",
+  "refs": [
+    "docs\\art\\Tamia\\Smith\\emptyeast01\\raw.png",
+    "docs\\art\\Tamia\\Smith\\east02\\raw.png"
+  ]
+}

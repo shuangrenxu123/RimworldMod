@@ -25,6 +25,13 @@ class Content(unittest.TestCase):
                 root=E.parse(file).getroot()
                 for node in root.iter():
                     if node.tag not in ("uiIconPath","texPath","waveIconPath"):continue
+                    if file.name.startswith('Tamia'):
+                        if node.text.startswith('Things/'):
+                            self.assertIn(node.text, {'Things/Item/Resource/AnimalProductRaw/InsectJelly','Things/Item/Resource/Medicine/MedicineHerbal','Things/Item/Resource/Cloth','Things/Plant/Grass'})
+                            continue
+                        suffixes=('_south','_east','_north') if '/Pawn/' in node.text else ('',)
+                        for suffix in suffixes:self.assertTrue((ROOT/'Textures'/(node.text+suffix+'.png')).is_file(),node.text)
+                        continue
                     if file.name.startswith('Vex'):
                         self.assertTrue(node.text.startswith('NullIE/Vexara/'))
                         continue

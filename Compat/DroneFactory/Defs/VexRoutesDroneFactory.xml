@@ -18,7 +18,7 @@
     <label>追踪无人机核心</label>
     <research>NullIE_Vex_DroneSignal</research>
     <input>VQE_DroneCore</input>
-    <description>在定居点内选择档案囊八格内可见、可达、已解禁且未预留的散放无人机核心。世界地图上已有普通组装工厂时不能再次追踪；成功定位后才消耗一枚核心。</description>
+    <description>档案囊可以追踪无人机核心里残留的工厂信号。世界地图上已有普通组装工厂时，无法再次追踪。\n\n核心须单独放在定居点内，距档案囊不超过八格，且可见、可达、已解禁、无人预留。成功定位后才会消耗一枚核心。</description>
     <site>NullIE_Vex_FactorySite</site>
   </NullIE.VexExchange>
 </Defs>

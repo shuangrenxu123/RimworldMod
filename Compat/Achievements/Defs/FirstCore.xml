@@ -3,7 +3,7 @@
   <AchievementsExpanded.AchievementDef>
     <defName>NullIE_FirstCore</defName>
     <label>雷鸣初歇</label>
-    <description>在殖民地拥有一枚萨伊卡信息核。</description>
+    <description>殖民地获得了第一枚萨伊卡信息核。工虫仍循着女王的气味，往仓库门口送来了虫胶。</description>
     <tab>VFEI2_AchievementsTab</tab>
     <tracker Class="AchievementsExpanded.ItemTracker">
       <thingList>

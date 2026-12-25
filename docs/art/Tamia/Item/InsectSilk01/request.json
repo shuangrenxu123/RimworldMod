@@ -1,0 +1,12 @@
+{
+  "url": "https://ops.47-252-20-240.sslip.io/v1/images/edits",
+  "model": "gpt-image-2.6-flare",
+  "n": "1",
+  "background": "transparent",
+  "size": "1024x1024",
+  "prompt": "Original RimWorld single resource sprite for the ground, NOT a large illustration. Reference 1 gives the slight overhead camera, line weight and minimal flat shading ONLY, do not copy its shape. Only match ivory silk color and loops from the flank of reference 2. No insect, shell or legs. \u4e3a\u300a\u73af\u4e16\u754c\u300b1.7 \u7684\u539f\u521b\u5854\u7c73\u4e9a\u79cd\u7cfb\u7ed8\u5236\u4e00\u5f20\u7269\u54c1\u8d34\u56fe\u3002\u4e3b\u9898\u4e3a\u300c\u866b\u4e1d \u00b7 \u7eba\u7ec7\u539f\u6599\u300d\u3002\u6cbf\u7528\u300a\u866b\u65cf\u6d3e\u7cfb\u6269\u5c55 2\u300b\u7684\u4e8c\u7ef4\u7b80\u6d01\u9020\u578b\u3002\u5c11\u91cf\u5927\u8272\u5757\u548c\u5e72\u51c0\u6697\u8fb9\uff0c\u5de6\u4e0a\u53d7\u5149\uff0c\u538b\u4f4e\u53cd\u5149\uff0c\u7f29\u5c0f\u540e\u526a\u5f71\u5b8c\u6574\u3002\u8f7b\u4fef\u89c6\uff0c\u4e00\u7ede\u6a2a\u653e\u7684\u8c61\u7259\u767d\u751f\u7269\u4e1d\u675f\uff0c\u4e24\u7aef\u84ec\u677e\uff0c\u4e2d\u95f4\u4ee5\u4e00\u5708\u6d45\u85fb\u7eff\u8272\u4e1d\u5e26\u675f\u7d27\uff0c\u5c3e\u7aef\u62bd\u51fa\u4e00\u5c0f\u6bb5\u6298\u56de\u7684\u4e1d\u3002\u4e24\u4e2a\u9971\u6ee1\u73af\u5f62\u6298\u9762\u914d\u51b7\u7070\u5185\u51f9\u9634\u5f71\uff0c\u8f6e\u5ed3\u5448\u77ed\u6a2a\u5411\u7684\u53cc\u74e3\uff0c\u547c\u5e94\u7eba\u8150\u866b\u8179\u4fa7\u4e1d\u675f\u3002\u7f29\u5c0f\u4ecd\u80fd\u533a\u5206\u4e1d\u7ebf\u548c\u5e03\u5377\u3002\u4e0d\u8981\u9488\u3001\u526a\u5200\u3001\u6728\u8f74\u6216\u6bdb\u7ed2\u566a\u70b9\u3002 One compact readable silhouette at 32 pixels. Restrained flat colors, no texture noise. Centered and complete, transparent RGBA with 10% clear margins. No ground, shadow, text, background or UI. No variants.",
+  "refs": [
+    "E:\\SteamLibrary\\steamapps\\workshop\\content\\294100\\3309003431\\Textures\\Things\\Item\\VFEI_Chitin\\VFEI_Chitin_b.png",
+    "docs\\art\\Tamia\\Silk\\east01\\raw.png"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "n": "1",
+  "references": [
+    "Textures\\NullIE\\Building\\SentryBase.png",
+    "docs\\art\\Saika\\Remake01\\Buildings\\Hive\\raw.png",
+    "docs\\art\\Saika\\Remake01\\Guard\\east04\\raw.png"
+  ]
+}

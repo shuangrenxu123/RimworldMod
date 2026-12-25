@@ -3,7 +3,7 @@
   <ThingDef ParentName="VFEI2_BaseInsect">
     <defName>NullIE_Worker</defName>
     <label>鸣须工虫</label>
-    <description>以双须探测金属的工虫。颚尖偶尔放出短脉冲，能扰乱机械体。</description>
+    <description>鸣须工虫用一对细长的触须探查岩层中的微弱电流，沿着矿脉为虫群开辟巢道。早年的矿工发现，工虫停下来反复敲打岩壁的地方，往往就埋着矿石，便给它们起了个“小领班”的绰号。\n\n在巢里，工虫大半时间都在修补巢室、照料幼虫。它们的颚很小，咬住入侵者时却能放出一股电流，偶尔也能让机械体停下来。</description>
     <statBases>
       <MoveSpeed>3.25</MoveSpeed>
       <Flammability>0.7</Flammability>
@@ -109,7 +109,7 @@
   <ThingDef ParentName="VFEI2_BaseInsect">
     <defName>NullIE_Lancer</defName>
     <label>弧棘猎虫</label>
-    <description>背脊生有成排导电棘。它在中距离射出单根带电甲刺，面对贴身敌人只能用短颚应战。</description>
+    <description>弧棘猎虫的祖先靠一对大颚在狭窄的矿道里捕猎。自从机械族侵入矿井，能够在远处击倒猎物的个体逐渐多了起来。如今的猎虫只剩一对短颚，背上却长出了三根向前倾斜的长棘。\n\n猎虫伏低身体时能将背棘对准猎物，每次射出一根带电的甲刺。刺尖扎进装甲后，释放的电荷有时会使机械体暂时停摆。</description>
     <statBases>
       <MoveSpeed>3.1</MoveSpeed>
       <Flammability>0.7</Flammability>
@@ -170,8 +170,8 @@
         <label>发射电棘</label>
         <hasStandardCommand>true</hasStandardCommand>
         <range>18.9</range>
-        <warmupTime>2.3</warmupTime>
-        <defaultCooldownTime>3.2</defaultCooldownTime>
+        <warmupTime>2.1</warmupTime>
+        <defaultCooldownTime>2.9</defaultCooldownTime>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>12</ticksBetweenBurstShots>
         <defaultProjectile>NullIE_Spine</defaultProjectile>
@@ -222,15 +222,15 @@
   <ThingDef ParentName="VFEI2_BaseInsect">
     <defName>NullIE_Guard</defName>
     <label>断路卫虫</label>
-    <description>前肢的放电斑在接触时释放脉冲。厚重的额甲适合堵住巢门，短腿使它很难追击逃敌。</description>
+    <description>断路卫虫常年守在巢穴入口。它的额甲宽厚，颜色又与矿道里的岩石相近，伏在地上时几乎能堵住整条通道。沉重的甲壳使它不善追赶猎物，却很适合在狭窄的巢道里抵挡迎面而来的攻击。\n\n卫虫用钳颚咬住入侵者，再合拢两只前螯。肩头一对雷囊中积蓄的电流能顺着螯尖传入对方体内，尤其容易损伤机械体。</description>
     <statBases>
       <MoveSpeed>2.65</MoveSpeed>
       <Flammability>0.7</Flammability>
       <ComfyTemperatureMin>-25</ComfyTemperatureMin>
       <ComfyTemperatureMax>60</ComfyTemperatureMax>
       <MarketValue>750</MarketValue>
-      <ArmorRating_Blunt>0.45</ArmorRating_Blunt>
-      <ArmorRating_Sharp>0.74</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.6</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.9</ArmorRating_Sharp>
       <Wildness>0.3</Wildness>
       <LeatherAmount>23</LeatherAmount>
     </statBases>
@@ -265,6 +265,17 @@
       <soundMeleeHitBuilding>Pawn_Melee_SmallScratch_HitBuilding</soundMeleeHitBuilding>
       <soundMeleeMiss>Pawn_Melee_SmallScratch_Miss</soundMeleeMiss>
     </race>
+    <comps>
+      <li Class="NullIE.EliteProps">
+        <traits>
+          <li>NullIE_Elite_Counter</li>
+          <li>NullIE_Elite_Insulation</li>
+        </traits>
+        <retaliation>8</retaliation>
+        <chance>0.3</chance>
+        <cooldown>480</cooldown>
+      </li>
+    </comps>
     <tools>
       <li>
         <label>钳颚</label>
@@ -328,7 +339,7 @@
   <ThingDef ParentName="VFEI2_BaseInsect">
     <defName>NullIE_Queen</defName>
     <label>萨伊卡女王</label>
-    <description>女王以一对放电冠协调护卫。她能连续射出两根电棘，腹部和近身防御却相对薄弱。死亡时会留下萨伊卡信息核。</description>
+    <description>萨伊卡女王颈甲后长着一对高耸的长冠。她用双冠发出微弱的电脉冲，借矿脉把信号传遍整座巢穴。即使隔着几层岩壁，各处的工虫也能同时收到女王的召唤。\n\n女王很少离开育虫室。遇到威胁时，她能接连射出两根粗大的电棘，受伤时双冠还可能突然放电，干扰附近的敌对机械体。女王死后，双冠下的气味腺仍能维持很长时间的活性，这便是培育新巢所需的萨伊卡信息核。</description>
     <statBases>
       <MoveSpeed>2.1</MoveSpeed>
       <Flammability>0.7</Flammability>
@@ -404,6 +415,20 @@
       </li>
       <li Class="VEF.AnimalBehaviours.CompProperties_Draftable">
         <makeNonFleeingToo>true</makeNonFleeingToo>
+      </li>
+      <li Class="NullIE.EliteProps">
+        <traits>
+          <li>NullIE_Elite_Regrowth</li>
+          <li>NullIE_Elite_Trample</li>
+          <li>NullIE_Elite_RoyalWill</li>
+          <li>NullIE_Elite_Crown</li>
+        </traits>
+        <interval>600</interval>
+        <heal>1</heal>
+        <retaliation>12</retaliation>
+        <radius>4.9</radius>
+        <chance>0.2</chance>
+        <cooldown>1200</cooldown>
       </li>
     </comps>
     <killedLeavings>

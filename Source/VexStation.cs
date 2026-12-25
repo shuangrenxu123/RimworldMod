@@ -32,7 +32,7 @@ public sealed class VexStation : Building
             if(!Local(patient))info+="\n暂停：解除征召，让目标恢复正常并回到八格内的视线范围。";
             else if(!VexMend.Quiet(patient))info+="\n暂停：请让目标脱离战斗，停止攻击并避免受伤满一分钟。";
             else if(!remove && Works.Net.Stress>=(Clinic?3:1))info+="\n暂停：请恢复神经节点供电或增加共生负载容量。";
-            else if(remaining==0 && !remove)info+=Clinic?"\n等待结算：请检查目标伤势和同图共生巢的生质储备。":"\n等待结算：请检查蛹室八格内可见、可达、解禁且未被预留的散装材料。";
+            else if(remaining==0 && !remove)info+=Clinic?"\n维修尚未完成。请检查伤势和本地图共生巢内的机械生质储备。":"\n改造尚未完成。请检查蛹室八格内的散装材料是否可见、可达、已解禁且无人预留。";
         }
         return (base.GetInspectString()+"\n"+info).Trim();
     }
@@ -44,7 +44,7 @@ public sealed class VexStation : Building
                 foreach(var action in exchange.Actions(this))yield return action;
             yield break;
         }
-        if(patient!=null){yield return Works.Button("取消处理","放弃当前进度。只有完成时才扣料或销毁拆下的器官。",Reset);yield break;}
+        if(patient!=null){yield return Works.Button("取消处理","放弃当前进度。只有完成操作才会消耗材料或销毁拆下的器官。",Reset);yield break;}
         var help=Clinic?"维修消耗同一地图共生巢内的机械生质。只能修补非永久性外伤或重建缺失的外部部位。":"安装所需的散装材料放在蛹室八格内。悬停查看器官效果，拆除会销毁器官。";
         yield return Works.Button(Clinic?"指定维修":"指定改造","指定八格内可见、未征召的成年维克萨。可用活动区让它留在附近。"+help,()=>Find.Targeter.BeginTargeting(new TargetingParameters{canTargetAnimals=true,canTargetPawns=true,validator=t=>t.Thing is Pawn p && Local(p)},t=>Select(t.Pawn)),Clinic?"Repair":"Upgrade");
     }

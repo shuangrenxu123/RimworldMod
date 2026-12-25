@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="NullIE_Vex_FactoryPartBase">
+    <defName>NullIE_Tam_Box</defName><label>封蜡样本箱</label>
+    <description>箱盖上还留着撤离前贴的货签。蜜蜡封住了缝隙，里面的塔米亚信息核应该还活着。\n\n清除守卫后，让殖民者打开样本箱。箱子一旦被毁，信息核也会随之损毁。</description>
+    <graphicData><texPath>NullIE/Vexara/Building/FirstLink</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases><MaxHitPoints>380</MaxHitPoints><Flammability>0.2</Flammability></statBases>
+    <comps><li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>打开封蜡样本箱</useLabel><useDuration>240</useDuration></li><li><compClass>NullIE.TamiaOpen</compClass></li></comps>
+  </ThingDef>
+  <ThinkTreeDef>
+    <defName>NullIE_Tam_Forage</defName><insertTag>Animal_PreMain</insertTag><insertPriority>1</insertPriority>
+    <thinkRoot Class="NullIE.TamiaTasks"/>
+  </ThinkTreeDef>
+  <NullIE.TamiaPlan>
+    <defName>NullIE_Tam_Brew</defName><label>酿造阳蜜</label><role>Bee</role><research>NullIE_Tam_Sun</research>
+    <days>2</days><product>NullIE_Tam_Honey</product><outputNutrition>5.5</outputNutrition><needs><li><kind>Juice</kind><amount>3.5</amount></li></needs>
+  </NullIE.TamiaPlan>
+  <NullIE.TamiaPlan>
+    <defName>NullIE_Tam_Spin</defName><label>纺制虫丝</label><role>Silk</role><research>NullIE_Tam_Weave</research>
+    <days>4</days><product>NullIE_Tam_Thread</product><yieldCount>40</yieldCount><needs><li><kind>Protein</kind><amount>40</amount></li></needs>
+  </NullIE.TamiaPlan>
+  <NullIE.TamiaPlan>
+    <defName>NullIE_Tam_Fibre</defName><label>压制木材</label><role>Smith</role><research>NullIE_Tam_Plate</research>
+    <days>5</days><product>WoodLog</product><yieldCount>45</yieldCount><needs><li><kind>Rock</kind></li><li><item>Hay</item><amount>30</amount></li></needs>
+  </NullIE.TamiaPlan>
+  <NullIE.TamiaPlan>
+    <defName>NullIE_Tam_Cut</defName><label>磨制石砖</label><role>Smith</role><research>NullIE_Tam_Plate</research>
+    <days>5</days><stone>true</stone><needs><li><kind>Rock</kind><amount>3</amount></li></needs>
+  </NullIE.TamiaPlan>
+  <NullIE.TamiaPlan>
+    <defName>NullIE_Tam_Woven</defName><label>轻质覆甲</label><role>Smith</role><research>NullIE_Tam_Plate</research>
+    <days>3</days><armor>NullIE_Tam_Light</armor><needs><li><kind>Rock</kind></li><li><item>Hay</item><amount>15</amount></li></needs>
+  </NullIE.TamiaPlan>
+  <NullIE.TamiaPlan>
+    <defName>NullIE_Tam_Hard</defName><label>矿质覆甲</label><role>Smith</role><research>NullIE_Tam_Plate</research>
+    <days>5</days><armor>NullIE_Tam_Mineral</armor><needs><li><kind>Rock</kind></li><li><item>VFEI2_Chitin</item><amount>15</amount></li></needs>
+  </NullIE.TamiaPlan>
+  <NullIE.TamiaPlan>
+    <defName>NullIE_Tam_Alloy</defName><label>金属覆甲</label><role>Smith</role><research>NullIE_Tam_Metal</research>
+    <days>7</days><armor>NullIE_Tam_Steel</armor><needs><li><kind>Rock</kind></li><li><item>VFEI2_Chitin</item><amount>20</amount></li><li><item>Steel</item><amount>25</amount></li></needs>
+  </NullIE.TamiaPlan>
+  <NullIE.TamiaPlan>
+    <defName>NullIE_Tam_Jelly</defName><label>精炼虫王浆</label><role>Queen</role><research>NullIE_Tam_Eco</research>
+    <days>1</days><product>VFEI2_RoyalInsectJelly</product><yieldCount>2</yieldCount><needs><li><item>NullIE_Tam_Honey</item><amount>30</amount></li></needs>
+  </NullIE.TamiaPlan>
+  <NullIE.TamiaPlan>
+    <defName>NullIE_Tam_Med</defName><label>分泌医疗凝胶</label><role>Queen</role><research>NullIE_Tam_Eco</research>
+    <days>1</days><product>NullIE_Tam_Gel</product><yieldCount>3</yieldCount><needs><li><item>NullIE_Tam_Honey</item><amount>15</amount></li><li><item>MedicineHerbal</item><amount>3</amount></li></needs>
+  </NullIE.TamiaPlan>
+  <NullIE.TamiaPlan>
+    <defName>NullIE_Tam_Humus</defName><label>培育沃土囊</label><role>Queen</role><research>NullIE_Tam_Eco</research>
+    <days>2</days><product>NullIE_Tam_Pod</product><yieldCount>8</yieldCount><needs><li><kind>Rot</kind><amount>20</amount></li><li><item>Hay</item><amount>20</amount></li></needs>
+  </NullIE.TamiaPlan>
+</Defs>

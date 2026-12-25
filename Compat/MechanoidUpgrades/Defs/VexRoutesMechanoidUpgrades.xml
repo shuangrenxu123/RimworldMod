@@ -18,14 +18,14 @@
     <label>解析 A 级维修模块</label>
     <research>NullIE_Vex_Reverse</research>
     <input>MU_Module_Repair_A</input>
-    <description>消耗一个已拆下的 A 级维修模块，永久归档自补网膜所需的结构样本。请选择档案囊八格内可见、可达、已解禁且未预留的散放模块。</description>
+    <description>解析A 级维修模块后，虫群会永久记住自补网膜的结构。\n\n每次解析消耗一个已拆下的模块。材料须放在档案囊八格内，且可见、可达、已解禁、无人预留。</description>
   </NullIE.VexExchange>
   <NullIE.VexExchange>
     <defName>NullIE_Vex_DecodeMelee</defName>
     <label>解析 A 级近战模块</label>
     <research>NullIE_Vex_Reverse</research>
     <input>MU_Module_Melee_A</input>
-    <description>消耗一个已拆下的 A 级近战模块，永久归档扭矩肌腱所需的结构样本。请选择档案囊八格内可见、可达、已解禁且未预留的散放模块。</description>
+    <description>解析A 级近战模块后，虫群会永久记住扭矩肌腱的结构。\n\n每次解析消耗一个已拆下的模块。材料须放在档案囊八格内，且可见、可达、已解禁、无人预留。</description>
   </NullIE.VexExchange>
   <HediffDef ParentName="NullIE_Vex_Timed">
     <defName>NullIE_Vex_RepairMesh</defName>

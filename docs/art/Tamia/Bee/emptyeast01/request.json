@@ -1,0 +1,10 @@
+{
+  "model": "gpt-image-2.6-flare",
+  "size": "1024x1024",
+  "n": "1",
+  "background": "transparent",
+  "prompt": "Draw one complete original RimWorld pawn texture, the same healthy ADULT Sunhoney insect immediately after honey harvest. Reference 1 is the approved full state in the requested direction: lock that camera, head size, stance, line weight, exact head, cream thorax, hidden feet, shoulder roots and two pairs of overlapping green rounded chitin plates, smaller front and broad rear.  Strict EAST profile, head RIGHT. Keep near eye and tucked scraping jaw, hide far eye and far plates as before. On LEFT pull rear end forward toward thorax, leaving about half the original sac length. Lift its lower rim clear of foot level. Only the single storage abdomen changes: replace the entire swollen gold bulb with a distinctly smaller, raised, soft pale straw yellow-green pouch, still rounded and healthy, one or two short shallow crease lines. No orange honey, no damage, not a corpse or juvenile. Keep body scale even if extra space is left. Same sparse dark contours, matte flat fills for a 48px vanilla pawn. No botanical veins, wings, new limbs, highlights, shadow, text or ground. One sprite, transparent PNG with generous margins.",
+  "refs": [
+    "docs\\art\\Tamia\\Bee\\east02\\raw.png"
+  ]
+}

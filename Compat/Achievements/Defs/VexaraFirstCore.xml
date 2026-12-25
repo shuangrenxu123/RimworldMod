@@ -3,7 +3,7 @@
   <AchievementsExpanded.AchievementDef>
     <defName>NullIE_Vex_FirstInformationCore</defName>
     <label>初识铸巢</label>
-    <description>在殖民地拥有一枚维克萨信息核。离开女王的身体后，这枚小小的腺体仍在向四周发送组装指令。</description>
+    <description>殖民地获得了第一枚维克萨信息核。即使离开女王的身体，腺体里的存储器仍在向周围发送组装指令。</description>
     <tab>VFEI2_AchievementsTab</tab>
     <tracker Class="AchievementsExpanded.ItemTracker">
       <thingList>

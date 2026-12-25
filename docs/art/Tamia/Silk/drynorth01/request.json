@@ -1,0 +1,11 @@
+{
+  "model": "gpt-image-2.6-flare",
+  "n": "1",
+  "size": "1024x1024",
+  "background": "transparent",
+  "prompt": "One desiccated RimWorld silkworm pawn. Reference 1 is the exact living species in the required direction; keep camera and orientation. Reference 2 only guides vanilla corpse simplicity. NORTH rear facing viewer. Shrunken hind segment at bottom foreground with two unequal tube remnants separated by notch, one snapped. Middle folds sideways behind it. Back of head at top, no eyes or jaws. All three abdominal segments are deeply dented separately with open charcoal seams, body bent and shrunken, shriveled side folds chipped and tucked in, feet curled underneath. REMOVE all full ivory hanks. Only one or two short broken threads snagged on inward hooks. Neutral ash grey and charcoal ONLY. Change silhouette substantially, not a grayscale recolor. No blood, flies or slime. One complete centered sprite with transparent margins. Sparse matte flat shapes readable at 48px, no gradients, ground, cast shadow, text, extra views or backdrop. Transparent PNG.",
+  "refs": [
+    "docs\\art\\Tamia\\Silk\\north01\\raw.png",
+    "E:\\SteamLibrary\\steamapps\\common\\RimWorld\\Assets.zip!Resources/Textures/Things/Pawn/Animal/Spelopede/Dessicated_Spelopede_north.png.dds.split"
+  ]
+}

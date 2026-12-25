@@ -1,0 +1,10 @@
+{
+  "model": "gpt-image-2.5",
+  "size": "1024x1024",
+  "n": "1",
+  "refs": [
+    "docs\\art\\Saika\\Remake01\\Lancer\\east01\\raw.png",
+    "Acidspitter_north.png",
+    "Textures\\NullIE\\Vexara\\Pawn\\Riveter_north.png"
+  ]
+}

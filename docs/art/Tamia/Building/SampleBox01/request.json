@@ -1,0 +1,11 @@
+{
+  "url": "https://ops.47-252-20-240.sslip.io/v1/images/edits",
+  "model": "gpt-image-2.6-flare",
+  "n": "1",
+  "background": "transparent",
+  "size": "1024x1024",
+  "prompt": "One original RimWorld sprite. Single closed wax-sealed sample case left behind in an evacuated agricultural laboratory. A compact rectangular one-tile RimWorld building, slightly wider than tall. Ref 1 is for in-game camera, ink weight and flat rendering ONLY; do not reproduce its machinery. Front edge horizontal, visible lid from slightly above, no isometric rotation. Dull warm gray metal shell with reinforced dark corner guards and a recessed lid. A clearly visible uneven strip of honey amber beeswax seals the lid seam and drips down slightly over the front latch. A small worn cream cargo tag stuck diagonally onto one corner of the lid, only a simple faded green twin leaf mark, no lettering. Keep the living sample inside completely hidden. No light, no screens, no weapons, no cables, no plants or insects. Readable at 48 px. Broad restrained flat color areas with economical dark outlines, no gradients or tiny detail. One centered complete silhouette with clear margins. Transparent RGBA PNG. No scenery, floor, cast shadow, writing, watermark or checkerboard.",
+  "refs": [
+    "Textures\\NullIE\\Vexara\\Building\\FirstLink.png"
+  ]
+}

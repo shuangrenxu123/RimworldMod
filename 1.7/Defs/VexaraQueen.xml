@@ -18,7 +18,7 @@
   <ThingDef ParentName="NullIE_Vex_Native">
     <defName>NullIE_Vex_Queen</defName>
     <label>铸巢女王</label>
-    <description>铸巢女王的腹腔里，一排排孵化室紧挨着装配臂。贯穿腹甲的神经束既能驱动这些工具，也能发出指挥附近同族的脉冲。\n\n女王能维修虫群，或拆用敌方机械遗骸组装临时铸卫。回收时受伤会中断工作。己方女王的支援行动要消耗同一地图上共生巢内的机械生质。濒死时，她会过载一次。\n\n击败召唤器引来的女王可取得维克萨信息核。己方养殖的女王死亡时不会留下信息核。</description>
+    <description>铸巢女王腹中的孵化室紧挨着一排装配臂。贯穿腹甲的神经束既能驱动这些工具，也能向附近的同族传递指令。女王用装配臂为受伤的虫群缝合伤口，还能就地拆开敌方机械残骸，拼装出一批短命的铸卫。\n\n女王在回收残骸时受伤会中断工作。己方女王支援虫群时会消耗本地图共生巢内的机械生质。濒死时，她会进入一次过载状态。\n\n击败召唤器引来的女王可取得维克萨信息核。殖民地培育的女王死后不会留下信息核。</description>
     <statBases>
       <MoveSpeed>2.1</MoveSpeed>
       <MarketValue>3500</MarketValue>
@@ -85,6 +85,16 @@
           <li>Mech_CentipedeBurner</li>
           <li>Mech_CentipedeGunner</li>
         </hosts>
+      </li>
+      <li Class="NullIE.EliteProps">
+        <traits>
+          <li>NullIE_Elite_Foundry</li>
+          <li>NullIE_Elite_Hydraulics</li>
+          <li>NullIE_Elite_Nerves</li>
+        </traits>
+        <interval>600</interval>
+        <heal>2</heal>
+        <quiet>900</quiet>
       </li>
     </comps>
     <tools>
