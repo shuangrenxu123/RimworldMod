@@ -27,7 +27,7 @@ public sealed partial class Tamia
         if(NullIE_Tam_Eco.IsFinished)
         {
             int wait=Math.Max(0,oasisUntil-Find.TickManager.TicksGame);
-            var oasis=Button("绿洲萌发","指定地面。女王会取来20个沃土囊，消耗20%储备，改良半径5.9格内最多30格沙地或沙砾，避开农田和作物。冷却15天。",()=>Find.Targeter.BeginTargeting(new TargetingParameters{canTargetPawns=false,canTargetBuildings=false,canTargetLocations=true,validator=x=>Ready && x.Cell.InBounds(P.Map) && x.Cell.Standable(P.Map) && !x.Cell.Fogged(P.Map)},x=>Oasis(x.Cell)));
+            var oasis=Button("绿洲萌发",$"指定地面。女王会取来20个沃土囊，消耗20%储备，改良半径5.9格内最多30格沙地或沙砾，避开农田和作物。冷却{ColonySettings.Active.cooldown}天。",()=>Find.Targeter.BeginTargeting(new TargetingParameters{canTargetPawns=false,canTargetBuildings=false,canTargetLocations=true,validator=x=>Ready && x.Cell.InBounds(P.Map) && x.Cell.Standable(P.Map) && !x.Cell.Fogged(P.Map)},x=>Oasis(x.Cell)));
             if(wait>0) oasis.Disable($"还需{wait/60000f:0.0}天"); else if(reserve<.2f) oasis.Disable("光合储备不足20%。");
             yield return oasis;
         }
@@ -60,7 +60,7 @@ public sealed partial class Tamia
         if(!CanBloom || P.Position!=center || P.carryTracker.CarriedThing is not {} stack || stack.def!=NullIE_Tam_Pod || stack.stackCount<20) return;
         var map=P.Map; var cells=Ground(center);
         if(cells.Count==0){Works.Warn("附近已没有可改良的土地，沃土囊未消耗。");return;}
-        stack.SplitOff(20).Destroy(); reserve-=.2f; oasisUntil=Find.TickManager.TicksGame+15*60000;
+        stack.SplitOff(20).Destroy(); reserve-=.2f; oasisUntil=Find.TickManager.TicksGame+ColonySettings.Active.cooldown*60000;
         foreach(var c in cells)
         {
             TamiaPod.Improve(c,map);

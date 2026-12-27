@@ -175,10 +175,14 @@ public sealed partial class VexBody
         var part = Part(module);
         if (part == null) return false;
         foreach (var h in Owner.health.hediffSet.hediffs)
+        {
+            if (h is InsectGraft && h.Part?.def == module.part) return false;
             if ((h is Hediff_AddedPart or Hediff_Implant || h.def.countsAsAddedPartOrImplant) && Related(part, h.Part)) return false;
+        }
         if (Owner.health.surgeryBills is { } stack)
             foreach (var bill in stack.Bills)
-                if (bill is Bill_Medical medical && Related(part, medical.Part)) return false;
+                if (bill is Bill_Medical medical && (Related(part, medical.Part) ||
+                    (medical.Part?.def == module.part && bill.recipe?.addsHediff?.GetModExtension<GraftProperties>() != null))) return false;
         return true;
     }
     internal static bool RanchRestricted(VexRole role, bool powered, bool modified) =>

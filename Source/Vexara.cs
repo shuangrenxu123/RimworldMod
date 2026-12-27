@@ -178,8 +178,9 @@ public sealed partial class VexBody : ThingComp
         var band = Profile.rules.Response(Ratio);
         empReady = Now + Profile.rules.empCooldown;
         var emp = Owner.health.AddHediff(band.effect);
-        if(emp.TryGetComp<HediffComp_Disappears>() is {} timer)timer.ticksToDisappear=(int)Math.Round(timer.ticksToDisappear*EmpFactor);
-        if (band.stun > 0) Owner.stances.stunner.StunFor((int)Math.Round(band.stun*EmpFactor), dinfo.Instigator);
+        float duration=EmpFactor*InsectGraft.EmpScaleFor(Owner);
+        if(emp.TryGetComp<HediffComp_Disappears>() is {} timer)timer.ticksToDisappear=(int)Math.Round(timer.ticksToDisappear*duration);
+        if (band.stun > 0) Owner.stances.stunner.StunFor((int)Math.Round(band.stun*duration), dinfo.Instigator);
         if (running) EndSprint(Profile.sprint);
     }
 

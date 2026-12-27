@@ -3,7 +3,7 @@
   <ThingDef ParentName="NullIE_Vex_FactoryPartBase">
     <defName>NullIE_Tam_Box</defName><label>封蜡样本箱</label>
     <description>箱盖上还留着撤离前贴的货签。蜜蜡封住了缝隙，里面的塔米亚信息核应该还活着。\n\n清除守卫后，让殖民者打开样本箱。箱子一旦被毁，信息核也会随之损毁。</description>
-    <graphicData><texPath>NullIE/Vexara/Building/FirstLink</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <graphicData><texPath>NullIE/Tamia/Building/SampleBox</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
     <statBases><MaxHitPoints>380</MaxHitPoints><Flammability>0.2</Flammability></statBases>
     <comps><li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>打开封蜡样本箱</useLabel><useDuration>240</useDuration></li><li><compClass>NullIE.TamiaOpen</compClass></li></comps>
   </ThingDef>

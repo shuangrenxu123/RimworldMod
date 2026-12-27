@@ -69,7 +69,9 @@ for el in own + E.parse(ROOT/'1.7/Defs/VexaraInsects.xml').findall('ThingDef[@Na
     for stat in el.findall('.//statFactors/*') + el.findall('statBases/*') + el.findall('.//statOffsets/*'): check('StatDef',stat.tag)
     if el.get("ParentName"):assert el.get("ParentName") in parents,el.get("ParentName")
     for node in el.iter():
-        if el.tag=='NullIE.TamiaPlan' and node.tag=='kind':
+        if el.tag=='HediffDef' and el.findtext('defName','').startswith('NullIE_Graft_') and node.tag=='kind':
+            assert el.findtext('defName') == 'NullIE_Graft_'+node.text
+        elif el.tag=='NullIE.TamiaPlan' and node.tag=='kind':
             assert node.text in ('Juice','Protein','Rock','Rot','Item')
         elif node.tag in lookup and len(node)==0:check(lookup[node.tag],node.text)
         if node.tag=="insects":
@@ -85,6 +87,16 @@ for el in own:
     if el.tag == 'RecipeDef':
         if el.find('researchPrerequisite') is not None: check('ResearchProjectDef', el.findtext('researchPrerequisite'))
         for product in el.findall('products/*'): check('ThingDef', product.tag)
+        if el.find('removesHediff') is not None:check('HediffDef',el.findtext('removesHediff'))
+        for part in el.findall('appliedOnFixedBodyParts/li'):check('BodyPartDef',part.text)
+enabled={x.get('IfModActive') for x in E.parse(ROOT/'LoadFolders.xml').findall('v1.7/li')
+         if x.text in {'Compat/'+name for name in selected}}
+if biotech:enabled.add('ludeon.rimworld.biotech')
+for template in E.parse(ROOT/'1.7/Defs/InsectGrafts.xml').findall('RecipeDef[@Name]'):
+    for user in template.findall('recipeUsers/li'):
+        if user.get('MayRequire') and not set(user.get('MayRequire').split(',')) <= enabled:continue
+        check('ThingDef',user.text)
+    if template.find('researchPrerequisite') is not None:check('ResearchProjectDef',template.findtext('researchPrerequisite'))
 biomass=defs['ThingDef','NullIE_Vex_Biomass']
 assert biomass.findtext('graphicData/texPath')=='NullIE/Vexara/Item/Biomass'
 assert biomass.findtext('graphicData/graphicClass')=='Graphic_Single'

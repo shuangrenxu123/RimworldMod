@@ -68,7 +68,7 @@ public sealed class VexNode:ThingComp
     public override void PostDeSpawn(Map map,DestroyMode mode)=>Works.Net.Track(this,false);
     public override void PostExposeData()=>Scribe_Values.Look(ref lastPower,"vexLastPower",-60000);
     public override void CompTickRare(){if(grid?.PowerOn==true)lastPower=Works.Now;}
-    internal int Capacity=>!Works.Owned(parent) || grid!=null && !grid.PowerOn && Works.Now-lastPower>P.buffer?0:P.capacity+(expansion?.GetValue(upstream) is int n ? n*P.upgrade:0);
+    internal int Capacity=>!Works.Owned(parent) || grid!=null && !grid.PowerOn && Works.Now-lastPower>P.buffer?0:ColonySettings.Active.NodeCapacity(P.capacity+(expansion?.GetValue(upstream) is int n ? n*P.upgrade:0));
     public override string CompInspectStringExtra()=>Works.Owned(parent)?$"共生负载：{Works.Net.Load}/{Works.Net.Capacity}（本节点 +{Capacity}）":null;
 }
 
@@ -126,7 +126,7 @@ public sealed partial class VexBody
     private void SaveNetwork(){Scribe_Values.Look(ref debt,"vexDebt");Scribe_Values.Look(ref missed,"vexMissed");Scribe_Values.Look(ref awakeUntil,"vexEmergency");Scribe_Values.Look(ref catalystReady,"vexCatalystReady");SaveModules();}
     private void Toggle(HediffDef def,bool on){var old=Get(Owner,def);if(on && old==null)Owner.health.AddHediff(def);else if(!on && old!=null)Owner.health.RemoveHediff(old);}
     internal void Maintain(int tier){
-        debt+=((route?.upkeep??0)+ExtraLoad*.05f)/24;
+        debt+=((route?.upkeep??0)+ExtraLoad*.05f)*ColonySettings.Active.UpkeepFactor/24;
         int due=(int)Math.Floor(debt+.00001f);
         int fuel=Works.MaintenanceFuel(Owner.Map,due);
         (debt,missed)=Settle(debt,missed,due,fuel,Profile.rules);

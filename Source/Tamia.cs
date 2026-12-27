@@ -39,7 +39,7 @@ public sealed class TamiaPlan : Def
     public float outputNutrition;
     public int Yield=>outputNutrition>0 && product!=null ? TamiaMath.Portions(outputNutrition,product.GetStatValueAbstract(StatDefOf.Nutrition)) : yieldCount;
     public List<TamiaNeed> needs;
-    public string Info => $"{label}：{string.Join("、", needs.Select(n => n.Label + " × " + n.amount))}，{days}天" + (product == null ? "" : $"，产出{Yield}份");
+    public string Info => $"{label}：{string.Join("、", needs.Select(n => n.Label + " × " + n.amount))}，正常储备无诱导约 {days / ColonySettings.Active.ProductionFactor:0.##} 天" + (product == null ? "" : $"，产出{Yield}份");
 }
 public sealed class TamiaProps : CompProperties
 {
@@ -52,9 +52,9 @@ public sealed class TamiaProps : CompProperties
 public static class TamiaMath
 {
     public static float Charge(float old, float glow, float days, int ticks) =>
-        Math.Clamp(old + ((glow >= .2f ? 3f * glow : 0f) - 1f) * ticks / (60000f * days), 0f, 1f);
+        Math.Clamp(old + ((glow >= .2f ? 3f * glow * (ColonySettings.Active.sunlight/100f) : 0f) - 1f) * ticks / (60000f * days), 0f, 1f);
     public static float Rate(float level, TamiaMode mode) => level < .2f || mode == TamiaMode.Work ? 0 :
-        (level < .5f ? .75f : 1f) * (mode == TamiaMode.Produce ? 1.3f : 1f);
+        (level < .5f ? .75f : 1f) * (mode == TamiaMode.Produce ? 1.3f : 1f) * ColonySettings.Active.ProductionFactor;
     public static int Take(int requested, int stack, int available, int floor) => Math.Max(0, Math.Min(Math.Min(stack, requested), available - floor));
     public static int Portions(float nutrition,float unit)=>unit>0?(int)Math.Floor(nutrition/unit+.0001f):0;
     public static int Guards(float points,float power)=>(int)Math.Clamp(Math.Round(Math.Clamp(points*.65f,240,1100)/Math.Max(1,power)),2,10);

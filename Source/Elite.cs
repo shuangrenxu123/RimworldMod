@@ -90,7 +90,7 @@ public sealed class EliteBody : ThingComp
     private void Sync()
     {
         var p = Host;
-        bool adult = Adult(p);
+        bool adult = ColonySettings.Active.elite && Adult(p);
         foreach (var def in Rules.traits)
         {
             var old = p.health.hediffSet.GetFirstHediffOfDef(def);
@@ -108,12 +108,13 @@ public sealed class EliteBody : ThingComp
     public override void CompTickInterval(int delta)
     {
         if (!parent.Spawned || Host.Dead) return;
+        if (parent.IsHashIntervalTick(120, delta)) Sync();
+        if (!ColonySettings.Active.elite) { pending = null; return; }
         if (pending != null)
         {
             FlushImpact();
             if (!parent.Spawned || Host.Dead) return;
         }
-        if (parent.IsHashIntervalTick(120, delta)) Sync();
         var r = Rules;
         if (r.interval <= 0 || !parent.IsHashIntervalTick(r.interval, delta)) return;
         var p = Host;
@@ -131,17 +132,18 @@ public sealed class EliteBody : ThingComp
     {
         if (totalDamageDealt <= 0 || !parent.Spawned || Host.Dead) return;
         int now = lastHit = Find.TickManager.TicksGame;
+        if (!ColonySettings.Active.elite) return;
         UpdateArmor();
         var r = Rules;
         if (r.retaliation <= 0 || now < nextPulse || !Adult(Host) || hit.Def == DamageDefOf.EMP || !hit.Def.ExternalViolenceFor(parent)) return;
         if (r.radius <= 0)
         {
-            if (hit.Tool == null || hit.Instigator is not Pawn attacker || !ValidMech(attacker) || !Rand.Chance(r.chance)) return;
+            if (hit.Tool == null || hit.Instigator is not Pawn attacker || !ValidMech(attacker) || !Rand.Chance(ColonySettings.Active.CounterChance(r.chance))) return;
             nextPulse = now + r.cooldown;
             Shock(attacker);
             return;
         }
-        if (!Rand.Chance(r.chance)) return;
+        if (!Rand.Chance(ColonySettings.Active.CounterChance(r.chance))) return;
         nextPulse = now + r.cooldown;
         var map = parent.Map;
         var center = parent.Position;
@@ -180,7 +182,7 @@ public sealed class EliteStrike : Hediff
     }
     public override void Notify_PawnDamagedThing(Thing target, DamageInfo hit, DamageWorker.DamageResult result)
     {
-        if (hit.Tool == null || hit.Instigator != pawn || !pawn.Spawned || pawn.Dead || !EliteBody.Adult(pawn) || target == null || result.totalDamageDealt <= 0) return;
+        if (!ColonySettings.Active.elite || hit.Tool == null || hit.Instigator != pawn || !pawn.Spawned || pawn.Dead || !EliteBody.Adult(pawn) || target == null || result.totalDamageDealt <= 0) return;
         int now = Find.TickManager.TicksGame;
         if (now < next) return;
         var r = def.GetModExtension<EliteImpact>();
@@ -197,7 +199,7 @@ public sealed class EliteSiege : DamageWorker_Blunt
 {
     public override DamageResult Apply(DamageInfo hit, Thing victim)
     {
-        if (victim is Building && hit.Instigator is Pawn p && p.TryGetComp<EliteBody>() is {} body)
+        if (ColonySettings.Active.elite && victim is Building && hit.Instigator is Pawn p && p.TryGetComp<EliteBody>() is {} body)
         {
             var r = body.Rules;
             hit.SetAmount(r.SiegeAmount(hit.Amount, r.siege != null && EliteBody.Adult(p) && p.health.hediffSet.HasHediff(r.siege)));

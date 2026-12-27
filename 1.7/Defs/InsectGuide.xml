@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <MainButtonDef>
+    <defName>NullIE_InsectGuide</defName>
+    <label>虫族百科</label>
+    <description>查阅三个种系的获取途径、虫种、生产配方、研究及故障排查。</description>
+    <workerClass>NullIE.InsectGuideButton</workerClass>
+    <order>965</order>
+    <validWithoutMap>true</validWithoutMap>
+    <closesWorldView>false</closesWorldView>
+  </MainButtonDef>
+</Defs>

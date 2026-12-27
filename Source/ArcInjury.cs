@@ -10,7 +10,7 @@ public sealed class ArcInjury : DamageWorker_AddInjury
         if (target is Pawn pawn)
         {
             float fraction = pawn.RaceProps.IsMechanoid ? 1f : pawn.TryGetComp<VexBody>()?.Ratio ?? 0f;
-            if (fraction > 0) hit.SetAmount(hit.Amount * (1f + 0.5f * fraction));
+            if (fraction > 0) hit.SetAmount(hit.Amount * (1f + ColonySettings.Active.arcBonus / 100f * fraction));
         }
         return hit;
     }

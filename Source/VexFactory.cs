@@ -105,7 +105,7 @@ public sealed class VexFactorySiteEvent : IncidentWorker
 {
     private SitePartDef Part => def.GetModExtension<VexSiteEventData>().part;
     protected override bool CanFireNowSub(IncidentParms parms) => base.CanFireNowSub(parms) && parms.target is Map { IsPlayerHome: true } &&
-        Faction.OfInsects != null && VexFactoryDefs.NullIE_Vex_AdvancedSymbiosis.IsFinished && !VexSites.Exists(Part);
+        ColonySettings.Active.factoryEvents && Faction.OfInsects != null && VexFactoryDefs.NullIE_Vex_AdvancedSymbiosis.IsFinished && !VexSites.Exists(Part);
     protected override bool TryExecuteWorker(IncidentParms parms) => CanFireNowSub(parms) && VexSites.Open((Map)parms.target, Part);
 }
 
@@ -291,7 +291,7 @@ public sealed class VexScavengers : IncidentWorker
     private Corpse Pick(Map map) => map.listerThings.ThingsInGroup(ThingRequestGroup.Corpse).OfType<Corpse>()
         .FirstOrDefault(c => Eligible(c, map, def.GetModExtension<VexSiteEventData>().eligibleMechs));
     protected override bool CanFireNowSub(IncidentParms parms) => base.CanFireNowSub(parms) && parms.target is Map { IsPlayerHome: true } m &&
-        Faction.OfInsects != null && VexFactoryDefs.NullIE_Vex_AdvancedSymbiosis.IsFinished && m.storyState.LastThreatBigTick > 0 &&
+        ColonySettings.Active.factoryEvents && Faction.OfInsects != null && VexFactoryDefs.NullIE_Vex_AdvancedSymbiosis.IsFinished && m.storyState.LastThreatBigTick > 0 &&
         Find.TickManager.TicksGame - m.storyState.LastThreatBigTick <= (GenDate.TicksPerDay * 2) && !GenHostility.AnyHostileActiveThreatToPlayer(m) &&
         !Find.LetterStack.LettersListForReading.OfType<VexScavengerLetter>().Any(l => l.origin == m) && Pick(m) != null;
     protected override bool TryExecuteWorker(IncidentParms parms)

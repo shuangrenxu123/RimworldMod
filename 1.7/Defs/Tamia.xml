@@ -79,31 +79,31 @@
     <lifeStages>
       <li>
         <bodyGraphicData>
-          <texPath>NullIE/Pawn/Worker</texPath>
+          <texPath>NullIE/Tamia/Pawn/Bee0</texPath>
           <drawSize>0.89</drawSize>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
-          <texPath>NullIE/Pawn/WorkerDry</texPath>
+          <texPath>NullIE/Tamia/Pawn/BeeDry</texPath>
           <drawSize>0.89</drawSize>
         </dessicatedBodyGraphicData>
       </li>
       <li>
         <bodyGraphicData>
-          <texPath>NullIE/Pawn/Worker</texPath>
+          <texPath>NullIE/Tamia/Pawn/Bee0</texPath>
           <drawSize>1.12</drawSize>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
-          <texPath>NullIE/Pawn/WorkerDry</texPath>
+          <texPath>NullIE/Tamia/Pawn/BeeDry</texPath>
           <drawSize>1.12</drawSize>
         </dessicatedBodyGraphicData>
       </li>
       <li>
         <bodyGraphicData>
-          <texPath>NullIE/Pawn/Worker</texPath>
+          <texPath>NullIE/Tamia/Pawn/Bee0</texPath>
           <drawSize>1.35</drawSize>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
-          <texPath>NullIE/Pawn/WorkerDry</texPath>
+          <texPath>NullIE/Tamia/Pawn/BeeDry</texPath>
           <drawSize>1.35</drawSize>
         </dessicatedBodyGraphicData>
       </li>
@@ -186,31 +186,31 @@
     <lifeStages>
       <li>
         <bodyGraphicData>
-          <texPath>NullIE/Pawn/Lancer</texPath>
+          <texPath>NullIE/Tamia/Pawn/Silk0</texPath>
           <drawSize>0.98</drawSize>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
-          <texPath>NullIE/Pawn/LancerDry</texPath>
+          <texPath>NullIE/Tamia/Pawn/SilkDry</texPath>
           <drawSize>0.98</drawSize>
         </dessicatedBodyGraphicData>
       </li>
       <li>
         <bodyGraphicData>
-          <texPath>NullIE/Pawn/Lancer</texPath>
+          <texPath>NullIE/Tamia/Pawn/Silk0</texPath>
           <drawSize>1.23</drawSize>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
-          <texPath>NullIE/Pawn/LancerDry</texPath>
+          <texPath>NullIE/Tamia/Pawn/SilkDry</texPath>
           <drawSize>1.23</drawSize>
         </dessicatedBodyGraphicData>
       </li>
       <li>
         <bodyGraphicData>
-          <texPath>NullIE/Pawn/Lancer</texPath>
+          <texPath>NullIE/Tamia/Pawn/Silk0</texPath>
           <drawSize>1.49</drawSize>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
-          <texPath>NullIE/Pawn/LancerDry</texPath>
+          <texPath>NullIE/Tamia/Pawn/SilkDry</texPath>
           <drawSize>1.49</drawSize>
         </dessicatedBodyGraphicData>
       </li>
@@ -294,31 +294,31 @@
     <lifeStages>
       <li>
         <bodyGraphicData>
-          <texPath>NullIE/Pawn/Guard</texPath>
+          <texPath>NullIE/Tamia/Pawn/Smith0</texPath>
           <drawSize>1.2</drawSize>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
-          <texPath>NullIE/Pawn/GuardDry</texPath>
+          <texPath>NullIE/Tamia/Pawn/SmithDry</texPath>
           <drawSize>1.2</drawSize>
         </dessicatedBodyGraphicData>
       </li>
       <li>
         <bodyGraphicData>
-          <texPath>NullIE/Pawn/Guard</texPath>
+          <texPath>NullIE/Tamia/Pawn/Smith0</texPath>
           <drawSize>1.51</drawSize>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
-          <texPath>NullIE/Pawn/GuardDry</texPath>
+          <texPath>NullIE/Tamia/Pawn/SmithDry</texPath>
           <drawSize>1.51</drawSize>
         </dessicatedBodyGraphicData>
       </li>
       <li>
         <bodyGraphicData>
-          <texPath>NullIE/Pawn/Guard</texPath>
+          <texPath>NullIE/Tamia/Pawn/Smith0</texPath>
           <drawSize>1.82</drawSize>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
-          <texPath>NullIE/Pawn/GuardDry</texPath>
+          <texPath>NullIE/Tamia/Pawn/SmithDry</texPath>
           <drawSize>1.82</drawSize>
         </dessicatedBodyGraphicData>
       </li>
@@ -402,31 +402,31 @@
     <lifeStages>
       <li>
         <bodyGraphicData>
-          <texPath>NullIE/Pawn/Queen</texPath>
+          <texPath>NullIE/Tamia/Pawn/Queen</texPath>
           <drawSize>1.69</drawSize>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
-          <texPath>NullIE/Pawn/QueenDry</texPath>
+          <texPath>NullIE/Tamia/Pawn/QueenDry</texPath>
           <drawSize>1.69</drawSize>
         </dessicatedBodyGraphicData>
       </li>
       <li>
         <bodyGraphicData>
-          <texPath>NullIE/Pawn/Queen</texPath>
+          <texPath>NullIE/Tamia/Pawn/Queen</texPath>
           <drawSize>2.13</drawSize>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
-          <texPath>NullIE/Pawn/QueenDry</texPath>
+          <texPath>NullIE/Tamia/Pawn/QueenDry</texPath>
           <drawSize>2.13</drawSize>
         </dessicatedBodyGraphicData>
       </li>
       <li>
         <bodyGraphicData>
-          <texPath>NullIE/Pawn/Queen</texPath>
+          <texPath>NullIE/Tamia/Pawn/Queen</texPath>
           <drawSize>2.56</drawSize>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
-          <texPath>NullIE/Pawn/QueenDry</texPath>
+          <texPath>NullIE/Tamia/Pawn/QueenDry</texPath>
           <drawSize>2.56</drawSize>
         </dessicatedBodyGraphicData>
       </li>
@@ -438,7 +438,7 @@
     <description>一座向阳的浅巢。巢口的蜜仓白天吸足了热量，到了夜里，暖气便沿着巢道流向深处的育虫室。巢口偶尔能见到体形硕大的异种守卫，它们也分得一份阳蜜。</description>
     <thingClass>Hive</thingClass>
     <graphicData>
-      <texPath>NullIE/Building/Hive</texPath>
+      <texPath>NullIE/Tamia/Building/Hive</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>2.6</drawSize>
     </graphicData>
@@ -516,7 +516,7 @@
     <description>塔米亚的幼虫还没钻出卵壳，就已经熟悉饲养员的气味。只要定期修补巢壁，它们很快就会把周围的农田和仓库当成自家巢室的一部分。\n\n可培育阳蜜虫、纺腐虫和铸甲虫。信息核可用于扩建。同一地图的巢共享生产计划和库存下限。普通口粮和人类遗体默认禁用。</description>
     <thingClass>VFEInsectoids.ArtificialHive</thingClass>
     <graphicData>
-      <texPath>NullIE/Building/Hive</texPath>
+      <texPath>NullIE/Tamia/Building/Hive</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>2.6</drawSize>
     </graphicData>
@@ -618,7 +618,8 @@
     <label>塔米亚信息核</label>
     <description>一枚浸在蜜蜡里的信息核，仍散发着成熟女王特有的甜味。解开外层的蜡封，附近的工虫便会循着气味赶来修筑巢室。\n\n用于建造或扩建塔米亚共生巢，也可植入人体。女王孵化时宿主必定死亡。</description>
     <graphicData>
-      <texPath>NullIE/Item/Core</texPath>
+      <texPath>NullIE/Tamia/Item/Core</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <statBases>
       <MarketValue>1000</MarketValue>
@@ -640,7 +641,7 @@
     <hive>NullIE_Tam_Wild</hive>
     <spawnWeight>0.05</spawnWeight>
     <boss>NullIE_Tam_Queen</boss>
-    <waveIconPath>NullIE/UI/Storm</waveIconPath>
+    <waveIconPath>NullIE/Tamia/UI/Wave</waveIconPath>
     <insects>
       <NullIE_Tam_Bee>10</NullIE_Tam_Bee>
       <NullIE_Tam_Silk>5</NullIE_Tam_Silk>

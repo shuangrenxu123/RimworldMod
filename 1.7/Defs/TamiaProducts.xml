@@ -5,8 +5,8 @@
     <label>阳蜜</label>
     <description>阳蜜虫把草汁含在腹囊里反复浓缩，直到里面几乎不剩水分。新采的蜜带着青草的涩味，放上几个季节就只剩一股温和的甜香。其他虫群闻到这种气味，往往会围着储蜜罐久久不散。\n\n直接食用时，人类额外获得10%营养，其他种系的虫族额外获得50%。</description>
     <graphicData>
-      <texPath>Things/Item/Resource/AnimalProductRaw/InsectJelly</texPath>
-      <graphicClass>Graphic_StackCount</graphicClass>
+      <texPath>NullIE/Tamia/Item/SunHoney</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <socialPropernessMatters>true</socialPropernessMatters>
     <statBases>
@@ -35,9 +35,8 @@
     <label>虫丝</label>
     <description>纺腐虫用腹钩将数百根极细的长丝绕成一束。织出的布料轻薄结实，既能遮住烈日，也能让汗水很快蒸发，在炎热的边境聚落很受欢迎。</description>
     <graphicData>
-      <texPath>Things/Item/Resource/Cloth</texPath>
-      <graphicClass>Graphic_StackCount</graphicClass>
-      <color>(162,157,152)</color>
+      <texPath>NullIE/Tamia/Item/InsectSilk</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <statBases>
       <StuffPower_Armor_Sharp>0.66</StuffPower_Armor_Sharp>
@@ -80,8 +79,8 @@
     <label>医疗凝胶</label>
     <description>塔米亚女王的腹腺能将药草的汁液封在一团透明的凝胶里。敷在创口上，凝胶就会顺着伤口铺开，既能固定药物，也能挡住沙尘。\n\n药效介于草药与工业医药之间。</description>
     <graphicData>
-      <texPath>Things/Item/Resource/Medicine/MedicineHerbal</texPath>
-      <graphicClass>Graphic_StackCount</graphicClass>
+      <texPath>NullIE/Tamia/Item/MedicalGel</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
       <drawSize>0.85</drawSize>
     </graphicData>
     <techLevel>Neolithic</techLevel>
@@ -111,8 +110,8 @@
       <Nutrition>0.50</Nutrition>
     </statBases>
     <graphicData>
-      <texPath>Things/Plant/Grass</texPath>
-      <graphicClass>Graphic_Random</graphicClass>
+      <texPath>NullIE/Tamia/Plant/SunAlgae</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <hideAtSnowOrSandDepth>0.5</hideAtSnowOrSandDepth>
     <plant>
@@ -120,10 +119,10 @@
       <fertilitySensitivity>0</fertilitySensitivity>
       <!-- 原版每天约55%的生长时段，2.2个满速生长日约合4个自然日。 -->
       <growDays>2.2</growDays>
-      <leaflessGraphicPath>Things/Plant/Grass_Leafless</leaflessGraphicPath>
+      <leaflessGraphicPath>NullIE/Tamia/Plant/SunAlgae</leaflessGraphicPath>
       <harvestWork>40</harvestWork>
-      <maxMeshCount>9</maxMeshCount>
-      <visualSizeRange>0.4~0.6</visualSizeRange>
+      <maxMeshCount>1</maxMeshCount>
+      <visualSizeRange>0.45~1</visualSizeRange>
       <topWindExposure>0.4</topWindExposure>
       <wildOrder>1</wildOrder>
       <maxGrowthTemperature>75</maxGrowthTemperature>
@@ -134,8 +133,8 @@
     <label>沃土囊</label>
     <description>一层柔韧的囊膜裹着腐殖质和休眠的菌丝。把它埋进潮湿的沙地，菌丝就会伸展开来，把松散的沙粒和腐殖质结成团。\n\n沙地改为沙砾消耗1个，沙砾改为土壤消耗2个，土壤改为沃土消耗5个。</description>
     <graphicData>
-      <texPath>Things/Item/Resource/Medicine/MedicineHerbal</texPath>
-      <graphicClass>Graphic_StackCount</graphicClass>
+      <texPath>NullIE/Tamia/Item/SoilSac</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
       <drawSize>0.85</drawSize>
     </graphicData>
     <statBases>

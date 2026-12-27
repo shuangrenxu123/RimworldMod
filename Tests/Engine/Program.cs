@@ -3,13 +3,28 @@ using System.Runtime.CompilerServices;
 using System.Runtime.Loader;
 using System.Xml.Linq;
 
-var root = Path.GetFullPath(args.ElementAtOrDefault(0) ?? ".");
-var game = args.ElementAtOrDefault(1) ?? @"E:\SteamLibrary\steamapps\common\RimWorld";
-var workshop = args.ElementAtOrDefault(2) ?? @"E:\SteamLibrary\steamapps\workshop\content\294100";
-var modAssemblies = Path.GetFullPath(args.ElementAtOrDefault(4) ?? Path.Combine(root,"1.7/Assemblies"));
+var positional = args.Where(a => !a.StartsWith("--", StringComparison.Ordinal)).ToArray();
+var root = Path.GetFullPath(positional.ElementAtOrDefault(0) ?? ".");
+var game = Path.GetFullPath(positional.ElementAtOrDefault(1) ?? @"E:\SteamLibrary\steamapps\common\RimWorld");
+var workshop = Path.GetFullPath(positional.ElementAtOrDefault(2) ?? @"E:\SteamLibrary\steamapps\workshop\content\294100");
+var modAssemblies = Path.GetFullPath(positional.ElementAtOrDefault(4) ?? Path.Combine(root,"1.7/Assemblies"));
 string[] paths = [game, modAssemblies, .. new[]{"3309003431","2023507013","2009463077"}.Select(id=>Path.Combine(workshop,id,"1.7/Assemblies"))];
 AssemblyLoadContext.Default.Resolving += (ctx,n) => paths.Select(p=>Path.Combine(p,n.Name+".dll")).Where(File.Exists).Select(ctx.LoadFromAssemblyPath).FirstOrDefault();
 var assemblies = new[]{"Assembly-CSharp","UnityStubs","VFEInsectoids","MVCF","VEF","NullIE"}.Select(Assembly.Load).ToArray();
+// Only load a third-party binary when explicitly supplied. An invalid path or API must fail loudly.
+const string achievementFlag = "--achievements-dll=";
+var achievementPath = args.SingleOrDefault(a => a.StartsWith(achievementFlag, StringComparison.Ordinal))?[achievementFlag.Length..];
+if (achievementPath != null)
+{
+    if (args.Contains("--without-achievements")) throw new ArgumentException("不能同时指定和排除成就扩展。");
+    var dll = Path.GetFullPath(achievementPath);
+    if (!File.Exists(dll)) throw new FileNotFoundException("未找到指定的成就扩展程序集",dll);
+    paths = [.. paths, Path.GetDirectoryName(dll)!];
+    var ext = AssemblyLoadContext.Default.LoadFromAssemblyPath(dll);
+    ext.GetType("AchievementsExpanded.AchievementDef", true);
+    ext.GetType("AchievementsExpanded.ItemTracker", true);
+    assemblies = [.. assemblies, ext];
+}
 Type Find(string n) => assemblies.SelectMany(a=>new[]{"","Verse.","RimWorld.","Verse.AI.","Verse.AI.Group.","RimWorld.Planet."}.Select(ns=>a.GetType(ns+n))).FirstOrDefault(t=>t!=null) ?? throw new Exception("找不到类型 "+n);
 const BindingFlags all=BindingFlags.Public|BindingFlags.NonPublic|BindingFlags.Instance|BindingFlags.Static;
 object Blank(string n)=>RuntimeHelpers.GetUninitializedObject(Find(n));
@@ -50,12 +65,13 @@ foreach(float baseHit in new[]{8f,12f}){
     }
 }
 Console.WriteLine("实际 1.7 DamageInfo 验证通过，机械体、非机械体和建筑两组输入共六例。");
+GuideChecks.Run(Find, PawnWith(mech));
 var docs=Directory.GetFiles(Path.Combine(root,"1.7/Defs"),"*.xml").Select(XDocument.Load).ToArray();
 var strictTags=new HashSet<string>{"workerClass","compClass","verbClass","thingClass","graphicClass","placeWorker","lordJob"};
 var optional=Directory.GetFiles(Path.Combine(root,"Compat"),"*.xml",SearchOption.AllDirectories).Where(path=>{
     if(Path.GetFileName(Path.GetDirectoryName(path))!="Defs")return false;
-    if(args.Contains("--without-achievements") && Path.GetFileName(Path.GetDirectoryName(Path.GetDirectoryName(path)))=="Achievements"){
-        Console.WriteLine("本次不加载可选成就："+Path.GetFileName(path));return false;
+    if(achievementPath==null && Path.GetFileName(Path.GetDirectoryName(Path.GetDirectoryName(path)))=="Achievements"){
+        Console.WriteLine("跳过可选成就类型检查（未提供 --achievements-dll=路径）："+Path.GetFileName(path));return false;
     }
     return true;
 }).Select(XDocument.Load).ToArray();
@@ -233,7 +249,7 @@ var memory=Blank("NullIE.VexMemory");
 if(!Equals(memory.GetType().GetMethod("CanStackWith").Invoke(memory,[Blank("NullIE.VexMemory")]),false))throw new Exception("记忆核心不应合堆");
 Console.WriteLine("工厂限堆 20 例、记忆核心拒绝合堆通过。");
 var workshopHive = Path.Combine(workshop,"3856086816");
-string[] candidates = args.ElementAtOrDefault(3) switch {
+string[] candidates = positional.ElementAtOrDefault(3) switch {
     "workshop" => [workshopHive], "local" => [localHive], null or "auto" => [localHive, workshopHive],
     _ => throw new ArgumentException("战棺来源应为 auto、local 或 workshop")
 };

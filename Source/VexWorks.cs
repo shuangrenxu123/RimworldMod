@@ -32,9 +32,13 @@ public sealed class VexRoute : Def
     public static IEnumerable<VexRoute> All => DefDatabase<VexRoute>.AllDefsListForReading;
     public static VexRoute For(Pawn pawn) => All.FirstOrDefault(x => x.output == pawn.kindDef);
     public static (int price,int time) Quote(int amount,int days,float integrity,bool marked)
+        => ScaledQuote(amount,days,integrity,marked,ColonySettings.Active.biomass,ColonySettings.Active.incubation);
+
+    internal static (int price,int time) ScaledQuote(int amount,int days,float integrity,bool marked,int fee,int duration)
     {
         var (cost,time) = integrity >= .9f ? (85,90) : integrity >= .7f ? (100,100) : integrity >= .5f ? (125,120) : (160,150);
-        return ((amount*cost*(marked?90:100)+9999)/10000, days*600*time);
+        long price = (long)amount * cost * (marked?90:100) * fee;
+        return ((int)((price+999999)/1000000),days*6*time*duration);
     }
     public override IEnumerable<string> ConfigErrors()
     {
@@ -154,7 +158,7 @@ public sealed class VexProcessor : Building
         if(mode==VexMode.Incubate){
             larva=Map.listerThings.ThingsOfDef(VexDefs.NullIE_Vex_Larva).OfType<Pawn>().FirstOrDefault(p=>ValidLarva(p,null));
             if(larva==null){Works.Warn("分解巢八格内需要一只成年、未征召的单独培育的蚀机幼虫。请确认它清醒、可达且未被占用。");return;}
-            if(!Ready(r,c,false)){
+            if(!Ready(r,c,false,ColonySettings.Active.biomass,ColonySettings.Active.incubation)){
                 if(!r.research.IsFinished)Works.Warn("需要研究："+r.research.LabelCap);
                 else if(!Works.Net.Allows(r.load))Works.Warn($"共生负载不足：已用 {Works.Net.Load}/{Works.Net.Capacity}，本次还需 {r.load}。请先扩容。");
                 else if(!Works.Spot(this).IsValid)Works.Warn("请在机械分解巢旁清出一格可见、可站立且未被预留的空地供结茧。");
@@ -165,25 +169,27 @@ public sealed class VexProcessor : Building
         }
         var j=JobMaker.MakeJob(VexDefs.NullIE_Vex_Deliver,this,c,larva);j.count=1;
         j.thingDefToCarry=r.output.race;
-        j.countQueue=new(){mine?1:0,(int)mode};
+        // Keep the first two fields of legacy orders. Persist multipliers, not the
+        // corpse integrity or mark: those must still be checked on delivery.
+        j.countQueue=new(){mine?1:0,(int)mode,ColonySettings.Active.biomass,ColonySettings.Active.incubation};
         if(!worker.jobs.TryTakeOrderedJob(j))Works.Warn("工虫未能领单。");
     }
     bool ValidLarva(Pawn p,Pawn worker)=>Works.Adult(p) && Works.Local(this,p) && !p.Drafted && !Works.Protected(p) && Works.Free(p,worker) && p.def==VexDefs.NullIE_Vex_Larva && !VexIntegration.Temporary(p) && p.CanReach(this,PathEndMode.Touch,Danger.Some);
-    bool Ready(VexRoute r,Corpse c,bool pay){
-        float hp=c==null?.7f:Works.Integrity(c);var q=VexRoute.Quote(r.biomass,r.days,hp,c!=null && c.InnerPawn.health.hediffSet.HasHediff(VexDefs.NullIE_Vex_Marked));
+    bool Ready(VexRoute r,Corpse c,bool pay,int fee,int duration){
+        float hp=c==null?.7f:Works.Integrity(c);var q=VexRoute.ScaledQuote(r.biomass,r.days,hp,c!=null && c.InnerPawn.health.hediffSet.HasHediff(VexDefs.NullIE_Vex_Marked),fee,duration);
         return hp>=.3f && r.research.IsFinished && Works.Net.Allows(r.load) && Works.Spot(this).IsValid && Works.Pay(this,q.price,r.components,r.advanced,r.requiresCore,pay);
     }
-    internal bool Commit(Pawn worker,Corpse c,Pawn larva,VexRoute r,VexMode mode,bool mine)
+    internal bool Commit(Pawn worker,Corpse c,Pawn larva,VexRoute r,VexMode mode,bool mine,int fee,int duration)
     {
         if(!Works.Owned(this) || !Map.reservationManager.ReservedBy(this,worker,worker.CurJob) || !Works.Local(this,worker,2) || !Works.Adult(worker) || worker.def!=VexDefs.NullIE_Vex_Scrapper || this.IsForbidden(worker) || r==null)return false;
         if(r.host!=null && (c==null || worker.carryTracker.CarriedThing!=c || !Works.Eligible(c,mine) || c.InnerPawn.def!=r.host || c.IsForbidden(Faction.OfPlayer)))return false;
         if(r.host==null && (c!=null || mode!=VexMode.Incubate))return false;
         float hp=c==null?.7f:Works.Integrity(c);
         if(mode==VexMode.Incubate){
-            if(!ValidLarva(larva,worker) || !Map.reservationManager.ReservedBy(larva,worker,worker.CurJob) || !Ready(r,c,false))return false;
-            var q=VexRoute.Quote(r.biomass,r.days,hp,c!=null && c.InnerPawn.health.hediffSet.HasHediff(VexDefs.NullIE_Vex_Marked));
+            if(!ValidLarva(larva,worker) || !Map.reservationManager.ReservedBy(larva,worker,worker.CurJob) || !Ready(r,c,false,fee,duration))return false;
+            var q=VexRoute.ScaledQuote(r.biomass,r.days,hp,c!=null && c.InnerPawn.health.hediffSet.HasHediff(VexDefs.NullIE_Vex_Marked),fee,duration);
             var cocoon=(VexCocoon)ThingMaker.MakeThing(VexDefs.NullIE_Vex_Cocoon);cocoon.Init(this,r,q.time);
-            var cell=Works.Spot(this);if(!cell.IsValid || !Ready(r,c,true))return false;
+            var cell=Works.Spot(this);if(!cell.IsValid || !Ready(r,c,true,fee,duration))return false;
             larva.Destroy();c?.Destroy();GenSpawn.Spawn(cocoon,cell,Map);return true;
         }
         if(!r.standard || c==null)return false;
@@ -204,7 +210,7 @@ public sealed class VexDelivery : JobDriver
     private VexMode mode;
     public override void ExposeData(){base.ExposeData();Scribe_Defs.Look(ref route,"vexRoute");Scribe_Values.Look(ref mine,"vexOwn");Scribe_Values.Look(ref mode,"vexMode");}
     public override bool TryMakePreToilReservations(bool errorOnFailed){
-        if(job.countQueue?.Count!=2)return false;
+        if(job.countQueue?.Count is not (2 or 4))return false;
         route=VexRoute.All.FirstOrDefault(r=>r.output.race==job.thingDefToCarry && r.host==(job.targetB.Thing as Corpse)?.InnerPawn?.def);mine=job.countQueue[0]!=0;mode=(VexMode)job.countQueue[1];
         return route!=null && pawn.Reserve(job.targetA,job) && (route.host==null || pawn.Reserve(job.targetB,job)) && (mode!=VexMode.Incubate || pawn.Reserve(job.targetC,job));
     }
@@ -218,6 +224,11 @@ public sealed class VexDelivery : JobDriver
         wait.AddPreInitAction(()=> (TargetA.Thing as VexProcessor)?.Processing(true));
         wait.AddFinishAction(()=> (TargetA.Thing as VexProcessor)?.Processing(false));
         yield return wait;
-        yield return Toils_General.Do(()=>{if(!((VexProcessor)TargetA.Thing).Commit(pawn,TargetB.Thing as Corpse,TargetC.Thing as Pawn,route,mode,mine))Works.Warn("交付条件有变，未消耗材料。请检查目标、幼虫、材料、负载和空位。");});
+        yield return Toils_General.Do(()=>{
+            var (fee,duration)=OrderRates(job.countQueue);
+            if(!((VexProcessor)TargetA.Thing).Commit(pawn,TargetB.Thing as Corpse,TargetC.Thing as Pawn,route,mode,mine,fee,duration))Works.Warn("交付条件有变，未消耗材料。请检查目标、幼虫、材料、负载和空位。");
+        });
     }
+    internal static (int fee,int duration) OrderRates(List<int> data) => data?.Count==4
+        ? (Math.Clamp(data[2],50,200),Math.Clamp(data[3],50,200)) : (100,100);
 }
